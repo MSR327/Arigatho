@@ -1,13 +1,17 @@
 # BlackRock
 
-**80 questions** · 34 drives · latest 19 Nov 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**82 questions** · 36 drives · latest 28 Nov 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [ML/AI](../topics/ml-ai.md) 39 · [OA Format](../topics/oa-format.md) 35 · [Math](../topics/math.md) 16 · [Greedy](../topics/greedy.md) 8 · [Heaps](../topics/heaps.md) 7 · [Sorting](../topics/sorting.md) 5 · [Strings](../topics/strings.md) 4 · [Graphs](../topics/graphs.md) 4 · +9 more  
+**Asks about:** [ML/AI](../topics/ml-ai.md) 39 · [OA Format](../topics/oa-format.md) 36 · [Math](../topics/math.md) 16 · [Greedy](../topics/greedy.md) 8 · [Heaps](../topics/heaps.md) 7 · [Sorting](../topics/sorting.md) 5 · [SQL](../topics/sql.md) 4 · [Strings](../topics/strings.md) 4 · +11 more  
 **Seen at:** BITS, BITS Pilani, IIIT Delhi, IIT BHU, IIT Delhi, IIT Guwahati, IIT Indore, IIT Kharagpur +6 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown](#2026-11-28--unknown--unknown)
+  - [BlackRock OA contents](#q1-blackrock-oa-contents)
+- [2026-11-28 · Unknown · Unknown · Interview](#2026-11-28--unknown--unknown--interview)
+  - [BlackRock technical interview topics](#q1-blackrock-technical-interview-topics)
 - [2026-11-19 · IIT Kharagpur · FTE · AI ML Engineer](#2026-11-19--iit-kharagpur--fte--ai-ml-engineer)
   - [Complete a transformer function](#q1-complete-a-transformer-function)
   - [Cosine similarity](#q2-cosine-similarity)
@@ -126,6 +130,29 @@
 </details>
 
 ---
+
+## 2026-11-28 · Unknown · Unknown
+
+### Q1. BlackRock OA contents
+
+Summary from 5 shared experiences: the OA had coding, design patterns, DBMS, AI and aptitude.
+
+Specific questions are not given.
+
+<sub>Topics: OA Format, Software Engineering, OS/DBMS/CN MCQ · Source: [chat, 28 Nov](../archive/blackrock-oa/2026-11.jsonl#L4)</sub>
+
+## 2026-11-28 · Unknown · Unknown · Interview
+
+### Q1. BlackRock technical interview topics
+
+Summary from 5 shared experiences:
+- 2 technical rounds after the OA
+- Interviews usually start with projects, then DSA and OOP
+- DSA and OOP came up in 4 of 5 experiences, SQL in 3
+
+Specific questions are not given.
+
+<sub>Topics: OOP, SQL, HR & Behavioral · Source: [chat, 28 Nov](../archive/blackrock-oa/2026-11.jsonl#L4)</sub>
 
 ## 2026-11-19 · IIT Kharagpur · FTE · AI ML Engineer
 

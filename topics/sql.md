@@ -1,9 +1,11 @@
 # SQL
 
-148 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+150 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Easy SQL queries](../companies/accordion.md#q3-easy-sql-queries) | |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Walt Disney DA OA format](../companies/walt-disney.md#q1-walt-disney-da-oa-format) | |
 | 2026-11-27 | [Meesho](../companies/meesho.md) | Unknown | [Meesho analyst and business role interview topics](../companies/meesho.md#q1-meesho-analyst-and-business-role-interview-topics) | |
 | 2026-11-27 | [Navi](../companies/navi.md) | Unknown | [SQL join and aggregate queries](../companies/navi.md#q2-sql-join-and-aggregate-queries) | |

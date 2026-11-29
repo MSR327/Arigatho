@@ -1,9 +1,10 @@
 # Hashing
 
-127 questions from 58 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+128 questions from 58 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Find quadruplets with target sum](../companies/american-express.md#q1-find-quadruplets-with-target-sum) | [LC 18](https://leetcode.com/problems/4sum/) Medium |
 | 2026-11-24 | [IBM](../companies/ibm.md) | NIT Karnataka Surathkal | [Python: parse logs and count events](../companies/ibm.md#q4-python-parse-logs-and-count-events) | ≈ [LC 811](https://leetcode.com/problems/subdomain-visit-count/) Medium |
 | 2026-11-24 | [Amazon](../companies/amazon.md) | Unknown | [Clone linked list with random pointer](../companies/amazon.md#q6-clone-linked-list-with-random-pointer) | [LC 138](https://leetcode.com/problems/copy-list-with-random-pointer/) Medium |
 | 2026-11-24 | [Cars24](../companies/cars24.md) | Unknown | [Valid Anagram](../companies/cars24.md#q4-valid-anagram) | [LC 242](https://leetcode.com/problems/valid-anagram/) Easy |

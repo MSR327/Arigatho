@@ -1,9 +1,12 @@
 # OA Format
 
-1015 questions from 185 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1020 questions from 185 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) | |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Accordion Data and AI Engineer OA pattern](../companies/accordion.md#q1-accordion-data-and-ai-engineer-oa-pattern) | |
 | 2026-11-28 | [Risa Labs](../companies/risa-labs.md) | IIT Kharagpur | [Risa Labs MTS OA format](../companies/risa-labs.md#q1-risa-labs-mts-oa-format) | |
 | 2026-11-27 | [Cognizant](../companies/cognizant.md) | Unknown | [Cognizant OA pattern summary](../companies/cognizant.md#q1-cognizant-oa-pattern-summary) | |
 | 2026-11-27 | [Capital One](../companies/capital-one.md) | IIT BHU | [Capital One hard question, about CF 1900](../companies/capital-one.md#q1-capital-one-hard-question-about-cf-1900) | |
@@ -257,6 +260,7 @@
 | 2026-11-13 | [Goldman Sachs](../companies/goldman-sachs.md) | Unknown | [Goldman Sachs OA format](../companies/goldman-sachs.md#q1-goldman-sachs-oa-format) | |
 | 2026-11-13 | [Kotak Mahindra Bank](../companies/kotak-mahindra-bank.md) | VNIT | [Kotak DS OA pattern](../companies/kotak-mahindra-bank.md#q1-kotak-ds-oa-pattern) | |
 | 2026-11-13 | [Yamaha](../companies/yamaha.md) | MNNIT Allahabad | [Yamaha OA pattern](../companies/yamaha.md#q1-yamaha-oa-pattern) | |
+| 2026-11-12 | [Accenture](../companies/accenture.md) | IIT Roorkee | [Accenture S&C AI & Data OA sections](../companies/accenture.md#q1-accenture-sc-ai--data-oa-sections) | |
 | 2026-11-12 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Kharagpur/Kanpur | [Zomato APM OA MCQ contents](../companies/eternal-zomato.md#q1-zomato-apm-oa-mcq-contents) | |
 | 2026-11-12 | [Capgemini](../companies/capgemini.md) | MNNIT Allahabad | [Round 1: email, verbal, video recording](../companies/capgemini.md#q1-round-1-email-verbal-video-recording) | |
 | 2026-11-12 | [Accenture](../companies/accenture.md) | MNNIT Allahabad | [Communication round format](../companies/accenture.md#q1-communication-round-format) | |
@@ -504,6 +508,7 @@
 | 2026-11-04 | [Wex](../companies/wex.md) | IIT Guwahati | [Wex OA pattern](../companies/wex.md#q1-wex-oa-pattern) | |
 | 2026-11-04 | [Capital One](../companies/capital-one.md) | VNIT Nagpur | [Capital One Business Analyst OA overview](../companies/capital-one.md#q1-capital-one-business-analyst-oa-overview) | |
 | 2026-11-04 | [Tech Mahindra](../companies/tech-mahindra.md) | Unknown | [Tech Mahindra Technorise interview topics](../companies/tech-mahindra.md#q1-tech-mahindra-technorise-interview-topics) | |
+| 2026-11-03 | [American Express](../companies/american-express.md) | Unknown | [Amex SDE OA pattern](../companies/american-express.md#q1-amex-sde-oa-pattern) | |
 | 2026-11-03 | [WhiteOak Capital](../companies/whiteoak-capital.md) | IIT Kharagpur | [WhiteOak Capital interview rounds: topics covered](../companies/whiteoak-capital.md#q1-whiteoak-capital-interview-rounds-topics-covered) | |
 | 2026-11-03 | [Shadowfax](../companies/shadowfax.md) | IIT Guwahati | [Shadowfax OA pattern](../companies/shadowfax.md#q1-shadowfax-oa-pattern) | |
 | 2026-11-03 | [Outreach](../companies/outreach.md) | IIT Bombay | [Outreach AI OA pattern](../companies/outreach.md#q1-outreach-ai-oa-pattern) | |

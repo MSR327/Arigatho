@@ -1,13 +1,21 @@
 # Accenture
 
-**360 questions** · 135 drives · latest 27 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**367 questions** · 138 drives · latest 28 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 99 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 65 · [SQL](../topics/sql.md) 37 · [Web Dev](../topics/web-dev.md) 31 · [Math](../topics/math.md) 26 · [ML/AI](../topics/ml-ai.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 100 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 65 · [SQL](../topics/sql.md) 37 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 27 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
 **Seen at:** BITS Pilani, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore +20 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Consulting · Interview](#2026-11-28--unknown--unknown--consulting--interview)
+  - [Guesstimate: coffee shops or smartphones sold](#q1-guesstimate-coffee-shops-or-smartphones-sold)
+  - [Market entry and supply chain cases](#q2-market-entry-and-supply-chain-cases)
+  - [Consulting interview round order](#q3-consulting-interview-round-order)
+- [2026-11-28 · IIT Roorkee · FTE · Strategy & Consulting (AI & Data) · Interview](#2026-11-28--iit-roorkee--fte--strategy--consulting-ai--data--interview)
+  - [Market entry case on an AI product](#q1-market-entry-case-on-an-ai-product)
+  - [ML and deep learning basics, project grilling](#q2-ml-and-deep-learning-basics-project-grilling)
+  - [HR round](#q3-hr-round)
 - [2026-11-27 · Unknown · Unknown · Elite Tech Engineer · Interview](#2026-11-27--unknown--unknown--elite-tech-engineer--interview)
   - [Accenture Elite Tech Engineer interview summary](#q1-accenture-elite-tech-engineer-interview-summary)
 - [2026-11-26 · IIT Roorkee · FTE · Interview](#2026-11-26--iit-roorkee--fte--interview)
@@ -77,6 +85,8 @@
   - [Accenture situational questions](#q3-accenture-situational-questions)
 - [2026-11-12 · MNNIT Allahabad · FTE](#2026-11-12--mnnit-allahabad--fte)
   - [Communication round format](#q1-communication-round-format)
+- [2026-11-12 · IIT Roorkee · FTE · Strategy & Consulting (AI & Data)](#2026-11-12--iit-roorkee--fte--strategy--consulting-ai--data)
+  - [Accenture S&C AI & Data OA sections](#q1-accenture-sc-ai--data-oa-sections)
 - [2026-11-11 · NIT Surathkal · FTE · Data & AI](#2026-11-11--nit-surathkal--fte--data--ai)
   - [Sync engine: queries affected by writes](#q1-sync-engine-queries-affected-by-writes)
   - [Accenture Data & AI OA topics](#q2-accenture-data--ai-oa-topics)
@@ -508,6 +518,52 @@
 
 ---
 
+## 2026-11-28 · Unknown · Unknown · Consulting · Interview
+
+### Q1. Guesstimate: coffee shops or smartphones sold
+
+Consulting interviews are mostly case + guesstimate. Guesstimates like (from 2 shared experiences):
+- "coffee shops in mumbai"
+- "smartphones sold in india"
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L728)</sub>
+
+### Q2. Market entry and supply chain cases
+
+Cases asked (from 3 shared experiences):
+- Market entry cases (EV charging, AI product)
+- A supply chain case
+
+Full case details are not given.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L728)</sub>
+
+### Q3. Consulting interview round order
+
+Round 1 was the case, then behavioral, then HR (from 2 shared experiences).
+
+<sub>Topics: HR & Behavioral, Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L728)</sub>
+
+## 2026-11-28 · IIT Roorkee · FTE · Strategy & Consulting (AI & Data) · Interview
+
+### Q1. Market entry case on an AI product
+
+Interview round (1 of 3): market entry case study on an AI product. Exact case details not given.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+
+### Q2. ML and deep learning basics, project grilling
+
+Technical round on ML models and deep learning basics. Projects were grilled, especially the ML parts. Exact questions not given.
+
+<sub>Topics: ML/AI · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+
+### Q3. HR round
+
+The third interview round was HR. Exact questions not given.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+
 ## 2026-11-27 · Unknown · Unknown · Elite Tech Engineer · Interview
 
 ### Q1. Accenture Elite Tech Engineer interview summary
@@ -522,7 +578,7 @@ Summary compiled from 5 shared interview experiences:
 
 No individual questions were given.
 
-<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16)</sub>
+<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16) · Also asked at: IIT Delhi (2026-11-28)</sub>
 
 ## 2026-11-26 · IIT Roorkee · FTE · Interview
 
@@ -1349,6 +1405,20 @@ Most important HR questions:
 Communication round: email writing, verbal questions, and a video recording based on 2 pictures of the same place in different situations.
 
 <sub>Topics: OA Format, Verbal · Source: [chat, 12 Nov](../archive/accenture-oa/2026-11.jsonl#L351), [chat, 12 Nov](../archive/accenture-oa/2026-11.jsonl#L353)</sub>
+
+## 2026-11-12 · IIT Roorkee · FTE · Strategy & Consulting (AI & Data)
+
+### Q1. Accenture S&C AI & Data OA sections
+
+Summary from 1 shared experience. The Strategy & Consulting (AI & Data) OA had:
+- Quant
+- Verbal
+- Logical reasoning
+- Spoken English check
+
+Specific questions are not given.
+
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
 
 ## 2026-11-11 · NIT Surathkal · FTE · Data & AI
 

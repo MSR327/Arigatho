@@ -1,9 +1,11 @@
 # Software Engineering
 
-84 questions from 39 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+86 questions from 39 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Low-level design of a parking lot](../companies/american-express.md#q2-low-level-design-of-a-parking-lot) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [LLD/HLD design](../companies/point72.md#q3-lldhld-design) | |
 | 2026-11-27 | [Paytm](../companies/paytm.md) | Unknown | [Basic HLD/LLD system design](../companies/paytm.md#q2-basic-hldlld-system-design) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Low-level design such as a parking lot](../companies/microsoft.md#q4-low-level-design-such-as-a-parking-lot) | |

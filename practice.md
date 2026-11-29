@@ -156,6 +156,7 @@ For each OA coding question, the nearest problem on a practice site (LeetCode, G
 | [GeeksforGeeks: Articulation Point](https://www.geeksforgeeks.org/problems/articulation-point2616/1) | - | [Navi](companies/navi.md#q1-sum-of-values-of-articulation-points) (IIT Hyderabad) | 1 |
 | [GeeksforGeeks: Knapsack with Duplicate Items](https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1) | - | [Ola](companies/ola.md#q3-knapsack-with-unlimited-item-picks) (Unknown) | 1 |
 | [GeeksforGeeks: Min and Max in Array](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | - | [Dassault Systemes](companies/dassault-systemes.md#q1-find-minmax) (NIT Warangal) | 1 |
+| [HackerRank: Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles/problem) | Easy | [Accordion](companies/accordion.md#q3-frequency-of-the-minimum-element) (IIT Kharagpur/Kanpur) | 1 |
 | [HackerRank: Caesar Cipher](https://www.hackerrank.com/challenges/caesar-cipher-1/problem) | Easy | [Nielsen](companies/nielsen.md#q3-caesar-cipher-variant) (VIT Vellore) | 1 |
 | [LeetCode 1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [NatWest](companies/natwest.md#q1-longest-subarray-of-ones-after-flips-variation) (IIT BHU) | 1 |
 | [LeetCode 1013. Partition Array Into Three Parts With Equal Sum](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Easy | [Porter](companies/porter.md#q2-divide-array-into-three-subarrays-with-equal-sum) (Unknown) | 1 |
@@ -182,8 +183,10 @@ For each OA coding question, the nearest problem on a practice site (LeetCode, G
 | [LeetCode 1640. Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | Easy | [InMobi](companies/inmobi.md#q1-check-array-formation-through-concatenation-leetcode-1640) (IIT BHU) | 1 |
 | [LeetCode 1692. Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | Hard | [Flipkart](companies/flipkart.md#q2-distribute-n-distinct-objects-into-k-identical-bags) (IIT BHU) | 1 |
 | [LeetCode 1701. Average Waiting Time](https://leetcode.com/problems/average-waiting-time/) | Medium | [HiLabs](companies/hilabs.md#q8-average-waiting-time-of-customers) (IIIT) | 1 |
+| [LeetCode 18. 4Sum](https://leetcode.com/problems/4sum/) | Medium | [American Express](companies/american-express.md#q1-find-quadruplets-with-target-sum) (Unknown) | 1 |
 | [LeetCode 1838. Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) | Medium | [Media.net](companies/media-net.md#q1-medianet-sde-interview-questions) (MNNIT Allahabad) | 1 |
 | [LeetCode 1861. Rotating the Box](https://leetcode.com/problems/rotating-the-box/) | Medium | [Capital One](companies/capital-one.md#q11-rotating-the-box) (MNNIT Allahabad) | 1 |
+| [LeetCode 1878. Get Biggest Three Rhombus Sums in a Grid](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) | Medium | [Accordion](companies/accordion.md#q2-diamond-sums-in-a-matrix) (IIT Kharagpur/Kanpur) | 1 |
 | [LeetCode 189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [Cognizant](companies/cognizant.md#q8-rotate-array-by-k-positions) (IIIT Allahabad) | 1 |
 | [LeetCode 1895. Largest Magic Square](https://leetcode.com/problems/largest-magic-square/) | Medium | [Deutsche Bank](companies/deutsche-bank.md#q1-largest-magic-square-in-matrix) (IIT Delhi) | 1 |
 | [LeetCode 1905. Count Sub Islands](https://leetcode.com/problems/count-sub-islands/) | Medium | [Pace Stock](companies/pace-stock.md#q3-count-exactly-overlapping-regions-in-two-grids) (IIT Delhi) | 1 |

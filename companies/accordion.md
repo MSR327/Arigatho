@@ -1,13 +1,24 @@
 # Accordion
 
-**42 questions** · 17 drives · latest 24 Nov 2026 · [← all companies](../README.md#companies)
+**50 questions** · 20 drives · latest 28 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 28 · [OA Format](../topics/oa-format.md) 14 · [Finance](../topics/finance.md) 10 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 7 · [Math](../topics/math.md) 6 · [SQL](../topics/sql.md) 1 · [Greedy](../topics/greedy.md) 1 · [DP](../topics/dp.md) 1 · +2 more  
-**Seen at:** IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +4 more
+**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 16 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 10 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
+**Seen at:** IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Analyst](#2026-11-28--unknown--unknown--analyst)
+  - [Accordion analyst OA contents](#q1-accordion-analyst-oa-contents)
+- [2026-11-28 · Unknown · Unknown · Analyst · Interview](#2026-11-28--unknown--unknown--analyst--interview)
+  - [Guesstimate: active Instagram users in India](#q1-guesstimate-active-instagram-users-in-india)
+  - [Product launch or market entry case](#q2-product-launch-or-market-entry-case)
+  - [Easy SQL queries](#q3-easy-sql-queries)
+  - [Resume, internship and fit questions](#q4-resume-internship-and-fit-questions)
+- [2026-11-28 · IIT Kharagpur/Kanpur · FTE · Data and AI Engineer](#2026-11-28--iit-kharagpurkanpur--fte--data-and-ai-engineer)
+  - [Accordion Data and AI Engineer OA pattern](#q1-accordion-data-and-ai-engineer-oa-pattern)
+  - [Diamond sums in a matrix](#q2-diamond-sums-in-a-matrix)
+  - [Frequency of the minimum element](#q3-frequency-of-the-minimum-element)
 - [2026-11-24 · IIT Dhanbad · FTE](#2026-11-24--iit-dhanbad--fte)
   - [Accordion test pattern](#q1-accordion-test-pattern)
 - [2026-11-19 · MNNIT Allahabad · FTE · Data & AI Engineer · Interview](#2026-11-19--mnnit-allahabad--fte--data--ai-engineer--interview)
@@ -71,6 +82,68 @@
 </details>
 
 ---
+
+## 2026-11-28 · Unknown · Unknown · Analyst
+
+### Q1. Accordion analyst OA contents
+
+Summary from 2 shared experiences: the OA had guesstimates plus some quant and logical reasoning.
+
+Specific questions are not given.
+
+<sub>Topics: OA Format, Guesstimates & Cases, Aptitude · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7)</sub>
+
+## 2026-11-28 · Unknown · Unknown · Analyst · Interview
+
+### Q1. Guesstimate: active Instagram users in India
+
+Guesstimate the number of active Instagram users in India.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+
+### Q2. Product launch or market entry case
+
+Case study on a product launch or market entry. Exact case details not given.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+
+### Q3. Easy SQL queries
+
+A few SQL queries, mostly easy. Exact queries not given.
+
+<sub>Topics: SQL · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+
+### Q4. Resume, internship and fit questions
+
+CV grilling on internship impact, resume discussion and fit questions. Summary from 2 shared experiences: 2 rounds, mostly technical + fit.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+
+## 2026-11-28 · IIT Kharagpur/Kanpur · FTE · Data and AI Engineer
+
+### Q1. Accordion Data and AI Engineer OA pattern
+
+The OA had:
+- 5 MCQs on machine learning
+- 2 DSA questions
+
+The MCQs themselves are not given.
+
+<sub>Topics: OA Format, ML/AI · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L4), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L6)</sub>
+
+### Q2. Diamond sums in a matrix
+
+Find the diamond matrix sum of every diamond.
+
+Full statement, constraints and examples are not given.
+
+<sub>Topics: Arrays · Close variant: [LeetCode 1878. Get Biggest Three Rhombus Sums in a Grid](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) (Medium), sum every diamond border using diagonal traversal or prefixes · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L4), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L6)</sub>
+
+### Q3. Frequency of the minimum element
+
+Find the frequency of the minimum element in an array.
+
+<sub>Topics: Arrays · Close variant: [HackerRank: Birthday Cake Candles](https://www.hackerrank.com/challenges/birthday-cake-candles/problem) (Easy), count occurrences of the extreme element (maximum, not minimum) · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L4), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L6)</sub>
 
 ## 2026-11-24 · IIT Dhanbad · FTE
 

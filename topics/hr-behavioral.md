@@ -1,9 +1,15 @@
 # HR & Behavioral
 
-105 questions from 53 companys, newest first. [← all topics](../README.md#topics)
+111 questions from 54 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Resume, internship and fit questions](../companies/accordion.md#q4-resume-internship-and-fit-questions) | |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Consulting interview round order](../companies/accenture.md#q3-consulting-interview-round-order) | |
+| 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Projects and basic DBMS](../companies/american-express.md#q3-projects-and-basic-dbms) | |
+| 2026-11-28 | [American Express](../companies/american-express.md) | IIT Delhi | [Amex DS interview: resume and technical](../companies/american-express.md#q1-amex-ds-interview-resume-and-technical) | |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [HR round](../companies/accenture.md#q3-hr-round) | |
 | 2026-11-27 | [Meesho](../companies/meesho.md) | Unknown | [Meesho analyst and business role interview topics](../companies/meesho.md#q1-meesho-analyst-and-business-role-interview-topics) | |
 | 2026-11-27 | [Navi](../companies/navi.md) | Unknown | [Discussion on projects (fintech)](../companies/navi.md#q1-discussion-on-projects-fintech) | |
 | 2026-11-27 | [NoBroker](../companies/nobroker.md) | IIT Guwahati | [Grilling on market research project](../companies/nobroker.md#q4-grilling-on-market-research-project) | |

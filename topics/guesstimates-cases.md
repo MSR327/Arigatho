@@ -1,9 +1,16 @@
 # Guesstimates & Cases
 
-65 questions from 24 companys, newest first. [← all topics](../README.md#topics)
+72 questions from 24 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Product launch or market entry case](../companies/accordion.md#q2-product-launch-or-market-entry-case) |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Guesstimate: active Instagram users in India](../companies/accordion.md#q1-guesstimate-active-instagram-users-in-india) |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Consulting interview round order](../companies/accenture.md#q3-consulting-interview-round-order) |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Market entry and supply chain cases](../companies/accenture.md#q2-market-entry-and-supply-chain-cases) |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Guesstimate: coffee shops or smartphones sold](../companies/accenture.md#q1-guesstimate-coffee-shops-or-smartphones-sold) |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [Market entry case on an AI product](../companies/accenture.md#q1-market-entry-case-on-an-ai-product) |
 | 2026-11-27 | [Meesho](../companies/meesho.md) | Unknown | [Meesho analyst and business role interview topics](../companies/meesho.md#q1-meesho-analyst-and-business-role-interview-topics) |
 | 2026-11-27 | [Navi](../companies/navi.md) | Unknown | [Guesstimate: ATMs in Bangalore](../companies/navi.md#q5-guesstimate-atms-in-bangalore) |
 | 2026-11-27 | [Navi](../companies/navi.md) | Unknown | [Case study on user engagement for a financial product](../companies/navi.md#q4-case-study-on-user-engagement-for-a-financial-product) |

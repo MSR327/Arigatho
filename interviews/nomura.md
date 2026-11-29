@@ -1,6 +1,6 @@
 # Nomura: interviews
 
-**4 written experiences**, newest first · [← all companies](README.md)
+**3 written experiences**, newest first · [← all companies](README.md)
 
 ## 2025-26 season · IIT Kanpur · on-campus
 
@@ -107,23 +107,3 @@ Questions on Brownian motion, stochastic processes and basic quant finance conce
 **Tips:** Be comfortable with probability, expectation, linear algebra and DEs. · Know surface-level Brownian motion, Black-Scholes, options and VaR (Hull). · Practice brain teasers on paper and own everything on the CV.
 
 Source: [SWG Foresight, IIT Kharagpur](https://medium.com/@swgiitkgp/foresight-2025-placement-at-nomura-sanyam-agrawal-9e45c829bfe7)
-
-## 28 Nov 2024 · Analyst, Risk Methodology Group · IIT Kharagpur · on-campus
-
-CV shortlisting with profile preference, two technical rounds, and one HR round.
-
-### Technical round 1
-
-No specific questions reported.
-
-### Technical round 2
-
-No specific questions reported.
-
-### HR round
-
-No specific questions reported.
-
-**Tips:** Revise FRM topics, probability, statistics, regression and time series. · Use Heard on the Street and 50 Challenging Problems in Probability. · Do mocks with peers and seniors.
-
-Source: [SWG Foresight, IIT Kharagpur](https://medium.com/@swgiitkgp/foresight-2024-placement-at-nomura-risk-analyst-ede9b95ba204)

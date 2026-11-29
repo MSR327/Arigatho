@@ -1,9 +1,12 @@
 # Arrays
 
-304 questions from 84 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+307 questions from 84 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Frequency of the minimum element](../companies/accordion.md#q3-frequency-of-the-minimum-element) | [HackerRank](https://www.hackerrank.com/challenges/birthday-cake-candles/problem) Easy |
+| 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Diamond sums in a matrix](../companies/accordion.md#q2-diamond-sums-in-a-matrix) | [LC 1878](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) Medium |
+| 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Find quadruplets with target sum](../companies/american-express.md#q1-find-quadruplets-with-target-sum) | [LC 18](https://leetcode.com/problems/4sum/) Medium |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Maximum product of three numbers](../companies/microsoft.md#q2-maximum-product-of-three-numbers) | [LC 628](https://leetcode.com/problems/maximum-product-of-three-numbers/) Easy |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Sum of max-min over subarrays with length in [a, b]](../companies/walt-disney.md#q1-sum-of-max-min-over-subarrays-with-length-in-a-b) | [LC 2104](https://leetcode.com/problems/sum-of-subarray-ranges/) Medium |
 | 2026-11-27 | [Standard Chartered](../companies/standard-chartered.md) | Unknown | [Subarray with given sum](../companies/standard-chartered.md#q2-subarray-with-given-sum) | [LC 560](https://leetcode.com/problems/subarray-sum-equals-k/) Medium |

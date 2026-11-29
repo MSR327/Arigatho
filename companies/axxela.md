@@ -1,6 +1,6 @@
 # Axxela
 
-**9 questions** · 4 drives · latest 25 Nov 2026 · [← all companies](../README.md#companies)
+**9 questions** · 4 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [Aptitude](../topics/aptitude.md) 6 · [OA Format](../topics/oa-format.md) 3 · [Math](../topics/math.md) 1 · [Finance](../topics/finance.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Roorkee, SVNIT Surat
@@ -38,7 +38,7 @@ From 5 shared experiences, Axxela interviews are 3 rounds:
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13)</sub>
+<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×3 (last 2026-11-28)</sub>
 
 ## 2026-11-10 · IIT BHU · FTE
 

@@ -1,9 +1,11 @@
 # OS/DBMS/CN MCQ
 
-170 questions from 45 companys, newest first. [← all topics](../README.md#topics)
+172 questions from 47 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Projects and basic DBMS](../companies/american-express.md#q3-projects-and-basic-dbms) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [OS: threads, deadlocks and memory](../companies/point72.md#q2-os-threads-deadlocks-and-memory) | |
 | 2026-11-27 | [Paytm](../companies/paytm.md) | Unknown | [Core CS topics: OS, DBMS, CN](../companies/paytm.md#q1-core-cs-topics-os-dbms-cn) | |
 | 2026-11-27 | [Standard Chartered](../companies/standard-chartered.md) | Unknown | [Standard Chartered interview rounds and topics](../companies/standard-chartered.md#q1-standard-chartered-interview-rounds-and-topics) | |

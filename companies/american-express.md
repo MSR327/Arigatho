@@ -1,16 +1,24 @@
 # American Express
 
-**77 questions** · 42 drives · latest 24 Nov 2026 · [15 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**82 questions** · 45 drives · latest 28 Nov 2026 · [16 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 40 · [ML/AI](../topics/ml-ai.md) 16 · [Hashing](../topics/hashing.md) 6 · [Strings](../topics/strings.md) 5 · [Sliding Window](../topics/sliding-window.md) 5 · [Trees](../topics/trees.md) 5 · [Graphs](../topics/graphs.md) 5 · [Other](../topics/other.md) 4 · +12 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 41 · [ML/AI](../topics/ml-ai.md) 17 · [Hashing](../topics/hashing.md) 7 · [Strings](../topics/strings.md) 6 · [Sliding Window](../topics/sliding-window.md) 5 · [Trees](../topics/trees.md) 5 · [Graphs](../topics/graphs.md) 5 · [Other](../topics/other.md) 4 · +14 more  
 **Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Mandi +2 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · FTE · SDE · Interview](#2026-11-28--unknown--fte--sde--interview)
+  - [Find quadruplets with target sum](#q1-find-quadruplets-with-target-sum)
+  - [Low-level design of a parking lot](#q2-low-level-design-of-a-parking-lot)
+  - [Projects and basic DBMS](#q3-projects-and-basic-dbms)
+- [2026-11-28 · IIT Delhi · FTE · Data Scientist · Interview](#2026-11-28--iit-delhi--fte--data-scientist--interview)
+  - [Amex DS interview: resume and technical](#q1-amex-ds-interview-resume-and-technical)
 - [2026-11-24 · Unknown · FTE · Data Scientist · Interview](#2026-11-24--unknown--fte--data-scientist--interview)
   - [Detailed project discussion](#q1-detailed-project-discussion)
   - [Guesstimate: daily revenue of a restaurant](#q2-guesstimate-daily-revenue-of-a-restaurant)
+- [2026-11-03 · Unknown · FTE · SDE](#2026-11-03--unknown--fte--sde)
+  - [Amex SDE OA pattern](#q1-amex-sde-oa-pattern)
 - [2026-10-31 · IIT Roorkee · FTE](#2026-10-31--iit-roorkee--fte)
   - [Amex OA proctoring format](#q1-amex-oa-proctoring-format)
 - [2026-10-31 · IIT Guwahati · FTE · AI Engineer / Data Science](#2026-10-31--iit-guwahati--fte--ai-engineer--data-science)
@@ -132,6 +140,34 @@
 
 ---
 
+## 2026-11-28 · Unknown · FTE · SDE · Interview
+
+### Q1. Find quadruplets with target sum
+
+Find quadruplets with a target sum. Constraints and examples are not given.
+
+<sub>Topics: Arrays, Two Pointers, Hashing · Similar: [LeetCode 18. 4Sum](https://leetcode.com/problems/4sum/) (Medium) · Source: [chat, 28 Nov](../archive/american-express-oa/2026-11.jsonl#L30)</sub>
+
+### Q2. Low-level design of a parking lot
+
+LLD question, like designing a parking lot.
+
+<sub>Topics: OOP, Software Engineering · Source: [chat, 28 Nov](../archive/american-express-oa/2026-11.jsonl#L30)</sub>
+
+### Q3. Projects and basic DBMS
+
+Interviews covered projects and basic DBMS. Exact questions not given.
+
+<sub>Topics: OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 28 Nov](../archive/american-express-oa/2026-11.jsonl#L30)</sub>
+
+## 2026-11-28 · IIT Delhi · FTE · Data Scientist · Interview
+
+### Q1. Amex DS interview: resume and technical
+
+The Amex DS interview had a detailed resume overview and technical questions. Specific questions are not given.
+
+<sub>Topics: HR & Behavioral, ML/AI · Source: [chat, 28 Nov](../archive/american-express-oa/2026-11.jsonl#L28)</sub>
+
 ## 2026-11-24 · Unknown · FTE · Data Scientist · Interview
 
 ### Q1. Detailed project discussion
@@ -140,7 +176,7 @@ The interview starts with your project, followed by a detailed discussion on it.
 
 From 1 shared experience (1 round, approx 20 mins).
 
-<sub>Topics: HR & Behavioral · Source: [chat, 24 Nov](../archive/american-express-oa/2026-11.jsonl#L25) · Also asked at: Unknown (2026-11-24)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 24 Nov](../archive/american-express-oa/2026-11.jsonl#L25) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
 
 ### Q2. Guesstimate: daily revenue of a restaurant
 
@@ -148,7 +184,20 @@ Guesstimate: the revenue of a restaurant in a day.
 
 From 1 shared experience (1 round, approx 20 mins).
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 24 Nov](../archive/american-express-oa/2026-11.jsonl#L25) · Also asked at: Unknown (2026-11-24)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 24 Nov](../archive/american-express-oa/2026-11.jsonl#L25) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
+
+## 2026-11-03 · Unknown · FTE · SDE
+
+### Q1. Amex SDE OA pattern
+
+Summary from 1 shared experience (off campus). The OA had:
+- Quant
+- Logical reasoning
+- 2 coding questions: one easy string, one medium-hard DP
+
+Specific questions are not given.
+
+<sub>Topics: OA Format, Strings, DP · Source: [chat, 28 Nov](../archive/american-express-oa/2026-11.jsonl#L30)</sub>
 
 ## 2026-10-31 · IIT Roorkee · FTE
 

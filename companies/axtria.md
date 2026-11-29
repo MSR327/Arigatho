@@ -1,6 +1,6 @@
 # Axtria
 
-**2 questions** · 2 drives · latest 20 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**2 questions** · 2 drives · latest 28 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 1 · [DP](../topics/dp.md) 1 · [Math](../topics/math.md) 1 · [Arrays](../topics/arrays.md) 1  
 **Seen at:** IIT BHU, IIT Delhi, IIT Kanpur
@@ -89,4 +89,4 @@ Explanation: With k = 1 the only split is the whole array as one block. Its cost
 
 Mostly MCQs on aptitude, C++, MS Word and MS PowerPoint. Aptitude has pattern questions, English grammar etc. Total of 75 questions, drawn from a shuffled pool (not the previously repeated ones).
 
-<sub>Topics: OA Format · Source: [chat, 28 Oct](../archive/campus-iit-kanpur-placements/2026-10.jsonl#L50) · Also asked at: IIT BHU (2026-11-14), IIT Delhi (2026-11-15)</sub>
+<sub>Topics: OA Format · Source: [chat, 28 Oct](../archive/campus-iit-kanpur-placements/2026-10.jsonl#L50) · Also asked at: IIT BHU (2026-11-14), IIT Delhi (2026-11-15), Unknown (2026-11-28)</sub>

@@ -1,9 +1,10 @@
 # Aptitude
 
-290 questions from 44 companys, newest first. [← all topics](../README.md#topics)
+292 questions from 44 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) |
 | 2026-11-27 | [Cognizant](../companies/cognizant.md) | Unknown | [Cognizant OA pattern summary](../companies/cognizant.md#q1-cognizant-oa-pattern-summary) |
 | 2026-11-27 | [Axis Bank](../companies/axis-bank.md) | Unknown | [Axis Bank OA pattern by role](../companies/axis-bank.md#q1-axis-bank-oa-pattern-by-role) |
 | 2026-11-27 | [Qualcomm](../companies/qualcomm.md) | Netaji Subhas University of Technology | [Qualcomm hardware interview topics](../companies/qualcomm.md#q1-qualcomm-hardware-interview-topics) |
@@ -36,6 +37,7 @@
 | 2026-11-13 | [Futures First](../companies/futures-first.md) | IIT Delhi | [Futures First written test format](../companies/futures-first.md#q1-futures-first-written-test-format) |
 | 2026-11-13 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Guwahati | [Eternal aptitude and maths section](../companies/eternal-zomato.md#q1-eternal-aptitude-and-maths-section) |
 | 2026-11-13 | [No Broker](../companies/no-broker.md) | IIT Roorkee | [No Broker Product Analyst OA pattern](../companies/no-broker.md#q1-no-broker-product-analyst-oa-pattern) |
+| 2026-11-12 | [Accenture](../companies/accenture.md) | IIT Roorkee | [Accenture S&C AI & Data OA sections](../companies/accenture.md#q1-accenture-sc-ai--data-oa-sections) |
 | 2026-11-12 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Kharagpur | [Eternal APM process](../companies/eternal-zomato.md#q1-eternal-apm-process) |
 | 2026-11-12 | [Thorogood](../companies/thorogood.md) | MNNIT Allahabad | [OA format: all MCQ](../companies/thorogood.md#q1-oa-format-all-mcq) |
 | 2026-11-12 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT BHU | [Eternal APM OA pattern](../companies/eternal-zomato.md#q1-eternal-apm-oa-pattern-2) |

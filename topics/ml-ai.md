@@ -1,9 +1,12 @@
 # ML/AI
 
-198 questions from 34 companys, newest first. [← all topics](../README.md#topics)
+201 questions from 35 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Accordion Data and AI Engineer OA pattern](../companies/accordion.md#q1-accordion-data-and-ai-engineer-oa-pattern) |
+| 2026-11-28 | [American Express](../companies/american-express.md) | IIT Delhi | [Amex DS interview: resume and technical](../companies/american-express.md#q1-amex-ds-interview-resume-and-technical) |
+| 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [ML and deep learning basics, project grilling](../companies/accenture.md#q2-ml-and-deep-learning-basics-project-grilling) |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Resume and ML project discussion](../companies/mastercard.md#q4-resume-and-ml-project-discussion) |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Machine learning fundamentals](../companies/mastercard.md#q1-machine-learning-fundamentals) |
 | 2026-11-27 | [InfoEdge](../companies/infoedge.md) | Unknown | [InfoEdge AI Scientist interview topics](../companies/infoedge.md#q1-infoedge-ai-scientist-interview-topics) |

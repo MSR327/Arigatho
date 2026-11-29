@@ -12,7 +12,7 @@
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 35672,
+   "newest_id": 36002,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -22,7 +22,7 @@
   },
   "alight-solutions-oa": {
    "oldest_id": 17499,
-   "newest_id": 35134,
+   "newest_id": 35971,
    "backfill_done": true
   },
   "alphonso-oa": {
@@ -32,12 +32,12 @@
   },
   "amazon-oa": {
    "oldest_id": 1597,
-   "newest_id": 35461,
+   "newest_id": 35745,
    "backfill_done": true
   },
   "american-express-oa": {
    "oldest_id": 14468,
-   "newest_id": 34995,
+   "newest_id": 35993,
    "backfill_done": true
   },
   "apple-oa": {
@@ -57,12 +57,12 @@
   },
   "axtria-oa": {
    "oldest_id": 14777,
-   "newest_id": 14777,
+   "newest_id": 36011,
    "backfill_done": true
   },
   "axxela-oa": {
    "oldest_id": 18396,
-   "newest_id": 35636,
+   "newest_id": 36010,
    "backfill_done": true
   },
   "being-infinity-oa": {
@@ -122,12 +122,12 @@
   },
   "campus-bits-pilani-placements": {
    "oldest_id": 2934,
-   "newest_id": 35634,
+   "newest_id": 36032,
    "backfill_done": true
   },
   "campus-bmsce-bangalore-placements": {
    "oldest_id": 2994,
-   "newest_id": 32566,
+   "newest_id": 35867,
    "backfill_done": true
   },
   "campus-cummins-college-pune-placements": {
@@ -142,7 +142,7 @@
   },
   "campus-dtu-placements": {
    "oldest_id": 2937,
-   "newest_id": 35594,
+   "newest_id": 35873,
    "backfill_done": true
   },
   "campus-igdtuw-placements": {
@@ -937,12 +937,12 @@
   },
   "accordion-oa": {
    "oldest_id": 33709,
-   "newest_id": 33709,
+   "newest_id": 36046,
    "backfill_done": true
   },
   "blackrock-oa": {
    "oldest_id": 34570,
-   "newest_id": 34571,
+   "newest_id": 36040,
    "backfill_done": true
   },
   "bny-oa": {
@@ -33825,6 +33825,47 @@
   35585,
   35588,
   35591,
-  35661
+  35661,
+  35689,
+  35690,
+  35695,
+  35707,
+  35713,
+  35722,
+  35723,
+  35729,
+  35732,
+  35734,
+  35735,
+  35740,
+  35745,
+  35748,
+  35750,
+  35755,
+  35758,
+  35782,
+  35817,
+  35867,
+  35868,
+  35872,
+  35876,
+  35882,
+  35930,
+  35935,
+  35951,
+  35952,
+  35963,
+  35969,
+  35971,
+  35988,
+  35993,
+  36002,
+  36005,
+  36010,
+  36011,
+  36032,
+  36040,
+  36046,
+  35873
  ]
 }

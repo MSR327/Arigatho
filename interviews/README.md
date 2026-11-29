@@ -51,7 +51,6 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Eternal (Zomato)](eternal-zomato.md) | 2 | 7 Nov 2025 |
 | [Exide Energy](exide-energy.md) | 1 | 2025-26 season |
 | [EXL](exl.md) | 3 | 2025-26 season |
-| [EY](ey.md) | 1 | 28 Nov 2024 |
 | [Finmechanics](finmechanics.md) | 2 | 2025-26 season |
 | [Fractal Analytics](fractal-analytics.md) | 2 | 5 Aug 2026 |
 | [Futures First](futures-first.md) | 1 | 2025-26 season |
@@ -105,7 +104,7 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Netradyne](netradyne.md) | 1 | 2025-26 season |
 | [Nielsen](nielsen.md) | 1 | 2025-26 season |
 | [NK Securities](nk-securities.md) | 1 | 2025-26 season |
-| [Nomura](nomura.md) | 4 | 2025-26 season |
+| [Nomura](nomura.md) | 3 | 2025-26 season |
 | [Nvidia](nvidia.md) | 3 | 2025-26 season |
 | [NXP](nxp.md) | 1 | 2025-26 season |
 | [NxtWave](nxtwave.md) | 1 | 2025-26 season |
@@ -142,7 +141,6 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Swiggy](swiggy.md) | 1 | 21 Oct 2026 |
 | [Switch Mobility](switch-mobility.md) | 1 | 30 Sep 2025 |
 | [Tanla Platforms](tanla-platforms.md) | 1 | 2025-26 season |
-| [Tata Steel](tata-steel.md) | 1 | 28 Nov 2024 |
 | [TCS](tcs.md) | 2 | 22 Sep 2026 |
 | [Tesla](tesla.md) | 2 | 2025-26 season |
 | [Texas Instruments](texas-instruments.md) | 2 | 2025-26 season |
