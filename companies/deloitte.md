@@ -1,13 +1,18 @@
 # Deloitte
 
-**79 questions** · 25 drives · latest 27 Nov 2026 · [3 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**82 questions** · 27 drives · latest 28 Nov 2026 · [4 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 23 · [OA Format](../topics/oa-format.md) 17 · [Verbal](../topics/verbal.md) 9 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [SQL](../topics/sql.md) 7 · [Math](../topics/math.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 6 · +14 more  
+**Asks about:** [Aptitude](../topics/aptitude.md) 23 · [OA Format](../topics/oa-format.md) 17 · [Verbal](../topics/verbal.md) 9 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [Math](../topics/math.md) 7 · [SQL](../topics/sql.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 6 · +16 more  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Roorkee, IIT Ropar +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Interview](#2026-11-28--unknown--unknown--interview)
+  - [Interview process: usually 3 rounds](#q1-interview-process-usually-3-rounds)
+- [2026-11-28 · Unknown · FTE · Analyst](#2026-11-28--unknown--fte--analyst)
+  - [Palindrome check](#q1-palindrome-check)
+  - [Reverse a number](#q2-reverse-a-number)
 - [2026-11-26 · Unknown · Unknown](#2026-11-26--unknown--unknown)
   - [Deloitte OA pattern (summary of 4 experiences)](#q1-deloitte-oa-pattern-summary-of-4-experiences)
 - [2026-11-26 · IIT Roorkee · FTE](#2026-11-26--iit-roorkee--fte)
@@ -117,6 +122,38 @@
 
 ---
 
+## 2026-11-28 · Unknown · Unknown · Interview
+
+### Q1. Interview process: usually 3 rounds
+
+Per 4 of 5 shared experiences, there are usually 3 rounds:
+
+- Round 1: case study / GD or resume based
+- Round 2: technical
+- Last round: HR
+
+The case study and GD topics are not given.
+
+<sub>Topics: HR & Behavioral, Guesstimates & Cases · Source: [chat, 28 Nov](../archive/deloitte-oa/2026-11.jsonl#L171) · Also asked at: Unknown (2026-11-28)</sub>
+
+## 2026-11-28 · Unknown · FTE · Analyst
+
+### Q1. Palindrome check
+
+Easy coding question on palindromes.
+
+_Only the topic was given; the full statement and input type are missing._
+
+<sub>Topics: Other · Source: [chat, 28 Nov](../archive/inter-iit/2026-11.jsonl#L1404)</sub>
+
+### Q2. Reverse a number
+
+Easy coding question: reverse number.
+
+_The full statement and constraints are missing._
+
+<sub>Topics: Math · Close variant: [LeetCode 7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) (Medium), reverse a number's digits; adds 32-bit overflow check · Source: [chat, 28 Nov](../archive/inter-iit/2026-11.jsonl#L1404)</sub>
+
 ## 2026-11-26 · Unknown · Unknown
 
 ### Q1. Deloitte OA pattern (summary of 4 experiences)
@@ -127,7 +164,7 @@ Summary based on 4 shared experiences.
 
 Full question statements are not given.
 
-<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/deloitte-oa/2026-11.jsonl#L151) · Also asked at: Unknown (2026-11-27)</sub>
+<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/deloitte-oa/2026-11.jsonl#L151) · Also asked at: Unknown ×3 (last 2026-11-28)</sub>
 
 ## 2026-11-26 · IIT Roorkee · FTE
 
@@ -155,7 +192,7 @@ Individual questions are not given.
 
 SQL joins came up in 4 experiences. The exact questions are not given.
 
-<sub>Topics: SQL · Source: [chat, 24 Nov](../archive/campus-nit-rourkela-placements/2026-11.jsonl#L31)</sub>
+<sub>Topics: SQL · Source: [chat, 24 Nov](../archive/campus-nit-rourkela-placements/2026-11.jsonl#L31) · Also asked at: Unknown (2026-11-28)</sub>
 
 ## 2026-11-20 · Unknown · FTE · Analyst · Interview
 
@@ -185,7 +222,7 @@ Write a SQL query for the highest salary.
 
 Technical interview (on-campus) covers OOPs, SQL (joins, salary queries), CS fundamentals (OS, DBMS), project discussion, and behavioral/situation-based questions. One experience also had Python-specific questions (args vs kwargs), REST API, Agile and SDLC since the resume was AI/ML based.
 
-<sub>Topics: OOP, SQL, OS/DBMS/CN MCQ · Source: [chat, 12 Nov](../archive/deloitte-oa/2026-11.jsonl#L113) · Also asked at: Unknown ×4 (last 2026-11-26)</sub>
+<sub>Topics: OOP, SQL, OS/DBMS/CN MCQ · Source: [chat, 12 Nov](../archive/deloitte-oa/2026-11.jsonl#L113) · Also asked at: Unknown ×8 (last 2026-11-28)</sub>
 
 ## 2026-11-10 · VNIT Nagpur · FTE · Other round
 

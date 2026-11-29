@@ -1,13 +1,15 @@
 # Moneyview
 
-**11 questions** · 11 drives · latest 27 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**12 questions** · 12 drives · latest 29 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 10 · [Aptitude](../topics/aptitude.md) 4 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [Python & Pandas](../topics/python-pandas.md) 1 · [Software Engineering](../topics/software-engineering.md) 1 · [Trees](../topics/trees.md) 1  
+**Asks about:** [OA Format](../topics/oa-format.md) 10 · [Aptitude](../topics/aptitude.md) 4 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [Python & Pandas](../topics/python-pandas.md) 2 · [Software Engineering](../topics/software-engineering.md) 1 · [Trees](../topics/trees.md) 1 · [ML/AI](../topics/ml-ai.md) 1  
 **Seen at:** IIT BHU, IIT Guwahati, IIT Kharagpur, IIT Roorkee, NIT Jamshedpur, NIT Surathkal, NIT Trichy
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · FTE · Data Scientist · Interview](#2026-11-29--unknown--fte--data-scientist--interview)
+  - [Normalisation, NumPy and data analysis tools](#q1-normalisation-numpy-and-data-analysis-tools)
 - [2026-11-26 · Unknown · FTE](#2026-11-26--unknown--fte)
   - [Moneyview OA coding pattern](#q1-moneyview-oa-coding-pattern)
 - [2026-11-26 · Unknown · Unknown](#2026-11-26--unknown--unknown)
@@ -35,6 +37,14 @@
 
 ---
 
+## 2026-11-29 · Unknown · FTE · Data Scientist · Interview
+
+### Q1. Normalisation, NumPy and data analysis tools
+
+A friend's first interview round asked questions on normalisation scores, then NumPy, and also on some data analysis tools. Exact questions are not given.
+
+<sub>Topics: ML/AI, Python & Pandas · Source: [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2868)</sub>
+
 ## 2026-11-26 · Unknown · FTE
 
 ### Q1. Moneyview OA coding pattern
@@ -46,7 +56,7 @@ As per 2 shared experiences, the OA had 2 coding questions:
 
 Individual questions not given.
 
-<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/moneyview-oa/2026-11.jsonl#L13) · Also asked at: Unknown (2026-11-26)</sub>
+<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/moneyview-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×2 (last 2026-11-29)</sub>
 
 ## 2026-11-26 · Unknown · Unknown
 
@@ -81,7 +91,7 @@ Summary based on 5 shared experiences:
 
 Individual questions not given.
 
-<sub>Topics: OA Format, OS/DBMS/CN MCQ, Software Engineering · Source: [chat, 24 Nov](../archive/inter-nit/2026-11.jsonl#L2452) · Also asked at: Unknown ×4 (last 2026-11-27)</sub>
+<sub>Topics: OA Format, OS/DBMS/CN MCQ, Software Engineering · Source: [chat, 24 Nov](../archive/inter-nit/2026-11.jsonl#L2452) · Also asked at: Unknown ×5 (last 2026-11-29)</sub>
 
 ## 2026-11-24 · NIT Trichy · FTE
 

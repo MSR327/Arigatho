@@ -1,15 +1,20 @@
 # Guesstimates & Cases
 
-72 questions from 24 companys, newest first. [← all topics](../README.md#topics)
+77 questions from 26 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Guesstimate: pizzas eaten in Delhi per day](../companies/accordion.md#q2-guesstimate-pizzas-eaten-in-delhi-per-day) |
+| 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [Market sizing for online education in India](../companies/pwc.md#q2-market-sizing-for-online-education-in-india) |
+| 2026-11-28 | [Navi](../companies/navi.md) | Unknown | [Guesstimate: smartphones sold in India](../companies/navi.md#q2-guesstimate-smartphones-sold-in-india) |
+| 2026-11-28 | [Navi](../companies/navi.md) | Unknown | [Guesstimate: street lights in Chennai](../companies/navi.md#q1-guesstimate-street-lights-in-chennai) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Product launch or market entry case](../companies/accordion.md#q2-product-launch-or-market-entry-case) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Guesstimate: active Instagram users in India](../companies/accordion.md#q1-guesstimate-active-instagram-users-in-india) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Consulting interview round order](../companies/accenture.md#q3-consulting-interview-round-order) |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Market entry and supply chain cases](../companies/accenture.md#q2-market-entry-and-supply-chain-cases) |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Guesstimate: coffee shops or smartphones sold](../companies/accenture.md#q1-guesstimate-coffee-shops-or-smartphones-sold) |
+| 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Interview process: usually 3 rounds](../companies/deloitte.md#q1-interview-process-usually-3-rounds) |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [Market entry case on an AI product](../companies/accenture.md#q1-market-entry-case-on-an-ai-product) |
 | 2026-11-27 | [Meesho](../companies/meesho.md) | Unknown | [Meesho analyst and business role interview topics](../companies/meesho.md#q1-meesho-analyst-and-business-role-interview-topics) |
 | 2026-11-27 | [Navi](../companies/navi.md) | Unknown | [Guesstimate: ATMs in Bangalore](../companies/navi.md#q5-guesstimate-atms-in-bangalore) |

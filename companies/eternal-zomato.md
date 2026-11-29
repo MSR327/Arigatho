@@ -1,6 +1,6 @@
 # Eternal (Zomato)
 
-**212 questions** · 113 drives · latest 27 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**213 questions** · 114 drives · latest 28 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 85 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Math](../topics/math.md) 13 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
@@ -8,6 +8,8 @@
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · IIT BHU · FTE · APM](#2026-11-28--iit-bhu--fte--apm)
+  - [What would you do as APM manager](#q1-what-would-you-do-as-apm-manager)
 - [2026-11-27 · VNIT Nagpur · FTE · APM](#2026-11-27--vnit-nagpur--fte--apm)
   - [Eternal APM OA pattern](#q1-eternal-apm-oa-pattern)
 - [2026-11-27 · IIT Guwahati · FTE · AM](#2026-11-27--iit-guwahati--fte--am)
@@ -338,6 +340,14 @@
 
 ---
 
+## 2026-11-28 · IIT BHU · FTE · APM
+
+### Q1. What would you do as APM manager
+
+What would you do as APM manager?
+
+<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2856)</sub>
+
 ## 2026-11-27 · VNIT Nagpur · FTE · APM
 
 ### Q1. Eternal APM OA pattern
@@ -347,7 +357,7 @@
 
 Exact questions were not given.
 
-<sub>Topics: OA Format, Aptitude, Guesstimates & Cases · Source: [chat, 27 Nov](../archive/inter-nit/2026-11.jsonl#L2726)</sub>
+<sub>Topics: OA Format, Aptitude, Guesstimates & Cases · Source: [chat, 27 Nov](../archive/inter-nit/2026-11.jsonl#L2726) · Also asked at: IIT BHU (2026-11-28)</sub>
 
 ## 2026-11-27 · IIT Guwahati · FTE · AM
 
@@ -555,7 +565,7 @@ Aptitude was very straightforward, with some questions meant to waste time. Ther
 
 15 questions in 25 minutes, basic aptitude and maths. There were no questions based on the Excel sheet.
 
-<sub>Topics: Aptitude, OA Format · Source: [chat, 13 Nov](../archive/eternal-oa/2026-11.jsonl#L138), [chat, 13 Nov](../archive/eternal-oa/2026-11.jsonl#L139)</sub>
+<sub>Topics: Aptitude, OA Format · Source: [chat, 13 Nov](../archive/eternal-oa/2026-11.jsonl#L138), [chat, 13 Nov](../archive/eternal-oa/2026-11.jsonl#L139) · Also asked at: IIT BHU (2026-11-28)</sub>
 
 ## 2026-11-12 · IIT Kharagpur/Kanpur · FTE · APM
 
@@ -727,7 +737,7 @@ The message was cut off here, so the rest of the statement (output and constrain
 
 Full problem statements were not given.
 
-<sub>Topics: OA Format, Aptitude, SQL · Source: [chat, 24 Nov](../archive/inter-nit/2026-11.jsonl#L2501)</sub>
+<sub>Topics: OA Format, Aptitude, SQL · Source: [chat, 24 Nov](../archive/inter-nit/2026-11.jsonl#L2501) · Also asked at: Unknown (2026-11-28)</sub>
 
 ## 2026-11-01 · IIT Roorkee · FTE · Product Analyst
 

@@ -1,6 +1,6 @@
 # NexusOne
 
-**3 questions** · 3 drives · latest 21 Nov 2026 · [← all companies](../README.md#companies)
+**3 questions** · 3 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 3 · [Strings](../topics/strings.md) 1 · [Graphs](../topics/graphs.md) 1 · [Arrays](../topics/arrays.md) 1 · [Trees](../topics/trees.md) 1  
 **Seen at:** IIT BHU, IIT Delhi
@@ -31,7 +31,7 @@
 
 Specific questions not given.
 
-<sub>Topics: OA Format · Source: [chat, 21 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L640)</sub>
+<sub>Topics: OA Format · Source: [chat, 21 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L640) · Also asked at: IIT BHU (2026-11-28)</sub>
 
 ## 2026-10-18 · IIT Delhi · FTE
 

@@ -1,6 +1,6 @@
 # HCLTech
 
-**5 questions** · 3 drives · latest 24 Nov 2026 · [← all companies](../README.md#companies)
+**5 questions** · 3 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OA Format](../topics/oa-format.md) 1 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1  
 **Seen at:** NIT Patna
@@ -63,4 +63,4 @@ Interviews mostly asked OOPs and core CS questions (per one account); another ac
 
 Prepare: Arrays, Strings, HashMap, Java/OOPS, SQL, DBMS, React, JavaScript, projects and REST APIs.
 
-<sub>Topics: OA Format · Source: [chat, 12 Nov](../archive/inter-nit/2026-11.jsonl#L1362) · Also asked at: Unknown (2026-11-24)</sub>
+<sub>Topics: OA Format · Source: [chat, 12 Nov](../archive/inter-nit/2026-11.jsonl#L1362) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>

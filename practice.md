@@ -247,6 +247,7 @@ For each OA coding question, the nearest problem on a practice site (LeetCode, G
 | [LeetCode 628. Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | [Microsoft](companies/microsoft.md#q2-maximum-product-of-three-numbers) (Unknown) | 1 |
 | [LeetCode 63. Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [AlgoQuant](companies/algoquant.md#q2-count-grid-routes-in-a-01-grid) (IIT Bombay) | 1 |
 | [LeetCode 660. Remove 9](https://leetcode.com/problems/remove-9/) | Hard | [Accenture](companies/accenture.md#q2-k-th-number-in-sequence-skipping-numbers-containing-digit-7) (NIT Delhi) | 1 |
+| [LeetCode 7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [Deloitte](companies/deloitte.md#q2-reverse-a-number) (Unknown) | 1 |
 | [LeetCode 704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Chargebee](companies/chargebee.md#q4-binary-search-task) (Unknown) | 1 |
 | [LeetCode 706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | [Adobe](companies/adobe.md#q6-implement-a-hashmap) (Unknown) | 1 |
 | [LeetCode 71. Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | [Capital One](companies/capital-one.md#q12-simplify-path) (MNNIT Allahabad) | 1 |

@@ -1,12 +1,17 @@
 # OA Format
 
-1020 questions from 185 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1033 questions from 187 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst interview pattern](../companies/accordion.md#q1-accordion-analyst-interview-pattern) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |
+| 2026-11-28 | [Nokia](../companies/nokia.md) | Unknown | [Nokia interview topics](../companies/nokia.md#q1-nokia-interview-topics) | |
+| 2026-11-28 | [Novartis](../companies/novartis.md) | IIT Hyderabad | [Novartis pen-and-paper test pattern](../companies/novartis.md#q1-novartis-pen-and-paper-test-pattern) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Accordion Data and AI Engineer OA pattern](../companies/accordion.md#q1-accordion-data-and-ai-engineer-oa-pattern) | |
+| 2026-11-28 | [InfoEdge](../companies/infoedge.md) | IIT BHU | [AI Scientist OA pattern: 40 ML MCQs](../companies/infoedge.md#q1-ai-scientist-oa-pattern-40-ml-mcqs) | |
 | 2026-11-28 | [Risa Labs](../companies/risa-labs.md) | IIT Kharagpur | [Risa Labs MTS OA format](../companies/risa-labs.md#q1-risa-labs-mts-oa-format) | |
 | 2026-11-27 | [Cognizant](../companies/cognizant.md) | Unknown | [Cognizant OA pattern summary](../companies/cognizant.md#q1-cognizant-oa-pattern-summary) | |
 | 2026-11-27 | [Capital One](../companies/capital-one.md) | IIT BHU | [Capital One hard question, about CF 1900](../companies/capital-one.md#q1-capital-one-hard-question-about-cf-1900) | |
@@ -55,6 +60,7 @@
 | 2026-11-26 | [Futures First](../companies/futures-first.md) | Unknown | [Futures First trainee OA pattern: MCQs and coding](../companies/futures-first.md#q1-futures-first-trainee-oa-pattern-mcqs-and-coding) | |
 | 2026-11-26 | [Schlumberger](../companies/schlumberger.md) | IIT BHU | [SLB software role OA pattern](../companies/schlumberger.md#q1-slb-software-role-oa-pattern) | |
 | 2026-11-26 | [Media.net](../companies/media-net.md) | Unknown | [Media.net OA pattern summary from shared experiences](../companies/media-net.md#q1-medianet-oa-pattern-summary-from-shared-experiences) | |
+| 2026-11-25 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [OA pattern: aptitude and 2 medium DSA](../companies/qualcomm.md#q1-oa-pattern-aptitude-and-2-medium-dsa) | |
 | 2026-11-25 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [CBA interview topics (summary of 5 experiences)](../companies/commonwealth-bank-of-australia.md#q1-cba-interview-topics-summary-of-5-experiences) | |
 | 2026-11-25 | [NoBroker](../companies/nobroker.md) | Unknown | [NoBroker Marketing Analyst rounds](../companies/nobroker.md#q1-nobroker-marketing-analyst-rounds) | |
 | 2026-11-25 | [ICICI](../companies/icici.md) | Unknown | [ICICI Bank OA pattern](../companies/icici.md#q1-icici-bank-oa-pattern) | |
@@ -166,6 +172,7 @@
 | 2026-11-19 | [Cars24](../companies/cars24.md) | IIT Kharagpur/Kanpur | [Transformer/BERT CSV encode-decode pipeline](../companies/cars24.md#q1-transformerbert-csv-encode-decode-pipeline) | |
 | 2026-11-19 | [Cisco](../companies/cisco.md) | VNIT Nagpur | [Cisco VLSI question topics](../companies/cisco.md#q1-cisco-vlsi-question-topics) | |
 | 2026-11-19 | [ICICI](../companies/icici.md) | Unknown | [OA platform and proctoring details](../companies/icici.md#q1-oa-platform-and-proctoring-details) | |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System Engineer ML interview topics](../companies/qualcomm.md#q1-system-engineer-ml-interview-topics) | |
 | 2026-11-18 | [Wabtec](../companies/wabtec.md) | NIT Surathkal | [Wabtec OA structure](../companies/wabtec.md#q1-wabtec-oa-structure) | |
 | 2026-11-18 | [Rackspace Technology](../companies/rackspace-technology.md) | IIT Roorkee | [Rackspace OA format](../companies/rackspace-technology.md#q2-rackspace-oa-format) | |
 | 2026-11-18 | [Tredence](../companies/tredence.md) | Unknown | [Tredence OA and SpeechX process](../companies/tredence.md#q1-tredence-oa-and-speechx-process) | |
@@ -432,6 +439,7 @@
 | 2026-11-07 | [Media.net](../companies/media-net.md) | MNNIT Allahabad | [Media.net Product Analyst OA sections](../companies/media-net.md#q1-medianet-product-analyst-oa-sections) | |
 | 2026-11-07 | [Unknown](../companies/unknown.md) | Unknown | [Expected OA sections and topics (AlgoQuant)](../companies/unknown.md#q1-expected-oa-sections-and-topics-algoquant) | |
 | 2026-11-07 | [Denso](../companies/denso.md) | Unknown | [Denso OA sections and topics](../companies/denso.md#q1-denso-oa-sections-and-topics) | |
+| 2026-11-06 | [Phnx Securities](../companies/phnx-securities.md) | IIT Delhi | [Phnx Research OA pattern: coding and quant aptitude](../companies/phnx-securities.md#q1-phnx-research-oa-pattern-coding-and-quant-aptitude) | |
 | 2026-11-06 | [BlackRock](../companies/blackrock.md) | IIT BHU | [BlackRock AI/ML MCQ section](../companies/blackrock.md#q3-blackrock-aiml-mcq-section) | |
 | 2026-11-06 | [Fujitsu](../companies/fujitsu.md) | IIT Kharagpur/Kanpur | [Fujitsu OA pattern](../companies/fujitsu.md#q1-fujitsu-oa-pattern) | |
 | 2026-11-06 | [MathWorks](../companies/mathworks.md) | IIT Hyderabad | [MathWorks OA pattern](../companies/mathworks.md#q1-mathworks-oa-pattern) | |
@@ -486,6 +494,7 @@
 | 2026-11-05 | [Amazon](../companies/amazon.md) | NIT Raipur | [Amazon SDE OA pattern](../companies/amazon.md#q1-amazon-sde-oa-pattern) | |
 | 2026-11-05 | [Capital One](../companies/capital-one.md) | Unknown | [Capital One round 2 pattern](../companies/capital-one.md#q1-capital-one-round-2-pattern) | |
 | 2026-11-05 | [Capital One](../companies/capital-one.md) | Unknown | [Capital One round 2 pattern](../companies/capital-one.md#q1-capital-one-round-2-pattern-1) | |
+| 2026-11-04 | [Navi](../companies/navi.md) | Unknown | [OA pattern: quant, logical and verbal heavy](../companies/navi.md#q1-oa-pattern-quant-logical-and-verbal-heavy) | |
 | 2026-11-04 | [Qualcomm](../companies/qualcomm.md) | NIT Kurukshetra | [Qualcomm OA topics](../companies/qualcomm.md#q1-qualcomm-oa-topics) | |
 | 2026-11-04 | [Cognizant](../companies/cognizant.md) | IIT BHU | [String problem (first DSA question)](../companies/cognizant.md#q5-string-problem-first-dsa-question) | |
 | 2026-11-04 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | IIT Roorkee | [CBA OA round 2 format](../companies/commonwealth-bank-of-australia.md#q1-cba-oa-round-2-format) | |
@@ -730,6 +739,7 @@
 | 2026-10-27 | [Accenture](../companies/accenture.md) | IIT Dhanbad | [Verbal and written communication assessment](../companies/accenture.md#q1-verbal-and-written-communication-assessment) | |
 | 2026-10-27 | [Accenture](../companies/accenture.md) | MNNIT Allahabad | [Communication assessment sections](../companies/accenture.md#q1-communication-assessment-sections) | |
 | 2026-10-27 | [Microsoft](../companies/microsoft.md) | NIT Allahabad (MNNIT) | [Software Engineer Apprentice OA pattern](../companies/microsoft.md#q1-software-engineer-apprentice-oa-pattern) | |
+| 2026-10-26 | [PwC](../companies/pwc.md) | Unknown | [PwC associate consultant OA pattern](../companies/pwc.md#q1-pwc-associate-consultant-oa-pattern) | |
 | 2026-10-26 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Delhi | [OA structure and MCQ topics](../companies/eternal-zomato.md#q4-oa-structure-and-mcq-topics) | |
 | 2026-10-26 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Guwahati | [DS role OA pattern](../companies/eternal-zomato.md#q1-ds-role-oa-pattern) | |
 | 2026-10-26 | [Juspay](../companies/juspay.md) | IIT Delhi | [Round 1 coding questions (graph, sliding window, binary tree)](../companies/juspay.md#q1-round-1-coding-questions-graph-sliding-window-binary-tree) | |
@@ -879,6 +889,7 @@
 | 2026-10-17 | [Accenture](../companies/accenture.md) | IIT Hyderabad | [Accenture OA platform and sections](../companies/accenture.md#q4-accenture-oa-platform-and-sections) | |
 | 2026-10-17 | [Cashfree](../companies/cashfree.md) | IIT BHU | [Cashfree OA topics](../companies/cashfree.md#q1-cashfree-oa-topics) | |
 | 2026-10-17 | [Accenture](../companies/accenture.md) | MNNIT Allahabad | [AI & Data Tech Grad OA: DSA + AI/ML MCQs](../companies/accenture.md#q1-ai--data-tech-grad-oa-dsa--aiml-mcqs) | |
+| 2026-10-17 | [Novartis](../companies/novartis.md) | Unknown | [Novartis off-campus SWE OA pattern](../companies/novartis.md#q1-novartis-off-campus-swe-oa-pattern) | |
 | 2026-10-17 | [NexusOne](../companies/nexusone.md) | IIT BHU | [NexusOne OA pattern (IIT BHU)](../companies/nexusone.md#q1-nexusone-oa-pattern-iit-bhu) | |
 | 2026-10-16 | [Accenture](../companies/accenture.md) | IIT Dhanbad | [Elite Technology Engineer process: OA + communication rounds](../companies/accenture.md#q4-elite-technology-engineer-process-oa--communication-rounds) | |
 | 2026-10-16 | [ICICI](../companies/icici.md) | NIT Silchar | [ICICI Tech OA topics](../companies/icici.md#q1-icici-tech-oa-topics) | |
@@ -968,11 +979,13 @@
 | 2026-10-03 | [Dell](../companies/dell.md) | IIT Kharagpur/Kanpur | [Dell OA pattern](../companies/dell.md#q1-dell-oa-pattern) | |
 | 2026-10-03 | [NxtWave](../companies/nxtwave.md) | IIT Kharagpur/Kanpur | [NxtWave OA coding topic](../companies/nxtwave.md#q1-nxtwave-oa-coding-topic) | ≈ [LC 200](https://leetcode.com/problems/number-of-islands/) Medium |
 | 2026-10-03 | [InMobi](../companies/inmobi.md) | MNNIT Allahabad | [InMobi SDE OA pattern](../companies/inmobi.md#q1-inmobi-sde-oa-pattern) | |
+| 2026-10-02 | [Nokia](../companies/nokia.md) | NIT Raipur | [Nokia HackerEarth OA pattern](../companies/nokia.md#q1-nokia-hackerearth-oa-pattern) | |
 | 2026-10-02 | [Optum](../companies/optum.md) | NIT Warangal | [Optum OA pattern: frontend and backend debugging](../companies/optum.md#q1-optum-oa-pattern-frontend-and-backend-debugging) | |
 | 2026-10-02 | [Accenture](../companies/accenture.md) | NIT Patna | [Accenture OA pattern (ATE / Advanced Application Engineering)](../companies/accenture.md#q1-accenture-oa-pattern-ate--advanced-application-engineering) | |
 | 2026-10-02 | [Siemens EDA](../companies/siemens-eda.md) | IIT Kharagpur/Kanpur | [Siemens EDA OA mechanical MCQs](../companies/siemens-eda.md#q1-siemens-eda-oa-mechanical-mcqs) | |
 | 2026-10-01 | [ICICI](../companies/icici.md) | NIT Trichy | [ICICI OA format and topics](../companies/icici.md#q1-icici-oa-format-and-topics) | |
 | 2026-10-01 | [Accenture](../companies/accenture.md) | IIT BHU | [Accenture OA pattern: no DSA, front end/back end/SQL](../companies/accenture.md#q1-accenture-oa-pattern-no-dsa-front-endback-endsql) | |
+| 2026-09-30 | [Novartis](../companies/novartis.md) | Delhi Technological University | [Novartis data science OA pattern](../companies/novartis.md#q1-novartis-data-science-oa-pattern) | |
 | 2026-09-30 | [Kickdrum](../companies/kickdrum.md) | IIT Patna | [OA format and MCQ topics](../companies/kickdrum.md#q3-oa-format-and-mcq-topics) | |
 | 2026-09-29 | [Squarepoint](../companies/squarepoint.md) | IIT BHU | [Infrastructure role OA format](../companies/squarepoint.md#q1-infrastructure-role-oa-format) | |
 | 2026-09-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Dhanbad | [OA format: SDE OA](../companies/eternal-zomato.md#q3-oa-format-sde-oa) | |

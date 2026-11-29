@@ -1,13 +1,18 @@
 # Capital One
 
-**43 questions** · 21 drives · latest 27 Nov 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**47 questions** · 22 drives · latest 28 Nov 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 12 · [Arrays](../topics/arrays.md) 12 · [Graphs](../topics/graphs.md) 6 · [Math](../topics/math.md) 5 · [Software Engineering](../topics/software-engineering.md) 5 · [Sliding Window](../topics/sliding-window.md) 3 · [DP](../topics/dp.md) 3 · [OOP](../topics/oop.md) 3 · +12 more  
+**Asks about:** [Arrays](../topics/arrays.md) 13 · [OA Format](../topics/oa-format.md) 12 · [Graphs](../topics/graphs.md) 7 · [Software Engineering](../topics/software-engineering.md) 7 · [Math](../topics/math.md) 5 · [DP](../topics/dp.md) 4 · [Sliding Window](../topics/sliding-window.md) 3 · [OOP](../topics/oop.md) 3 · +14 more  
 **Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +2 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Interview](#2026-11-28--unknown--unknown--interview)
+  - [Interview flow: projects, then DSA](#q1-interview-flow-projects-then-dsa)
+  - [System design: short URL service](#q2-system-design-short-url-service)
+  - [LLD + HLD of a payment gateway, OS/DBMS](#q3-lld--hld-of-a-payment-gateway-osdbms)
+  - [Behavioral round](#q4-behavioral-round)
 - [2026-11-27 · IIT Kharagpur/Kanpur · FTE](#2026-11-27--iit-kharagpurkanpur--fte)
   - [Capital One round 2: two questions](#q1-capital-one-round-2-two-questions)
 - [2026-11-27 · IIT BHU · FTE](#2026-11-27--iit-bhu--fte)
@@ -76,6 +81,34 @@
 </details>
 
 ---
+
+## 2026-11-28 · Unknown · Unknown · Interview
+
+### Q1. Interview flow: projects, then DSA
+
+Summary drawn from 4 shared experiences: interviews start with projects, then DSA, such as medium array, string, DP or graph problems.
+
+Specific DSA problem statements are not given.
+
+<sub>Topics: Arrays, DP, Graphs · Source: [chat, 28 Nov](../archive/capital-one-oa/2026-11.jsonl#L124)</sub>
+
+### Q2. System design: short URL service
+
+System design came up in 2 experiences, e.g. a short URL service.
+
+<sub>Topics: Software Engineering · Source: [chat, 28 Nov](../archive/capital-one-oa/2026-11.jsonl#L124)</sub>
+
+### Q3. LLD + HLD of a payment gateway, OS/DBMS
+
+One experience also had LLD + HLD (payment gateway) and OS/DBMS topics such as ACID and threading.
+
+<sub>Topics: Software Engineering, OS/DBMS/CN MCQ · Source: [chat, 28 Nov](../archive/capital-one-oa/2026-11.jsonl#L124)</sub>
+
+### Q4. Behavioral round
+
+A behavioral round came up in 2 experiences. Specific questions are not given.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/capital-one-oa/2026-11.jsonl#L124)</sub>
 
 ## 2026-11-27 · IIT Kharagpur/Kanpur · FTE
 

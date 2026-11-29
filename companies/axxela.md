@@ -1,13 +1,15 @@
 # Axxela
 
-**9 questions** · 4 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
+**10 questions** · 5 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 6 · [OA Format](../topics/oa-format.md) 3 · [Math](../topics/math.md) 1 · [Finance](../topics/finance.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
+**Asks about:** [Aptitude](../topics/aptitude.md) 6 · [OA Format](../topics/oa-format.md) 3 · [Finance](../topics/finance.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · [Math](../topics/math.md) 1  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Roorkee, SVNIT Surat
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · FTE · Interview](#2026-11-28--unknown--fte--interview)
+  - [Market events, why finance and risk appetite](#q1-market-events-why-finance-and-risk-appetite)
 - [2026-11-25 · Unknown · Unknown · Interview](#2026-11-25--unknown--unknown--interview)
   - [Axxela interview rounds (summary of 5 experiences)](#q1-axxela-interview-rounds-summary-of-5-experiences)
 - [2026-11-10 · IIT BHU · FTE](#2026-11-10--iit-bhu--fte)
@@ -26,6 +28,14 @@
 
 ---
 
+## 2026-11-28 · Unknown · FTE · Interview
+
+### Q1. Market events, why finance and risk appetite
+
+Common interview topics: current market events, why finance, and risk appetite.
+
+<sub>Topics: Finance, HR & Behavioral · Source: [chat, 28 Nov](../archive/inter-iit/2026-11.jsonl#L1415)</sub>
+
 ## 2026-11-25 · Unknown · Unknown · Interview
 
 ### Q1. Axxela interview rounds (summary of 5 experiences)
@@ -38,7 +48,7 @@ From 5 shared experiences, Axxela interviews are 3 rounds:
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×3 (last 2026-11-28)</sub>
+<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×4 (last 2026-11-28)</sub>
 
 ## 2026-11-10 · IIT BHU · FTE
 

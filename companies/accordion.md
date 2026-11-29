@@ -1,8 +1,8 @@
 # Accordion
 
-**50 questions** · 20 drives · latest 28 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**52 questions** · 21 drives · latest 28 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 16 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 10 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
+**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 17 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 11 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +5 more
 
 <details>
@@ -15,6 +15,9 @@
   - [Product launch or market entry case](#q2-product-launch-or-market-entry-case)
   - [Easy SQL queries](#q3-easy-sql-queries)
   - [Resume, internship and fit questions](#q4-resume-internship-and-fit-questions)
+- [2026-11-28 · Unknown · FTE · Data and AI Analyst 2 · Interview](#2026-11-28--unknown--fte--data-and-ai-analyst-2--interview)
+  - [Accordion analyst interview pattern](#q1-accordion-analyst-interview-pattern)
+  - [Guesstimate: pizzas eaten in Delhi per day](#q2-guesstimate-pizzas-eaten-in-delhi-per-day)
 - [2026-11-28 · IIT Kharagpur/Kanpur · FTE · Data and AI Engineer](#2026-11-28--iit-kharagpurkanpur--fte--data-and-ai-engineer)
   - [Accordion Data and AI Engineer OA pattern](#q1-accordion-data-and-ai-engineer-oa-pattern)
   - [Diamond sums in a matrix](#q2-diamond-sums-in-a-matrix)
@@ -91,7 +94,7 @@ Summary from 2 shared experiences: the OA had guesstimates plus some quant and l
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Guesstimates & Cases, Aptitude · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7)</sub>
+<sub>Topics: OA Format, Guesstimates & Cases, Aptitude · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
 
 ## 2026-11-28 · Unknown · Unknown · Analyst · Interview
 
@@ -99,7 +102,7 @@ Specific questions are not given.
 
 Guesstimate the number of active Instagram users in India.
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
 
 ### Q2. Product launch or market entry case
 
@@ -118,6 +121,22 @@ A few SQL queries, mostly easy. Exact queries not given.
 CV grilling on internship impact, resume discussion and fit questions. Summary from 2 shared experiences: 2 rounds, mostly technical + fit.
 
 <sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L7), [chat, 28 Nov](../archive/accordion-oa/2026-11.jsonl#L9)</sub>
+
+## 2026-11-28 · Unknown · FTE · Data and AI Analyst 2 · Interview
+
+### Q1. Accordion analyst interview pattern
+
+Summary of analyst roles from 2 shared experiences:
+
+- Interview: case study + guesstimate + SQL + projects/resume discussion
+
+<sub>Topics: OA Format · Source: [chat, 28 Nov](../archive/inter-iit/2026-11.jsonl#L1424) · Also asked at: Unknown (2026-11-28)</sub>
+
+### Q2. Guesstimate: pizzas eaten in Delhi per day
+
+Guesstimate the number of pizzas eaten in Delhi per day.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/inter-iit/2026-11.jsonl#L1424)</sub>
 
 ## 2026-11-28 · IIT Kharagpur/Kanpur · FTE · Data and AI Engineer
 

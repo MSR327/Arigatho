@@ -1,10 +1,12 @@
 # OOP
 
-55 questions from 34 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+57 questions from 35 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Juspay](../companies/juspay.md) | Unknown | [Low-level design: parking lot type design](../companies/juspay.md#q1-low-level-design-parking-lot-type-design) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
+| 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |
 | 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Low-level design of a parking lot](../companies/american-express.md#q2-low-level-design-of-a-parking-lot) | |
 | 2026-11-27 | [IBM](../companies/ibm.md) | Unknown | [IBM SDE interview topics summary](../companies/ibm.md#q1-ibm-sde-interview-topics-summary) | [LC 215](https://leetcode.com/problems/kth-largest-element-in-an-array/) Medium |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Low-level design such as a parking lot](../companies/microsoft.md#q4-low-level-design-such-as-a-parking-lot) | |

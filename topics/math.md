@@ -1,9 +1,10 @@
 # Math
 
-235 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+236 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Reverse a number](../companies/deloitte.md#q2-reverse-a-number) | [LC 7](https://leetcode.com/problems/reverse-integer/) Medium |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Probability and basic DSA questions](../companies/mastercard.md#q5-probability-and-basic-dsa-questions) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [Probability puzzles](../companies/point72.md#q4-probability-puzzles) | |
 | 2026-11-27 | [InfoEdge](../companies/infoedge.md) | Unknown | [InfoEdge AI Scientist interview topics](../companies/infoedge.md#q1-infoedge-ai-scientist-interview-topics) | |

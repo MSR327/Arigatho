@@ -1,17 +1,27 @@
 # Qualcomm
 
-**8 questions** · 8 drives · latest 27 Nov 2026 · [← all companies](../README.md#companies)
+**14 questions** · 12 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 8 · [ML/AI](../topics/ml-ai.md) 1 · [Digital Electronics](../topics/digital-electronics.md) 1 · [Aptitude](../topics/aptitude.md) 1  
-**Seen at:** IIIT Hyderabad, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Roorkee, MNNIT Allahabad, NIT Karnataka Surathkal +2 more
+**Asks about:** [OA Format](../topics/oa-format.md) 11 · [ML/AI](../topics/ml-ai.md) 4 · [Software Engineering](../topics/software-engineering.md) 2 · [Digital Electronics](../topics/digital-electronics.md) 1 · [Aptitude](../topics/aptitude.md) 1 · [DP](../topics/dp.md) 1 · [Graphs](../topics/graphs.md) 1 · [OOP](../topics/oop.md) 1 · +2 more  
+**Seen at:** IIIT Hyderabad, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Roorkee, MNNIT Allahabad +3 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Software · Interview](#2026-11-28--unknown--unknown--software--interview)
+  - [Software interview topics: DSA, C++, OS](#q1-software-interview-topics-dsa-c-os)
+- [2026-11-28 · IIT Kharagpur/Kanpur · FTE · Modem Firmware · Interview](#2026-11-28--iit-kharagpurkanpur--fte--modem-firmware--interview)
+  - [Modem firmware interview: communication topics](#q1-modem-firmware-interview-communication-topics)
 - [2026-11-27 · Netaji Subhas University of Technology · FTE · Hardware · Interview](#2026-11-27--netaji-subhas-university-of-technology--fte--hardware--interview)
   - [Qualcomm hardware interview topics](#q1-qualcomm-hardware-interview-topics)
+- [2026-11-25 · IIT Delhi · FTE · System Engineer - ML](#2026-11-25--iit-delhi--fte--system-engineer---ml)
+  - [OA pattern: aptitude and 2 medium DSA](#q1-oa-pattern-aptitude-and-2-medium-dsa)
 - [2026-11-20 · IIT Kharagpur/Kanpur · FTE · Multimedia](#2026-11-20--iit-kharagpurkanpur--fte--multimedia)
   - [Qualcomm multimedia OA pattern](#q1-qualcomm-multimedia-oa-pattern)
+- [2026-11-18 · IIT Delhi · FTE · System Engineer - ML · Interview](#2026-11-18--iit-delhi--fte--system-engineer---ml--interview)
+  - [System Engineer ML interview topics](#q1-system-engineer-ml-interview-topics)
+  - [Explain CNNs and RNNs from scratch](#q2-explain-cnns-and-rnns-from-scratch)
+  - [System design for an ML product](#q3-system-design-for-an-ml-product)
 - [2026-11-09 · IIT Kharagpur/Kanpur · FTE · Software](#2026-11-09--iit-kharagpurkanpur--fte--software)
   - [Qualcomm software OA content](#q1-qualcomm-software-oa-content)
 - [2026-11-07 · IIT Roorkee · FTE · SDE](#2026-11-07--iit-roorkee--fte--sde)
@@ -29,6 +39,27 @@
 
 ---
 
+## 2026-11-28 · Unknown · Unknown · Software · Interview
+
+### Q1. Software interview topics: DSA, C++, OS
+
+From 4 shared experiences:
+
+- Interviews were 3 to 4 rounds, mostly DSA + projects + C++ (pointers, memory, virtual functions).
+- OS came up in 3 experiences (paging, segmentation, cache).
+
+<sub>Topics: OA Format, OOP, OS/DBMS/CN MCQ · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L65)</sub>
+
+## 2026-11-28 · IIT Kharagpur/Kanpur · FTE · Modem Firmware · Interview
+
+### Q1. Modem firmware interview: communication topics
+
+The modem firmware interview is not SDE or software related; it covers communication, basically information theory, detection, etc.
+
+Specific questions were not given.
+
+<sub>Topics: Communication · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L67)</sub>
+
 ## 2026-11-27 · Netaji Subhas University of Technology · FTE · Hardware · Interview
 
 ### Q1. Qualcomm hardware interview topics
@@ -39,6 +70,16 @@ Exact questions were not shared.
 
 <sub>Topics: Digital Electronics, Aptitude, OA Format · Source: [chat, 27 Nov](../archive/qualcomm-oa/2026-11.jsonl#L60)</sub>
 
+## 2026-11-25 · IIT Delhi · FTE · System Engineer - ML
+
+### Q1. OA pattern: aptitude and 2 medium DSA
+
+As per 1 shared experience, the OA had aptitude + 2 medium DSA questions (one DP, one graph).
+
+The exact problem statements were not given.
+
+<sub>Topics: OA Format, DP, Graphs · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L63), [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L68) · Also asked at: Unknown (2026-11-28)</sub>
+
 ## 2026-11-20 · IIT Kharagpur/Kanpur · FTE · Multimedia
 
 ### Q1. Qualcomm multimedia OA pattern
@@ -46,6 +87,31 @@ Exact questions were not shared.
 Candidates chose one of three tracks: ML, Digital, or Communication. The rest of the test was aptitude, plus a section based on the chosen track. The ML section asked basic ML and some DL/RL.
 
 <sub>Topics: OA Format · Source: [chat, 20 Nov](../archive/inter-nit/2026-11.jsonl#L2219) · Also asked at: Unknown (2026-11-22)</sub>
+
+## 2026-11-18 · IIT Delhi · FTE · System Engineer - ML · Interview
+
+### Q1. System Engineer ML interview topics
+
+As per 1 shared experience, there were 4 rounds. Topics: DSA, ML concepts, system design, projects, probability.
+
+- Round 1: heavy on DSA + ML projects.
+- Round 2: system design for an ML product.
+
+<sub>Topics: OA Format, ML/AI, Software Engineering · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L63), [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L68)</sub>
+
+### Q2. Explain CNNs and RNNs from scratch
+
+Explain CNNs and RNNs from scratch, with derivations.
+
+<sub>Topics: ML/AI · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L63), [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L68)</sub>
+
+### Q3. System design for an ML product
+
+System design for an ML product.
+
+The specific product was not mentioned.
+
+<sub>Topics: ML/AI, Software Engineering · Source: [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L63), [chat, 28 Nov](../archive/qualcomm-oa/2026-11.jsonl#L68)</sub>
 
 ## 2026-11-09 · IIT Kharagpur/Kanpur · FTE · Software
 

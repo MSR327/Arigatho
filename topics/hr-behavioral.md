@@ -1,13 +1,19 @@
 # HR & Behavioral
 
-111 questions from 54 companys, newest first. [← all topics](../README.md#topics)
+117 questions from 56 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
+| 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [HR round: fitment, strengths and salary](../companies/pwc.md#q3-hr-round-fitment-strengths-and-salary) | |
+| 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [Group discussion on a social topic](../companies/pwc.md#q1-group-discussion-on-a-social-topic) | |
+| 2026-11-28 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT BHU | [What would you do as APM manager](../companies/eternal-zomato.md#q1-what-would-you-do-as-apm-manager) | |
+| 2026-11-28 | [Axxela](../companies/axxela.md) | Unknown | [Market events, why finance and risk appetite](../companies/axxela.md#q1-market-events-why-finance-and-risk-appetite) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Resume, internship and fit questions](../companies/accordion.md#q4-resume-internship-and-fit-questions) | |
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Behavioral round](../companies/capital-one.md#q4-behavioral-round) | |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | Unknown | [Consulting interview round order](../companies/accenture.md#q3-consulting-interview-round-order) | |
 | 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Projects and basic DBMS](../companies/american-express.md#q3-projects-and-basic-dbms) | |
+| 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Interview process: usually 3 rounds](../companies/deloitte.md#q1-interview-process-usually-3-rounds) | |
 | 2026-11-28 | [American Express](../companies/american-express.md) | IIT Delhi | [Amex DS interview: resume and technical](../companies/american-express.md#q1-amex-ds-interview-resume-and-technical) | |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [HR round](../companies/accenture.md#q3-hr-round) | |
 | 2026-11-27 | [Meesho](../companies/meesho.md) | Unknown | [Meesho analyst and business role interview topics](../companies/meesho.md#q1-meesho-analyst-and-business-role-interview-topics) | |

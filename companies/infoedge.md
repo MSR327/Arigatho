@@ -1,13 +1,15 @@
 # InfoEdge
 
-**41 questions** · 13 drives · latest 27 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**42 questions** · 14 drives · latest 28 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 9 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 6 · [ML/AI](../topics/ml-ai.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Aptitude](../topics/aptitude.md) 4 · [Strings](../topics/strings.md) 4 · [Python & Pandas](../topics/python-pandas.md) 4 · +13 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 10 · [ML/AI](../topics/ml-ai.md) 7 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Aptitude](../topics/aptitude.md) 4 · [Strings](../topics/strings.md) 4 · [Python & Pandas](../topics/python-pandas.md) 4 · +13 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Roorkee, MNNIT Allahabad, NIT Kurukshetra +3 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · IIT BHU · FTE · AI Scientist](#2026-11-28--iit-bhu--fte--ai-scientist)
+  - [AI Scientist OA pattern: 40 ML MCQs](#q1-ai-scientist-oa-pattern-40-ml-mcqs)
 - [2026-11-27 · Unknown · Unknown · AI Scientist · Interview](#2026-11-27--unknown--unknown--ai-scientist--interview)
   - [InfoEdge AI Scientist interview topics](#q1-infoedge-ai-scientist-interview-topics)
 - [2026-11-26 · Thapar Institute of Engineering and Technology · FTE · Interview](#2026-11-26--thapar-institute-of-engineering-and-technology--fte--interview)
@@ -66,6 +68,14 @@
 </details>
 
 ---
+
+## 2026-11-28 · IIT BHU · FTE · AI Scientist
+
+### Q1. AI Scientist OA pattern: 40 ML MCQs
+
+At IIT BHU the OA had 40 ML MCQs and no coding question.
+
+<sub>Topics: OA Format, ML/AI · Source: [chat, 28 Nov](../archive/info-edge-oa/2026-11.jsonl#L25)</sub>
 
 ## 2026-11-27 · Unknown · Unknown · AI Scientist · Interview
 

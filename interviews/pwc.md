@@ -1,6 +1,6 @@
 # PwC: interviews
 
-**1 written experience**, newest first · [← all companies](README.md)
+**1 written experience**, newest first · [OA questions](../companies/pwc.md) · [← all companies](README.md)
 
 ## 2025-26 season · Associate Cloud Engineering, Data & Analytics (CEDA) · IIT Kanpur · on-campus
 

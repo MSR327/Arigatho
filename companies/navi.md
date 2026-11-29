@@ -1,13 +1,16 @@
 # Navi
 
-**54 questions** · 28 drives · latest 27 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**57 questions** · 30 drives · latest 28 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 14 · [Arrays](../topics/arrays.md) 11 · [Aptitude](../topics/aptitude.md) 10 · [Graphs](../topics/graphs.md) 7 · [Strings](../topics/strings.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · [Math](../topics/math.md) 4 · +9 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 15 · [Arrays](../topics/arrays.md) 11 · [Aptitude](../topics/aptitude.md) 11 · [Graphs](../topics/graphs.md) 7 · [Strings](../topics/strings.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · +10 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +4 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-28 · Unknown · Unknown · Business Analyst · Interview](#2026-11-28--unknown--unknown--business-analyst--interview)
+  - [Guesstimate: street lights in Chennai](#q1-guesstimate-street-lights-in-chennai)
+  - [Guesstimate: smartphones sold in India](#q2-guesstimate-smartphones-sold-in-india)
 - [2026-11-27 · Unknown · FTE · APM · Interview](#2026-11-27--unknown--fte--apm--interview)
   - [Discussion on projects (fintech)](#q1-discussion-on-projects-fintech)
   - [SQL join and aggregate queries](#q2-sql-join-and-aggregate-queries)
@@ -45,6 +48,8 @@
   - [Navi Data Science OA topics](#q1-navi-data-science-oa-topics)
 - [2026-11-05 · IIT BHU · FTE · SDE](#2026-11-05--iit-bhu--fte--sde)
   - [Sum of nodes with exactly two children in a binary tree](#q1-sum-of-nodes-with-exactly-two-children-in-a-binary-tree)
+- [2026-11-04 · Unknown · Unknown · Business Analyst](#2026-11-04--unknown--unknown--business-analyst)
+  - [OA pattern: quant, logical and verbal heavy](#q1-oa-pattern-quant-logical-and-verbal-heavy)
 - [2026-11-04 · IIT Hyderabad · FTE](#2026-11-04--iit-hyderabad--fte)
   - [Coordinate in diagonal zigzag filled square grid](#q1-coordinate-in-diagonal-zigzag-filled-square-grid)
 - [2026-11-03 · IIT Guwahati · FTE · SDE](#2026-11-03--iit-guwahati--fte--sde)
@@ -94,6 +99,22 @@
 </details>
 
 ---
+
+## 2026-11-28 · Unknown · Unknown · Business Analyst · Interview
+
+### Q1. Guesstimate: street lights in Chennai
+
+Guesstimate the number of street lights in Chennai.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/navi-oa/2026-11.jsonl#L18)</sub>
+
+### Q2. Guesstimate: smartphones sold in India
+
+Guesstimate the number of smartphones sold in India.
+
+The time period was not specified.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/navi-oa/2026-11.jsonl#L18)</sub>
 
 ## 2026-11-27 · Unknown · FTE · APM · Interview
 
@@ -160,7 +181,7 @@ Summary of 5 shared experiences:
 
 Exact questions were not given.
 
-<sub>Topics: OA Format, Guesstimates & Cases, SQL · Source: [chat, 25 Nov](../archive/navi-oa/2026-11.jsonl#L2) · Also asked at: Unknown (2026-11-27)</sub>
+<sub>Topics: OA Format, Guesstimates & Cases, SQL · Source: [chat, 25 Nov](../archive/navi-oa/2026-11.jsonl#L2) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
 
 ## 2026-11-06 · IIT Hyderabad · FTE
 
@@ -301,6 +322,14 @@ Task: Find the sum of the values of all nodes that have exactly two children (bo
 Note: there was an incorrect test case in the original data (`n = 3, s = 10, pos = ["LL", "R"], val = [5, 6]`), invalid because node `LL` requires its parent `L` to exist but no node at `L` is provided.
 
 <sub>Topics: Trees · Same idea: [LeetCode 1161. Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) (Medium), binary tree traversal summing nodes by child condition · Source: [chat, 6 Nov](../archive/campus-iit-kanpur-placements/2026-11.jsonl#L120)</sub>
+
+## 2026-11-04 · Unknown · Unknown · Business Analyst
+
+### Q1. OA pattern: quant, logical and verbal heavy
+
+As per 2 experiences, the OA on Nov 4 was heavy on quant, logical and verbal.
+
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 28 Nov](../archive/navi-oa/2026-11.jsonl#L18)</sub>
 
 ## 2026-11-04 · IIT Hyderabad · FTE
 

@@ -1,10 +1,13 @@
 # Software Engineering
 
-86 questions from 39 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+91 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Juspay](../companies/juspay.md) | Unknown | [Low-level design: parking lot type design](../companies/juspay.md#q1-low-level-design-parking-lot-type-design) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [LLD + HLD of a payment gateway, OS/DBMS](../companies/capital-one.md#q3-lld--hld-of-a-payment-gateway-osdbms) | |
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [System design: short URL service](../companies/capital-one.md#q2-system-design-short-url-service) | |
 | 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Low-level design of a parking lot](../companies/american-express.md#q2-low-level-design-of-a-parking-lot) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [LLD/HLD design](../companies/point72.md#q3-lldhld-design) | |
 | 2026-11-27 | [Paytm](../companies/paytm.md) | Unknown | [Basic HLD/LLD system design](../companies/paytm.md#q2-basic-hldlld-system-design) | |
@@ -20,6 +23,8 @@
 | 2026-11-24 | [Amazon](../companies/amazon.md) | IIT Roorkee | [Development question](../companies/amazon.md#q1-development-question) | |
 | 2026-11-24 | [Ola](../companies/ola.md) | IIT Kharagpur/Kanpur | [Ola SDE OA MCQ topics](../companies/ola.md#q1-ola-sde-oa-mcq-topics) | |
 | 2026-11-24 | [Moneyview](../companies/moneyview.md) | Unknown | [Moneyview interview topics](../companies/moneyview.md#q1-moneyview-interview-topics) | |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System design for an ML product](../companies/qualcomm.md#q3-system-design-for-an-ml-product) | |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System Engineer ML interview topics](../companies/qualcomm.md#q1-system-engineer-ml-interview-topics) | |
 | 2026-11-18 | [Prodigal](../companies/prodigal.md) | Unknown | [Low-level design: restaurant management system](../companies/prodigal.md#q2-low-level-design-restaurant-management-system) | |
 | 2026-11-16 | [Unknown](../companies/unknown.md) | MNNIT Allahabad | [Fetching logs from an unreliable range API](../companies/unknown.md#q1-fetching-logs-from-an-unreliable-range-api) | |
 | 2026-11-15 | [LPL Financial](../companies/lpl-financial.md) | IIT Gandhinagar | [LPL Financial process (hearsay)](../companies/lpl-financial.md#q1-lpl-financial-process-hearsay) | |

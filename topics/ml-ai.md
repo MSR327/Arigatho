@@ -1,10 +1,12 @@
 # ML/AI
 
-201 questions from 35 companys, newest first. [← all topics](../README.md#topics)
+206 questions from 36 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-29 | [Moneyview](../companies/moneyview.md) | Unknown | [Normalisation, NumPy and data analysis tools](../companies/moneyview.md#q1-normalisation-numpy-and-data-analysis-tools) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Accordion Data and AI Engineer OA pattern](../companies/accordion.md#q1-accordion-data-and-ai-engineer-oa-pattern) |
+| 2026-11-28 | [InfoEdge](../companies/infoedge.md) | IIT BHU | [AI Scientist OA pattern: 40 ML MCQs](../companies/infoedge.md#q1-ai-scientist-oa-pattern-40-ml-mcqs) |
 | 2026-11-28 | [American Express](../companies/american-express.md) | IIT Delhi | [Amex DS interview: resume and technical](../companies/american-express.md#q1-amex-ds-interview-resume-and-technical) |
 | 2026-11-28 | [Accenture](../companies/accenture.md) | IIT Roorkee | [ML and deep learning basics, project grilling](../companies/accenture.md#q2-ml-and-deep-learning-basics-project-grilling) |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Resume and ML project discussion](../companies/mastercard.md#q4-resume-and-ml-project-discussion) |
@@ -33,6 +35,9 @@
 | 2026-11-19 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [ML OA topics: RL, transformers, MLOps](../companies/eternal-zomato.md#q2-ml-oa-topics-rl-transformers-mlops) |
 | 2026-11-19 | [Cars24](../companies/cars24.md) | IIT Kharagpur/Kanpur | [Transformer/BERT CSV encode-decode pipeline](../companies/cars24.md#q1-transformerbert-csv-encode-decode-pipeline) |
 | 2026-11-19 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal ML Scientist OA topics](../companies/eternal-zomato.md#q1-eternal-ml-scientist-oa-topics) |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System design for an ML product](../companies/qualcomm.md#q3-system-design-for-an-ml-product) |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [Explain CNNs and RNNs from scratch](../companies/qualcomm.md#q2-explain-cnns-and-rnns-from-scratch) |
+| 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System Engineer ML interview topics](../companies/qualcomm.md#q1-system-engineer-ml-interview-topics) |
 | 2026-11-18 | [Cars24](../companies/cars24.md) | Unknown | [Technical round 1: assignment discussion](../companies/cars24.md#q3-technical-round-1-assignment-discussion) |
 | 2026-11-18 | [Cars24](../companies/cars24.md) | Unknown | [Home assignment: Predicting engine rating](../companies/cars24.md#q1-home-assignment-predicting-engine-rating) |
 | 2026-11-18 | [Tredence](../companies/tredence.md) | IIT Hyderabad | [Tredence data science OA pattern](../companies/tredence.md#q1-tredence-data-science-oa-pattern) |

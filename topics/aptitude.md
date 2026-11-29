@@ -1,6 +1,6 @@
 # Aptitude
 
-292 questions from 44 companys, newest first. [← all topics](../README.md#topics)
+294 questions from 45 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
@@ -92,6 +92,7 @@
 | 2026-11-07 | [Accordion](../companies/accordion.md) | IIT Delhi | [OA structure](../companies/accordion.md#q1-oa-structure) |
 | 2026-11-06 | [Nvidia](../companies/nvidia.md) | IIT Hyderabad | [Questions reported from the August 2026 NVIDIA assessment](../companies/nvidia.md#q1-questions-reported-from-the-august-2026-nvidia-assessment) |
 | 2026-11-05 | [Navi](../companies/navi.md) | IIT Kharagpur/Kanpur | [Navi non-tech OA pattern](../companies/navi.md#q1-navi-non-tech-oa-pattern) |
+| 2026-11-04 | [Navi](../companies/navi.md) | Unknown | [OA pattern: quant, logical and verbal heavy](../companies/navi.md#q1-oa-pattern-quant-logical-and-verbal-heavy) |
 | 2026-11-04 | [Unknown](../companies/unknown.md) | IIT Roorkee | [Aptitude OA topics and difficulty](../companies/unknown.md#q1-aptitude-oa-topics-and-difficulty) |
 | 2026-11-03 | [BlackRock](../companies/blackrock.md) | IIT Indore | [Aptitude section: speed-distance, number patterns, coding-decoding](../companies/blackrock.md#q3-aptitude-section-speed-distance-number-patterns-coding-decoding) |
 | 2026-11-02 | [Tiger Analytics](../companies/tiger-analytics.md) | IIT BHU | [OA pattern](../companies/tiger-analytics.md#q5-oa-pattern) |
@@ -142,6 +143,7 @@
 | 2026-10-27 | [Deloitte](../companies/deloitte.md) | IIT Kanpur | [Seven photographers circular seating: who sits clockwise of Boreas](../companies/deloitte.md#q5-seven-photographers-circular-seating-who-sits-clockwise-of-boreas) |
 | 2026-10-27 | [Deloitte](../companies/deloitte.md) | IIT Kanpur | [Eighth book in alphabetical pattern A, E, I, M, Q](../companies/deloitte.md#q4-eighth-book-in-alphabetical-pattern-a-e-i-m-q) |
 | 2026-10-27 | [Deloitte](../companies/deloitte.md) | IIT Kanpur | [Attention to details: multiples of 10 in a sequence](../companies/deloitte.md#q3-attention-to-details-multiples-of-10-in-a-sequence) |
+| 2026-10-26 | [PwC](../companies/pwc.md) | Unknown | [PwC associate consultant OA pattern](../companies/pwc.md#q1-pwc-associate-consultant-oa-pattern) |
 | 2026-10-23 | [Slice](../companies/slice.md) | IIT Bombay | [Minimum salary increase to avoid tax (tax brackets)](../companies/slice.md#q1-minimum-salary-increase-to-avoid-tax-tax-brackets) |
 | 2026-10-23 | [NPCI](../companies/npci.md) | IIT Jodhpur | [NPCI OA aptitude round](../companies/npci.md#q1-npci-oa-aptitude-round) |
 | 2026-10-22 | [Slice](../companies/slice.md) | IIT Kharagpur | [Slice APM OA pattern](../companies/slice.md#q1-slice-apm-oa-pattern) |

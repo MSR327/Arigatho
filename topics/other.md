@@ -1,9 +1,10 @@
 # Other
 
-82 questions from 31 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+83 questions from 32 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Palindrome check](../companies/deloitte.md#q1-palindrome-check) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [DSA and projects interview after OA](../companies/microsoft.md#q5-dsa-and-projects-interview-after-oa) | |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Probability and basic DSA questions](../companies/mastercard.md#q5-probability-and-basic-dsa-questions) | |
 | 2026-11-27 | [Petronet LNG](../companies/petronet-lng.md) | IIT Roorkee | [Molality question](../companies/petronet-lng.md#q3-molality-question) | |

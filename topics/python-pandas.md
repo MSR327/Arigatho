@@ -1,9 +1,10 @@
 # Python & Pandas
 
-88 questions from 26 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+89 questions from 26 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Moneyview](../companies/moneyview.md) | Unknown | [Normalisation, NumPy and data analysis tools](../companies/moneyview.md#q1-normalisation-numpy-and-data-analysis-tools) | |
 | 2026-11-26 | [Tiger Analytics](../companies/tiger-analytics.md) | IIT BHU | [Tiger Analytics OA pattern](../companies/tiger-analytics.md#q2-tiger-analytics-oa-pattern) | |
 | 2026-11-26 | [Tiger Analytics](../companies/tiger-analytics.md) | IIT BHU | [Tiger Analytics OA pattern](../companies/tiger-analytics.md#q1-tiger-analytics-oa-pattern) | |
 | 2026-11-26 | [Deloitte](../companies/deloitte.md) | IIT BHU | [Deloitte Analyst OA pattern](../companies/deloitte.md#q1-deloitte-analyst-oa-pattern) | |

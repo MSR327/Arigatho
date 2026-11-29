@@ -1,15 +1,17 @@
 # Graphs
 
-176 questions from 60 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+178 questions from 61 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Interview flow: projects, then DSA](../companies/capital-one.md#q1-interview-flow-projects-then-dsa) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [DSA topics: graphs, DP and trees](../companies/point72.md#q1-dsa-topics-graphs-dp-and-trees) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Course order using topological sort](../companies/microsoft.md#q3-course-order-using-topological-sort) | [LC 210](https://leetcode.com/problems/course-schedule-ii/) Medium |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Total distance travelled by citizens to each tree node](../companies/walt-disney.md#q2-total-distance-travelled-by-citizens-to-each-tree-node) | [LC 834](https://leetcode.com/problems/sum-of-distances-in-tree/) Hard |
 | 2026-11-27 | [InMobi](../companies/inmobi.md) | Unknown | [InMobi interview topics summary](../companies/inmobi.md#q1-inmobi-interview-topics-summary) | |
 | 2026-11-27 | [Wex](../companies/wex.md) | Unknown | [Medium DSA question in first round](../companies/wex.md#q2-medium-dsa-question-in-first-round) | [LC 56](https://leetcode.com/problems/merge-intervals/) Medium |
 | 2026-11-26 | [Fractal](../companies/fractal.md) | IIT Bombay | [Debugging a DSU (disjoint set union) solution](../companies/fractal.md#q1-debugging-a-dsu-disjoint-set-union-solution) | ≈ [LC 684](https://leetcode.com/problems/redundant-connection/) Medium |
+| 2026-11-25 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [OA pattern: aptitude and 2 medium DSA](../companies/qualcomm.md#q1-oa-pattern-aptitude-and-2-medium-dsa) | |
 | 2026-11-25 | [KLA](../companies/kla.md) | Unknown | [DSA topics in KLA technical rounds](../companies/kla.md#q1-dsa-topics-in-kla-technical-rounds) | |
 | 2026-11-24 | [KLA](../companies/kla.md) | MNNIT Allahabad | [KLA SDE OA pattern](../companies/kla.md#q1-kla-sde-oa-pattern) | |
 | 2026-11-24 | [Urban Company](../companies/urban-company.md) | Unknown | [Urban Company OA coding round (summary of 3 experiences)](../companies/urban-company.md#q1-urban-company-oa-coding-round-summary-of-3-experiences) | [LC 994](https://leetcode.com/problems/rotting-oranges/) Medium |

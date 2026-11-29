@@ -1,10 +1,12 @@
 # OS/DBMS/CN MCQ
 
-172 questions from 47 companys, newest first. [← all topics](../README.md#topics)
+174 questions from 49 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
+| 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [LLD + HLD of a payment gateway, OS/DBMS](../companies/capital-one.md#q3-lld--hld-of-a-payment-gateway-osdbms) | |
 | 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Projects and basic DBMS](../companies/american-express.md#q3-projects-and-basic-dbms) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [OS: threads, deadlocks and memory](../companies/point72.md#q2-os-threads-deadlocks-and-memory) | |
 | 2026-11-27 | [Paytm](../companies/paytm.md) | Unknown | [Core CS topics: OS, DBMS, CN](../companies/paytm.md#q1-core-cs-topics-os-dbms-cn) | |

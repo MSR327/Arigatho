@@ -1,9 +1,10 @@
 # DP
 
-187 questions from 68 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+189 questions from 69 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Interview flow: projects, then DSA](../companies/capital-one.md#q1-interview-flow-projects-then-dsa) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [DSA topics: graphs, DP and trees](../companies/point72.md#q1-dsa-topics-graphs-dp-and-trees) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Longest palindromic substring](../companies/microsoft.md#q1-longest-palindromic-substring) | [LC 5](https://leetcode.com/problems/longest-palindromic-substring/) Medium |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Total distance travelled by citizens to each tree node](../companies/walt-disney.md#q2-total-distance-travelled-by-citizens-to-each-tree-node) | [LC 834](https://leetcode.com/problems/sum-of-distances-in-tree/) Hard |
@@ -12,6 +13,7 @@
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Madras | [DP problem (unspecified)](../companies/walt-disney.md#q1-dp-problem-unspecified) | |
 | 2026-11-26 | [Mastercard](../companies/mastercard.md) | IIT BHU | [Min changes to split array into K equal-value groups](../companies/mastercard.md#q1-min-changes-to-split-array-into-k-equal-value-groups) | ≈ [LC 1278](https://leetcode.com/problems/palindrome-partitioning-iii/) Hard |
 | 2026-11-26 | [DE Shaw](../companies/de-shaw.md) | IIT Kharagpur | [Maximum Profit with Power-of-Two Costs](../companies/de-shaw.md#q3-maximum-profit-with-power-of-two-costs) | ≈ [LC 2835](https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum/) Hard |
+| 2026-11-25 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [OA pattern: aptitude and 2 medium DSA](../companies/qualcomm.md#q1-oa-pattern-aptitude-and-2-medium-dsa) | |
 | 2026-11-25 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [CBA interview topics (summary of 5 experiences)](../companies/commonwealth-bank-of-australia.md#q1-cba-interview-topics-summary-of-5-experiences) | |
 | 2026-11-25 | [KLA](../companies/kla.md) | Unknown | [DSA topics in KLA technical rounds](../companies/kla.md#q1-dsa-topics-in-kla-technical-rounds) | |
 | 2026-11-24 | [HCLTech](../companies/hcltech.md) | Unknown | [Technical round 1: DSA, projects and DP dry run](../companies/hcltech.md#q1-technical-round-1-dsa-projects-and-dp-dry-run) | |

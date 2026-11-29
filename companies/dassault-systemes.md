@@ -1,6 +1,6 @@
 # Dassault Systemes
 
-**5 questions** · 3 drives · latest 25 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**5 questions** · 3 drives · latest 28 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 1 · [Arrays](../topics/arrays.md) 1 · [Math](../topics/math.md) 1 · [Strings](../topics/strings.md) 1 · [OOP](../topics/oop.md) 1 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
 **Seen at:** IIT BHU, IIT Indore, NIT Warangal
@@ -32,7 +32,7 @@ From 4 SWE experiences: 3 rounds, mostly technical.
 
 Exact questions were not shared.
 
-<sub>Topics: OOP, OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2591)</sub>
+<sub>Topics: OOP, OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2591) · Also asked at: Unknown (2026-11-28)</sub>
 
 ## 2026-11-24 · NIT Warangal · FTE · Software Engineer (Domain Engineering & AI Innovation)
 
@@ -66,4 +66,4 @@ The statement was not shared.
 
 OAHelper has 49 collected questions: 44 MCQ and 5 coding. Recent ones include coding (pair sum, divisible numbers) plus MCQ.
 
-<sub>Topics: OA Format · Source: [chat, 19 Nov](../archive/inter-nit/2026-11.jsonl#L2139) · Also asked at: IIT Indore (2026-11-24), NIT Warangal (2026-11-24), Unknown ×2 (last 2026-11-25), IIT BHU (2026-11-25)</sub>
+<sub>Topics: OA Format · Source: [chat, 19 Nov](../archive/inter-nit/2026-11.jsonl#L2139) · Also asked at: IIT Indore (2026-11-24), NIT Warangal (2026-11-24), IIT BHU (2026-11-25), Unknown ×3 (last 2026-11-28)</sub>

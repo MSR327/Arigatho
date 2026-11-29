@@ -1,6 +1,6 @@
 # Verbal
 
-56 questions from 11 companys, newest first. [← all topics](../README.md#topics)
+58 questions from 13 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
@@ -23,6 +23,7 @@
 | 2026-11-07 | [IQVIA](../companies/iqvia.md) | IIT Delhi | [Antonym of ADVENT](../companies/iqvia.md#q8-antonym-of-advent) |
 | 2026-11-07 | [IQVIA](../companies/iqvia.md) | IIT Delhi | [Meaning of BIFURCATE](../companies/iqvia.md#q7-meaning-of-bifurcate) |
 | 2026-11-07 | [IQVIA](../companies/iqvia.md) | IIT Delhi | [Synonym of MUSTY](../companies/iqvia.md#q6-synonym-of-musty) |
+| 2026-11-04 | [Navi](../companies/navi.md) | Unknown | [OA pattern: quant, logical and verbal heavy](../companies/navi.md#q1-oa-pattern-quant-logical-and-verbal-heavy) |
 | 2026-11-01 | [Accenture](../companies/accenture.md) | IIT Indore | [Communication round format](../companies/accenture.md#q1-communication-round-format-1) |
 | 2026-10-29 | [Tredence](../companies/tredence.md) | IIT Hyderabad | [Tredence communication round contents](../companies/tredence.md#q1-tredence-communication-round-contents) |
 | 2026-10-29 | [Tredence](../companies/tredence.md) | IIIT Hyderabad | [Pick the synonym of 'detestable'](../companies/tredence.md#q18-pick-the-synonym-of-detestable) |
@@ -39,6 +40,7 @@
 | 2026-10-27 | [Deloitte](../companies/deloitte.md) | IIT Kanpur | [Sentence correction: looking up them who have spoken](../companies/deloitte.md#q2-sentence-correction-looking-up-them-who-have-spoken) |
 | 2026-10-27 | [Accenture](../companies/accenture.md) | IIT Dhanbad | [Verbal and written communication assessment](../companies/accenture.md#q1-verbal-and-written-communication-assessment) |
 | 2026-10-27 | [Accenture](../companies/accenture.md) | MNNIT Allahabad | [Communication assessment sections](../companies/accenture.md#q1-communication-assessment-sections) |
+| 2026-10-26 | [PwC](../companies/pwc.md) | Unknown | [PwC associate consultant OA pattern](../companies/pwc.md#q1-pwc-associate-consultant-oa-pattern) |
 | 2026-10-26 | [Accenture](../companies/accenture.md) | IIT Roorkee | [Accenture communication round format](../companies/accenture.md#q1-accenture-communication-round-format) |
 | 2026-10-26 | [Accenture](../companies/accenture.md) | IIT BHU | [Communication round sections and email topic](../companies/accenture.md#q1-communication-round-sections-and-email-topic) |
 | 2026-10-21 | [Accenture](../companies/accenture.md) | IIT Hyderabad | [Accenture ETE OA structure and communication round](../companies/accenture.md#q2-accenture-ete-oa-structure-and-communication-round) |

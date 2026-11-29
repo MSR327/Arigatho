@@ -1,13 +1,15 @@
 # Juspay
 
-**27 questions** · 20 drives · latest 26 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**28 questions** · 21 drives · latest 29 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 14 · [Trees](../topics/trees.md) 5 · [Other](../topics/other.md) 4 · [Graphs](../topics/graphs.md) 4 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Hashing](../topics/hashing.md) 1 · [Software Engineering](../topics/software-engineering.md) 1 · +3 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 14 · [Trees](../topics/trees.md) 5 · [Other](../topics/other.md) 4 · [Graphs](../topics/graphs.md) 4 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [OOP](../topics/oop.md) 2 · +3 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Roorkee +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · Unknown · Interview](#2026-11-29--unknown--unknown--interview)
+  - [Low-level design: parking lot type design](#q1-low-level-design-parking-lot-type-design)
 - [2026-11-25 · Unknown · Unknown · Other round](#2026-11-25--unknown--unknown--other-round)
   - [Juspay OA and interview rounds pattern](#q1-juspay-oa-and-interview-rounds-pattern)
 - [2026-11-24 · IIT Roorkee · FTE](#2026-11-24--iit-roorkee--fte)
@@ -60,6 +62,16 @@
 
 ---
 
+## 2026-11-29 · Unknown · Unknown · Interview
+
+### Q1. Low-level design: parking lot type design
+
+LLD question in later rounds: parking lot type design.
+
+Detailed requirements were not given.
+
+<sub>Topics: OOP, Software Engineering · Source: [chat, 29 Nov](../archive/juspay-oa/2026-11.jsonl#L184)</sub>
+
 ## 2026-11-25 · Unknown · Unknown · Other round
 
 ### Q1. Juspay OA and interview rounds pattern
@@ -72,7 +84,7 @@ Summary of shared experiences:
 
 Exact questions were not given.
 
-<sub>Topics: OA Format · Source: [chat, 25 Nov](../archive/juspay-oa/2026-11.jsonl#L169) · Also asked at: Unknown (2026-11-26)</sub>
+<sub>Topics: OA Format · Source: [chat, 25 Nov](../archive/juspay-oa/2026-11.jsonl#L169) · Also asked at: Unknown ×2 (last 2026-11-29)</sub>
 
 ## 2026-11-24 · IIT Roorkee · FTE
 
