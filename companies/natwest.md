@@ -1,6 +1,6 @@
 # NatWest
 
-**48 questions** · 24 drives · latest 24 Nov 2026 · [19 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**48 questions** · 24 drives · latest 29 Nov 2026 · [19 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 12 · [Arrays](../topics/arrays.md) 10 · [Graphs](../topics/graphs.md) 8 · [Greedy](../topics/greedy.md) 6 · [Hashing](../topics/hashing.md) 6 · [SQL](../topics/sql.md) 5 · [Strings](../topics/strings.md) 5 · [Math](../topics/math.md) 5 · +9 more  
 **Seen at:** Delhi Technological University, Delhi Technological University (DTU), IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Kharagpur/Kanpur +3 more
@@ -98,7 +98,7 @@ Summary from 5 shared experiences:
 
 Exact problem statements are not given.
 
-<sub>Topics: OA Format, Graphs, HR & Behavioral · Source: [chat, 24 Nov](../archive/natwest-oa/2026-11.jsonl#L97)</sub>
+<sub>Topics: OA Format, Graphs, HR & Behavioral · Source: [chat, 24 Nov](../archive/natwest-oa/2026-11.jsonl#L97) · Also asked at: Unknown (2026-11-29)</sub>
 
 ## 2026-11-19 · Unknown · FTE · Other round
 

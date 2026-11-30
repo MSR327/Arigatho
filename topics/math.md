@@ -1,9 +1,11 @@
 # Math
 
-236 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+238 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 2: technical interview on resume, projects and maths](../companies/futures-first.md#q2-round-2-technical-interview-on-resume-projects-and-maths) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA analyst interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
 | 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Reverse a number](../companies/deloitte.md#q2-reverse-a-number) | [LC 7](https://leetcode.com/problems/reverse-integer/) Medium |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Probability and basic DSA questions](../companies/mastercard.md#q5-probability-and-basic-dsa-questions) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [Probability puzzles](../companies/point72.md#q4-probability-puzzles) | |

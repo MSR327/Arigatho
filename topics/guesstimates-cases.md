@@ -1,9 +1,18 @@
 # Guesstimates & Cases
 
-77 questions from 26 companys, newest first. [← all topics](../README.md#topics)
+87 questions from 27 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) |
+| 2026-11-29 | [Meesho](../companies/meesho.md) | NIT Surathkal | [Meesho interview rounds by role (5 experiences)](../companies/meesho.md#q1-meesho-interview-rounds-by-role-5-experiences) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Compete with Swiggy](../companies/eternal-zomato.md#q7-compete-with-swiggy) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Product for first-time food delivery users](../companies/eternal-zomato.md#q6-product-for-first-time-food-delivery-users) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Improve restaurant discovery experience](../companies/eternal-zomato.md#q5-improve-restaurant-discovery-experience) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Reduce order cancellations on Zomato](../companies/eternal-zomato.md#q4-reduce-order-cancellations-on-zomato) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Feature to improve food delivery tracking](../companies/eternal-zomato.md#q3-feature-to-improve-food-delivery-tracking) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Increase Blinkit daily active users](../companies/eternal-zomato.md#q2-increase-blinkit-daily-active-users) |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Improve the Zomato app's user experience](../companies/eternal-zomato.md#q1-improve-the-zomato-apps-user-experience) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Guesstimate: pizzas eaten in Delhi per day](../companies/accordion.md#q2-guesstimate-pizzas-eaten-in-delhi-per-day) |
 | 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [Market sizing for online education in India](../companies/pwc.md#q2-market-sizing-for-online-education-in-india) |
 | 2026-11-28 | [Navi](../companies/navi.md) | Unknown | [Guesstimate: smartphones sold in India](../companies/navi.md#q2-guesstimate-smartphones-sold-in-india) |
@@ -43,6 +52,7 @@
 | 2026-11-22 | [Meesho](../companies/meesho.md) | IIT BHU | [Meesho AI interview structure for Business Associate](../companies/meesho.md#q1-meesho-ai-interview-structure-for-business-associate) |
 | 2026-11-22 | [Groww](../companies/groww.md) | IIT Bombay | [Product sense: first-time onboarding for Zoho CRM](../companies/groww.md#q1-product-sense-first-time-onboarding-for-zoho-crm) |
 | 2026-11-21 | [ZS](../companies/zs.md) | IIT BHU | [Nova Care case study](../companies/zs.md#q1-nova-care-case-study) |
+| 2026-11-20 | [Urban Company](../companies/urban-company.md) | Unknown | [Urban Company interview pattern by role](../companies/urban-company.md#q1-urban-company-interview-pattern-by-role) |
 | 2026-11-20 | [Urban Company](../companies/urban-company.md) | IIT Roorkee | [Senior Category Manager interview rounds](../companies/urban-company.md#q1-senior-category-manager-interview-rounds) |
 | 2026-11-19 | [Nation with NaMo](../companies/nation-with-namo.md) | Unknown | [Case studies and campaign strategy](../companies/nation-with-namo.md#q3-case-studies-and-campaign-strategy) |
 | 2026-11-19 | [Nation with NaMo](../companies/nation-with-namo.md) | Unknown | [Guesstimates and analytical puzzles](../companies/nation-with-namo.md#q1-guesstimates-and-analytical-puzzles) |

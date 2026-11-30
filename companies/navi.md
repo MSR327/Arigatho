@@ -1,13 +1,15 @@
 # Navi
 
-**57 questions** · 30 drives · latest 28 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**58 questions** · 31 drives · latest 29 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 15 · [Arrays](../topics/arrays.md) 11 · [Aptitude](../topics/aptitude.md) 11 · [Graphs](../topics/graphs.md) 7 · [Strings](../topics/strings.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · +10 more  
-**Seen at:** IIT BHU, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +4 more
+**Asks about:** [OA Format](../topics/oa-format.md) 16 · [Arrays](../topics/arrays.md) 11 · [Aptitude](../topics/aptitude.md) 11 · [Graphs](../topics/graphs.md) 7 · [Strings](../topics/strings.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · +10 more  
+**Seen at:** IIT BHU, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · NIT Trichy · FTE · SDE · Interview](#2026-11-29--nit-trichy--fte--sde--interview)
+  - [Navi SDE interview round structure](#q1-navi-sde-interview-round-structure)
 - [2026-11-28 · Unknown · Unknown · Business Analyst · Interview](#2026-11-28--unknown--unknown--business-analyst--interview)
   - [Guesstimate: street lights in Chennai](#q1-guesstimate-street-lights-in-chennai)
   - [Guesstimate: smartphones sold in India](#q2-guesstimate-smartphones-sold-in-india)
@@ -99,6 +101,19 @@
 </details>
 
 ---
+
+## 2026-11-29 · NIT Trichy · FTE · SDE · Interview
+
+### Q1. Navi SDE interview round structure
+
+3 rounds:
+
+- 2 DSA rounds
+- 1 HR round
+
+Shared as heard from a senior; exact questions are not given.
+
+<sub>Topics: OA Format, HR & Behavioral · Source: [chat, 29 Nov](../archive/campus-nit-trichy-placements/2026-11.jsonl#L73)</sub>
 
 ## 2026-11-28 · Unknown · Unknown · Business Analyst · Interview
 

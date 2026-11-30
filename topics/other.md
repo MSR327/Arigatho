@@ -1,9 +1,12 @@
 # Other
 
-83 questions from 32 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+86 questions from 34 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Explain and write an OA coding solution](../companies/transunion.md#q3-explain-and-write-an-oa-coding-solution) | |
+| 2026-11-29 | [Schlumberger](../companies/schlumberger.md) | Unknown | [OS questions and a real-life project problem](../companies/schlumberger.md#q2-os-questions-and-a-real-life-project-problem) | |
+| 2026-11-29 | [Amazon](../companies/amazon.md) | IIT Hyderabad | [Amazon interview: DSA round with some resume](../companies/amazon.md#q1-amazon-interview-dsa-round-with-some-resume) | |
 | 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Palindrome check](../companies/deloitte.md#q1-palindrome-check) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [DSA and projects interview after OA](../companies/microsoft.md#q5-dsa-and-projects-interview-after-oa) | |
 | 2026-11-27 | [Mastercard](../companies/mastercard.md) | Unknown | [Probability and basic DSA questions](../companies/mastercard.md#q5-probability-and-basic-dsa-questions) | |

@@ -1,13 +1,17 @@
 # KLA
 
-**20 questions** · 10 drives · latest 27 Nov 2026 · [4 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**23 questions** · 11 drives · latest 29 Nov 2026 · [4 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 4 · [Puzzles](../topics/puzzles.md) 4 · [Graphs](../topics/graphs.md) 4 · [HR & Behavioral](../topics/hr-behavioral.md) 4 · [Math](../topics/math.md) 3 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 3 · [Sliding Window](../topics/sliding-window.md) 2 · [Binary Search](../topics/binary-search.md) 2 · +7 more  
-**Seen at:** IIT Bhubaneswar, IIT Indore, IIT Kharagpur, IIT Madras, MNNIT Allahabad, NIT Rourkela
+**Asks about:** [Puzzles](../topics/puzzles.md) 5 · [OA Format](../topics/oa-format.md) 4 · [Graphs](../topics/graphs.md) 4 · [HR & Behavioral](../topics/hr-behavioral.md) 4 · [Math](../topics/math.md) 3 · [OOP](../topics/oop.md) 3 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 3 · [Sliding Window](../topics/sliding-window.md) 2 · +8 more  
+**Seen at:** IIT Bhubaneswar, IIT Hyderabad, IIT Indore, IIT Kharagpur, IIT Madras, MNNIT Allahabad, NIT Rourkela
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · IIT Hyderabad · FTE · Product Application Engineer · Interview](#2026-11-29--iit-hyderabad--fte--product-application-engineer--interview)
+  - [C++ OOP, smart pointers and memory management](#q1-c-oop-smart-pointers-and-memory-management)
+  - [C++ STL internals and product support scenarios](#q2-c-stl-internals-and-product-support-scenarios)
+  - [Weighing balance logic puzzle](#q3-weighing-balance-logic-puzzle)
 - [2026-11-25 · Unknown · FTE · Product Applications Engineer · Interview](#2026-11-25--unknown--fte--product-applications-engineer--interview)
   - [Written test for initial screening](#q1-written-test-for-initial-screening)
   - [Technical round 1: CV, project, KLA, semiconductor market, puzzles](#q2-technical-round-1-cv-project-kla-semiconductor-market-puzzles)
@@ -43,6 +47,28 @@
 
 ---
 
+## 2026-11-29 · IIT Hyderabad · FTE · Product Application Engineer · Interview
+
+### Q1. C++ OOP, smart pointers and memory management
+
+Technical Interview 1 (C++): OOP concepts (virtual and pure virtual functions, constructors), smart pointers, and memory management.
+
+<sub>Topics: OOP · Source: [chat, 29 Nov](../archive/campus-iit-hyderabad-placements/2026-11.jsonl#L382)</sub>
+
+### Q2. C++ STL internals and product support scenarios
+
+Technical Interview 2 (Technical & Scenario Questions): Internal workings of C++ STL containers, alongside scenario-based questions tailored to product support and problem-solving approaches.
+
+<sub>Topics: OOP, Software Engineering · Source: [chat, 29 Nov](../archive/campus-iit-hyderabad-placements/2026-11.jsonl#L382)</sub>
+
+### Q3. Weighing balance logic puzzle
+
+Technical Interview 2 (Aptitude): Classic logic puzzles (e.g., variants of the weighing balance puzzle).
+
+The exact puzzle statement was not shared.
+
+<sub>Topics: Puzzles · Source: [chat, 29 Nov](../archive/campus-iit-hyderabad-placements/2026-11.jsonl#L382)</sub>
+
 ## 2026-11-25 · Unknown · FTE · Product Applications Engineer · Interview
 
 ### Q1. Written test for initial screening
@@ -75,19 +101,19 @@ Technical round 2: two problems involving Mean-Range or Median-Range plots. The 
 
 From 5 shared experiences, tech rounds were mostly DSA: DP, arrays, graphs, binary search. Exact questions were not given.
 
-<sub>Topics: DP, Graphs, Binary Search · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648) · Also asked at: NIT Rourkela (2026-11-24), Unknown ×2 (last 2026-11-27)</sub>
+<sub>Topics: DP, Graphs, Binary Search · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648) · Also asked at: NIT Rourkela (2026-11-24), Unknown ×2 (last 2026-11-27), IIT Hyderabad (2026-11-29)</sub>
 
 ### Q2. OS: deadlock, paging, semaphores vs mutex
 
 OS questions (deadlock, paging, semaphores vs mutex) came up in 4 of 5 shared experiences.
 
-<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648)</sub>
+<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648) · Also asked at: IIT Hyderabad (2026-11-29)</sub>
 
 ### Q3. Project discussion, especially image processing
 
 Projects came up in all 5 shared experiences, especially the image processing one, since KLA works in that domain.
 
-<sub>Topics: HR & Behavioral · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 25 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L648) · Also asked at: IIT Hyderabad (2026-11-29)</sub>
 
 ## 2026-11-24 · NIT Rourkela · Unknown · Interview
 
@@ -95,7 +121,7 @@ Projects came up in all 5 shared experiences, especially the image processing on
 
 Round 2 leaned to OS (memory, sync, paging) and CN, with projects in all 5 experiences.
 
-<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 24 Nov](../archive/campus-nit-rourkela-placements/2026-11.jsonl#L37)</sub>
+<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 24 Nov](../archive/campus-nit-rourkela-placements/2026-11.jsonl#L37) · Also asked at: IIT Hyderabad (2026-11-29)</sub>
 
 ## 2026-11-24 · MNNIT Allahabad · FTE · Product Application Engineer · Interview
 
@@ -115,7 +141,7 @@ From 1 shared NIT Allahabad experience (SDE role, selected):
 
 The exact question statements are not given.
 
-<sub>Topics: OA Format, Arrays, Graphs · Source: [chat, 24 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L415) · Also asked at: NIT Rourkela (2026-11-24), Unknown (2026-11-27)</sub>
+<sub>Topics: OA Format, Arrays, Graphs · Source: [chat, 24 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L415) · Also asked at: IIT Hyderabad (2026-11-11), NIT Rourkela (2026-11-24), Unknown (2026-11-27)</sub>
 
 ## 2026-11-24 · MNNIT Allahabad · FTE · SDE · Interview
 
@@ -131,7 +157,7 @@ The exact problem statements are not given.
 
 Projects, OS, DBMS and HR came up in interviews.
 
-<sub>Topics: OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 24 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L415)</sub>
+<sub>Topics: OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 24 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L415) · Also asked at: IIT Hyderabad (2026-11-29)</sub>
 
 ## 2026-11-22 · IIT Madras · FTE · Interview
 

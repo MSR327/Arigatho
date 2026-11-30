@@ -1,6 +1,6 @@
 # Accenture
 
-**367 questions** · 138 drives · latest 28 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**367 questions** · 138 drives · latest 29 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 100 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 65 · [SQL](../topics/sql.md) 37 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 27 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
 **Seen at:** BITS Pilani, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore +20 more
@@ -550,19 +550,19 @@ Round 1 was the case, then behavioral, then HR (from 2 shared experiences).
 
 Interview round (1 of 3): market entry case study on an AI product. Exact case details not given.
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731) · Also asked at: IIT Roorkee (2026-11-29)</sub>
 
 ### Q2. ML and deep learning basics, project grilling
 
 Technical round on ML models and deep learning basics. Projects were grilled, especially the ML parts. Exact questions not given.
 
-<sub>Topics: ML/AI · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+<sub>Topics: ML/AI · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731) · Also asked at: IIT Roorkee (2026-11-29)</sub>
 
 ### Q3. HR round
 
 The third interview round was HR. Exact questions not given.
 
-<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731) · Also asked at: IIT Roorkee (2026-11-29)</sub>
 
 ## 2026-11-27 · Unknown · Unknown · Elite Tech Engineer · Interview
 
@@ -578,7 +578,7 @@ Summary compiled from 5 shared interview experiences:
 
 No individual questions were given.
 
-<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16) · Also asked at: IIT Delhi (2026-11-28)</sub>
+<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16) · Also asked at: IIT Delhi ×2 (last 2026-11-29), Unknown (2026-11-29)</sub>
 
 ## 2026-11-26 · IIT Roorkee · FTE · Interview
 
@@ -676,7 +676,7 @@ Candidate reported:
 
 The interviewer encouraged the candidate to speak at length about their background.
 
-<sub>Topics: HR & Behavioral · Source: [chat, 18 Nov](../archive/accenture-oa/2026-11.jsonl#L531) · Also asked at: NIT Delhi ×2 (last 2026-11-27)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 18 Nov](../archive/accenture-oa/2026-11.jsonl#L531) · Also asked at: NIT Delhi ×2 (last 2026-11-27), Unknown (2026-11-29)</sub>
 
 ### Q2. ETE interview experience 2 (selected, Oct 2026)
 
@@ -689,7 +689,7 @@ A candidate from an IIT reported:
 
 The interview lasted approximately 15 minutes with no technical questions.
 
-<sub>Topics: HR & Behavioral · Source: [chat, 18 Nov](../archive/accenture-oa/2026-11.jsonl#L531) · Also asked at: NIT Delhi (2026-11-25), Unknown ×2 (last 2026-11-27)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 18 Nov](../archive/accenture-oa/2026-11.jsonl#L531) · Also asked at: NIT Delhi (2026-11-25), Unknown ×3 (last 2026-11-29)</sub>
 
 ### Q3. ETE interview experience 3
 
@@ -1418,7 +1418,7 @@ Summary from 1 shared experience. The Strategy & Consulting (AI & Data) OA had:
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731)</sub>
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L722), [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L731) · Also asked at: IIT Roorkee (2026-11-29)</sub>
 
 ## 2026-11-11 · NIT Surathkal · FTE · Data & AI
 

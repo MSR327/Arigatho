@@ -1,9 +1,14 @@
 # OOP
 
-57 questions from 35 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+62 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Java OOP pillars with polymorphism and encapsulation code](../companies/transunion.md#q1-java-oop-pillars-with-polymorphism-and-encapsulation-code) | |
+| 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ STL internals and product support scenarios](../companies/kla.md#q2-c-stl-internals-and-product-support-scenarios) | |
+| 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ OOP, smart pointers and memory management](../companies/kla.md#q1-c-oop-smart-pointers-and-memory-management) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Java fundamentals questions](../companies/walmart.md#q5-java-fundamentals-questions) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Technical round 1 fundamentals and projects](../companies/walmart.md#q3-technical-round-1-fundamentals-and-projects) | |
 | 2026-11-29 | [Juspay](../companies/juspay.md) | Unknown | [Low-level design: parking lot type design](../companies/juspay.md#q1-low-level-design-parking-lot-type-design) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
 | 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |

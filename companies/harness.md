@@ -1,13 +1,15 @@
 # Harness
 
-**36 questions** · 12 drives · latest 23 Oct 2026 · [20 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**37 questions** · 13 drives · latest 29 Nov 2026 · [20 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Hashing](../topics/hashing.md) 7 · [Arrays](../topics/arrays.md) 7 · [DP](../topics/dp.md) 7 · [Graphs](../topics/graphs.md) 6 · [Trees](../topics/trees.md) 5 · [OA Format](../topics/oa-format.md) 5 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 4 · [Sorting](../topics/sorting.md) 3 · +14 more  
+**Asks about:** [Hashing](../topics/hashing.md) 7 · [Arrays](../topics/arrays.md) 7 · [DP](../topics/dp.md) 7 · [Graphs](../topics/graphs.md) 6 · [OA Format](../topics/oa-format.md) 6 · [Trees](../topics/trees.md) 5 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 4 · [Sorting](../topics/sorting.md) 3 · +15 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Roorkee, MNNIT Allahabad, NIT Rourkela +1 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · FTE · SDE · Interview](#2026-11-29--unknown--fte--sde--interview)
+  - [Harness SDE interview rounds (summary of shared experiences)](#q1-harness-sde-interview-rounds-summary-of-shared-experiences)
 - [2026-10-23 · IIT Kharagpur · FTE](#2026-10-23--iit-kharagpur--fte)
   - [Harness OA format](#q1-harness-oa-format)
 - [2026-10-23 · IIT BHU · FTE](#2026-10-23--iit-bhu--fte)
@@ -61,6 +63,20 @@
 
 ---
 
+## 2026-11-29 · Unknown · FTE · SDE · Interview
+
+### Q1. Harness SDE interview rounds (summary of shared experiences)
+
+Summary of shared experiences (4 rounds in total, including the OA):
+
+- Interview round 1: 2 DSA questions
+- Then LLD, HLD and behavioral (round 4 in 3 experiences)
+- Arrays and DP come up most
+
+Exact questions are not given.
+
+<sub>Topics: OA Format, Software Engineering, HR & Behavioral · Source: [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2901)</sub>
+
 ## 2026-10-23 · IIT Kharagpur · FTE
 
 ### Q1. Harness OA format
@@ -75,7 +91,7 @@ Probably 10 MCQs on core CS and 2 DSA questions, one medium-hard and the other h
 
 Two coding questions, medium to hard difficulty.
 
-<sub>Topics: OA Format · Source: [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L170), [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L172)</sub>
+<sub>Topics: OA Format · Source: [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L170), [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L172) · Also asked at: Unknown (2026-11-29)</sub>
 
 ## 2026-10-16 · MNNIT Allahabad · FTE
 

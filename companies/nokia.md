@@ -1,6 +1,6 @@
 # Nokia
 
-**2 questions** · 2 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
+**2 questions** · 2 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 2  
 **Seen at:** NIT Raipur
@@ -28,7 +28,7 @@ As per 3 shared experiences, interview rounds after the OA cover:
 - OS
 - Networking
 
-<sub>Topics: OA Format · Source: [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2831) · Also asked at: Unknown (2026-11-28)</sub>
+<sub>Topics: OA Format · Source: [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2831) · Also asked at: Unknown (2026-11-28), NIT Raipur (2026-11-29)</sub>
 
 ## 2026-10-02 · NIT Raipur · FTE
 
@@ -41,4 +41,4 @@ OA on HackerEarth around Oct 2nd, as per 3 shared experiences (the calendar show
 
 Individual questions not given.
 
-<sub>Topics: OA Format · Source: [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2829), [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2831) · Also asked at: Unknown (2026-11-28)</sub>
+<sub>Topics: OA Format · Source: [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2829), [chat, 28 Nov](../archive/inter-nit/2026-11.jsonl#L2831) · Also asked at: NIT Raipur (2026-10-02), Unknown (2026-11-28)</sub>

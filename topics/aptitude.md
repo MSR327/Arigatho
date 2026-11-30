@@ -1,9 +1,10 @@
 # Aptitude
 
-294 questions from 45 companys, newest first. [← all topics](../README.md#topics)
+295 questions from 46 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-29 | [SEDEMAC](../companies/sedemac.md) | IIT Madras | [SEDEMAC manufacturing engineer OA pattern](../companies/sedemac.md#q1-sedemac-manufacturing-engineer-oa-pattern) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) |
 | 2026-11-27 | [Cognizant](../companies/cognizant.md) | Unknown | [Cognizant OA pattern summary](../companies/cognizant.md#q1-cognizant-oa-pattern-summary) |
 | 2026-11-27 | [Axis Bank](../companies/axis-bank.md) | Unknown | [Axis Bank OA pattern by role](../companies/axis-bank.md#q1-axis-bank-oa-pattern-by-role) |

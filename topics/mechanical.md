@@ -1,9 +1,11 @@
 # Mechanical
 
-62 questions from 6 companys, newest first. [← all topics](../README.md#topics)
+64 questions from 6 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-29 | [SEDEMAC](../companies/sedemac.md) | IIT Madras | [SEDEMAC manufacturing engineer OA pattern](../companies/sedemac.md#q1-sedemac-manufacturing-engineer-oa-pattern) |
+| 2026-11-29 | [SEDEMAC](../companies/sedemac.md) | IIT Madras | [SEDEMAC manufacturing engineer interview topics](../companies/sedemac.md#q1-sedemac-manufacturing-engineer-interview-topics) |
 | 2026-11-27 | [Skyroot Aerospace](../companies/skyroot-aerospace.md) | IIT BHU | [Skyroot OA sections and difficulty](../companies/skyroot-aerospace.md#q1-skyroot-oa-sections-and-difficulty) |
 | 2026-11-27 | [Petronet LNG](../companies/petronet-lng.md) | IIT Roorkee | [Work of a pump](../companies/petronet-lng.md#q2-work-of-a-pump) |
 | 2026-11-27 | [Petronet LNG](../companies/petronet-lng.md) | IIT Roorkee | [What is Reynolds number?](../companies/petronet-lng.md#q1-what-is-reynolds-number) |

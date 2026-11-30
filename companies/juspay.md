@@ -84,7 +84,7 @@ Summary of shared experiences:
 
 Exact questions were not given.
 
-<sub>Topics: OA Format · Source: [chat, 25 Nov](../archive/juspay-oa/2026-11.jsonl#L169) · Also asked at: Unknown ×2 (last 2026-11-29)</sub>
+<sub>Topics: OA Format · Source: [chat, 25 Nov](../archive/juspay-oa/2026-11.jsonl#L169) · Also asked at: Unknown ×3 (last 2026-11-29)</sub>
 
 ## 2026-11-24 · IIT Roorkee · FTE
 
@@ -268,7 +268,7 @@ Round 1 - Pre-assessment, DSA coding, 1 hour, 3 questions.
 Round 2 - MCQ on Physics, Maths, CS, Systems, 1 hour, 16 questions.
 Round 3 - Hackathon, DSA-based coding, 2.5 hours, 1 question.
 
-<sub>Topics: OA Format · Source: [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L247) · Also asked at: NIT Delhi (2026-10-31), IIT Delhi (2026-11-09), IIT Guwahati ×2 (last 2026-11-10), Unknown (2026-11-12), IIT BHU (2026-11-18)</sub>
+<sub>Topics: OA Format · Source: [chat, 23 Oct](../archive/campus-iit-bhu-placements/2026-10.jsonl#L247) · Also asked at: NIT Delhi (2026-10-31), IIT Delhi (2026-11-09), IIT Guwahati ×2 (last 2026-11-10), IIT BHU (2026-11-18), Unknown ×2 (last 2026-11-29)</sub>
 
 ### Q2. Juspay 3-round OA format
 

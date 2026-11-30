@@ -1,9 +1,9 @@
 # Arihant Capital
 
-**3 questions** · 3 drives · latest 20 Nov 2026 · [← all companies](../README.md#companies)
+**3 questions** · 3 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 3  
-**Seen at:** IIT Guwahati
+**Seen at:** IIT BHU, IIT Guwahati
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
@@ -25,7 +25,7 @@
 
 Round 1 is entirely descriptive, with around 20–30 questions depending on the profile chosen.
 
-<sub>Topics: OA Format · Source: [chat, 20 Nov](../archive/inter-iit/2026-11.jsonl#L1103) · Also asked at: IIT Guwahati (2026-11-20)</sub>
+<sub>Topics: OA Format · Source: [chat, 20 Nov](../archive/inter-iit/2026-11.jsonl#L1103) · Also asked at: IIT Guwahati (2026-11-20), IIT BHU (2026-11-29)</sub>
 
 ## 2026-10-30 · IIT Guwahati · FTE · DS/ML
 

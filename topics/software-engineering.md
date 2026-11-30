@@ -1,9 +1,13 @@
 # Software Engineering
 
-91 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+96 questions from 43 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ STL internals and product support scenarios](../companies/kla.md#q2-c-stl-internals-and-product-support-scenarios) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA software engineer interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-software-engineer-interview-topics-summary-of-shared-experiences) | |
 | 2026-11-29 | [Juspay](../companies/juspay.md) | Unknown | [Low-level design: parking lot type design](../companies/juspay.md#q1-low-level-design-parking-lot-type-design) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
 | 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [LLD + HLD of a payment gateway, OS/DBMS](../companies/capital-one.md#q3-lld--hld-of-a-payment-gateway-osdbms) | |
@@ -23,6 +27,7 @@
 | 2026-11-24 | [Amazon](../companies/amazon.md) | IIT Roorkee | [Development question](../companies/amazon.md#q1-development-question) | |
 | 2026-11-24 | [Ola](../companies/ola.md) | IIT Kharagpur/Kanpur | [Ola SDE OA MCQ topics](../companies/ola.md#q1-ola-sde-oa-mcq-topics) | |
 | 2026-11-24 | [Moneyview](../companies/moneyview.md) | Unknown | [Moneyview interview topics](../companies/moneyview.md#q1-moneyview-interview-topics) | |
+| 2026-11-20 | [Urban Company](../companies/urban-company.md) | Unknown | [Urban Company interview pattern by role](../companies/urban-company.md#q1-urban-company-interview-pattern-by-role) | |
 | 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System design for an ML product](../companies/qualcomm.md#q3-system-design-for-an-ml-product) | |
 | 2026-11-18 | [Qualcomm](../companies/qualcomm.md) | IIT Delhi | [System Engineer ML interview topics](../companies/qualcomm.md#q1-system-engineer-ml-interview-topics) | |
 | 2026-11-18 | [Prodigal](../companies/prodigal.md) | Unknown | [Low-level design: restaurant management system](../companies/prodigal.md#q2-low-level-design-restaurant-management-system) | |

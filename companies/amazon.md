@@ -1,13 +1,15 @@
 # Amazon
 
-**34 questions** · 26 drives · latest 28 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**35 questions** · 27 drives · latest 29 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 21 · [Arrays](../topics/arrays.md) 6 · [Greedy](../topics/greedy.md) 3 · [Hashing](../topics/hashing.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [Binary Search](../topics/binary-search.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Strings](../topics/strings.md) 2 · +8 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 21 · [Arrays](../topics/arrays.md) 6 · [Greedy](../topics/greedy.md) 3 · [Hashing](../topics/hashing.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [Binary Search](../topics/binary-search.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Strings](../topics/strings.md) 2 · +9 more  
 **Seen at:** BITS, BITS Pilani, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur +7 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · IIT Hyderabad · FTE · Interview](#2026-11-29--iit-hyderabad--fte--interview)
+  - [Amazon interview: DSA round with some resume](#q1-amazon-interview-dsa-round-with-some-resume)
 - [2026-11-25 · IIT BHU · FTE · SDE](#2026-11-25--iit-bhu--fte--sde)
   - [Amazon on-campus SDE OA pattern and shortlist](#q1-amazon-on-campus-sde-oa-pattern-and-shortlist)
 - [2026-11-24 · Unknown · Unknown · SDE · Other round](#2026-11-24--unknown--unknown--sde--other-round)
@@ -73,6 +75,14 @@
 
 ---
 
+## 2026-11-29 · IIT Hyderabad · FTE · Interview
+
+### Q1. Amazon interview: DSA round with some resume
+
+One DSA round, with slight resume discussion. The specific questions are not given.
+
+<sub>Topics: Other, HR & Behavioral · Source: [chat, 29 Nov](../archive/inter-iit/2026-11.jsonl#L1433)</sub>
+
 ## 2026-11-25 · IIT BHU · FTE · SDE
 
 ### Q1. Amazon on-campus SDE OA pattern and shortlist
@@ -100,7 +110,7 @@ As per 5 shared experiences:
 
 Exact questions were not given.
 
-<sub>Topics: OA Format · Source: [chat, 24 Nov](../archive/amazon-oa/2026-11.jsonl#L237) · Also asked at: Unknown ×4 (last 2026-11-28)</sub>
+<sub>Topics: OA Format · Source: [chat, 24 Nov](../archive/amazon-oa/2026-11.jsonl#L237) · Also asked at: Unknown ×6 (last 2026-11-29)</sub>
 
 ## 2026-11-24 · Unknown · Unknown
 

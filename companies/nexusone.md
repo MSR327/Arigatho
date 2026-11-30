@@ -1,13 +1,15 @@
 # NexusOne
 
-**3 questions** · 3 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
+**4 questions** · 4 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 3 · [Strings](../topics/strings.md) 1 · [Graphs](../topics/graphs.md) 1 · [Arrays](../topics/arrays.md) 1 · [Trees](../topics/trees.md) 1  
-**Seen at:** IIT BHU, IIT Delhi
+**Asks about:** [OA Format](../topics/oa-format.md) 4 · [Strings](../topics/strings.md) 1 · [Graphs](../topics/graphs.md) 1 · [Arrays](../topics/arrays.md) 1 · [Trees](../topics/trees.md) 1  
+**Seen at:** IIT BHU, IIT Bombay, IIT Delhi
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · IIT Bombay · FTE](#2026-11-29--iit-bombay--fte)
+  - [NexusOne MCQ test pattern](#q1-nexusone-mcq-test-pattern)
 - [2026-11-21 · IIT BHU · FTE](#2026-11-21--iit-bhu--fte)
   - [NexusOne OA pattern](#q1-nexusone-oa-pattern)
 - [2026-10-18 · IIT Delhi · FTE](#2026-10-18--iit-delhi--fte)
@@ -18,6 +20,14 @@
 </details>
 
 ---
+
+## 2026-11-29 · IIT Bombay · FTE
+
+### Q1. NexusOne MCQ test pattern
+
+30 questions in total, MCQs only, conducted on Google Forms with no proctoring. The poster says the questions were the same as those on OA Helper. The individual questions are not given.
+
+<sub>Topics: OA Format · Source: [chat, 29 Nov](../archive/nexusone-oa/2026-11.jsonl#L8) · Also asked at: IIT BHU ×2 (last 2026-11-29)</sub>
 
 ## 2026-11-21 · IIT BHU · FTE
 

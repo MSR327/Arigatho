@@ -1,13 +1,15 @@
 # EXL
 
-**15 questions** · 6 drives · latest 26 Nov 2026 · [← all companies](../README.md#companies)
+**16 questions** · 7 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Other](../topics/other.md) 10 · [OA Format](../topics/oa-format.md) 5  
+**Asks about:** [Other](../topics/other.md) 10 · [OA Format](../topics/oa-format.md) 6 · [SQL](../topics/sql.md) 1 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 1  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Hyderabad, IIT Madras, MNNIT Allahabad
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · Unknown · Analyst · Interview](#2026-11-29--unknown--unknown--analyst--interview)
+  - [EXL analyst interview rounds (summary of shared experiences)](#q1-exl-analyst-interview-rounds-summary-of-shared-experiences)
 - [2026-11-09 · IIT Dhanbad · FTE](#2026-11-09--iit-dhanbad--fte)
   - [EXL OA pattern](#q1-exl-oa-pattern)
 - [2026-11-07 · Unknown · FTE · Analytics Consultant](#2026-11-07--unknown--fte--analytics-consultant)
@@ -33,6 +35,20 @@
 </details>
 
 ---
+
+## 2026-11-29 · Unknown · Unknown · Analyst · Interview
+
+### Q1. EXL analyst interview rounds (summary of shared experiences)
+
+EXL interviews are 3 rounds, as per 5 shared experiences:
+
+- Round 1 is technical: projects, SQL, Python
+- Round 2 is managerial or case study, sometimes with stats/probability
+- Projects came up in all 5 experiences, SQL in 4, Python in 3
+
+Exact questions are not given.
+
+<sub>Topics: OA Format, SQL, Guesstimates & Cases · Source: [chat, 29 Nov](../archive/exl-oa/2026-11.jsonl#L37)</sub>
 
 ## 2026-11-09 · IIT Dhanbad · FTE
 

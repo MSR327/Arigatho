@@ -1,9 +1,18 @@
 # HR & Behavioral
 
-117 questions from 56 companys, newest first. [← all topics](../README.md#topics)
+127 questions from 62 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
+| 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 2: technical interview on resume, projects and maths](../companies/futures-first.md#q2-round-2-technical-interview-on-resume-projects-and-maths) | |
+| 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 1: HR interview](../companies/futures-first.md#q1-round-1-hr-interview) | |
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [HR round: behavioral, project and company awareness](../companies/transunion.md#q6-hr-round-behavioral-project-and-company-awareness) | |
+| 2026-11-29 | [Petronet LNG](../companies/petronet-lng.md) | IIT BHU | [Petronet LNG interview pattern](../companies/petronet-lng.md#q1-petronet-lng-interview-pattern) | |
+| 2026-11-29 | [Schlumberger](../companies/schlumberger.md) | Unknown | [Group discussion: AI pros and cons](../companies/schlumberger.md#q1-group-discussion-ai-pros-and-cons) | |
+| 2026-11-29 | [Amazon](../companies/amazon.md) | IIT Hyderabad | [Amazon interview: DSA round with some resume](../companies/amazon.md#q1-amazon-interview-dsa-round-with-some-resume) | |
+| 2026-11-29 | [Navi](../companies/navi.md) | NIT Trichy | [Navi SDE interview round structure](../companies/navi.md#q1-navi-sde-interview-round-structure) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Hiring manager round](../companies/walmart.md#q6-hiring-manager-round) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
 | 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [HR round: fitment, strengths and salary](../companies/pwc.md#q3-hr-round-fitment-strengths-and-salary) | |
 | 2026-11-28 | [PwC](../companies/pwc.md) | Unknown | [Group discussion on a social topic](../companies/pwc.md#q1-group-discussion-on-a-social-topic) | |
@@ -58,6 +67,7 @@
 | 2026-11-23 | [Ola](../companies/ola.md) | Unknown | [Ola Founder's Office GD/interview questions](../companies/ola.md#q1-ola-founders-office-gdinterview-questions) | |
 | 2026-11-23 | [ICICI](../companies/icici.md) | IIT Delhi | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics) | |
 | 2026-11-23 | [Epsilon](../companies/epsilon.md) | Unknown | [Epsilon second round: resume deep dive](../companies/epsilon.md#q2-epsilon-second-round-resume-deep-dive) | |
+| 2026-11-22 | [Meesho](../companies/meesho.md) | IIT Roorkee | [Resume: project or internship you are proud of](../companies/meesho.md#q1-resume-project-or-internship-you-are-proud-of) | |
 | 2026-11-22 | [KLA](../companies/kla.md) | IIT Madras | [KLA round 3: project discussion, knight moves BFS, OOPs](../companies/kla.md#q3-kla-round-3-project-discussion-knight-moves-bfs-oops) | [LC 1197](https://leetcode.com/problems/minimum-knight-moves/) Medium |
 | 2026-11-22 | [Meesho](../companies/meesho.md) | IIT BHU | [Meesho AI interview structure for Business Associate](../companies/meesho.md#q1-meesho-ai-interview-structure-for-business-associate) | |
 | 2026-11-22 | [Cognizant](../companies/cognizant.md) | IIT Tirupati | [Cognizant interview format and scenario coding](../companies/cognizant.md#q1-cognizant-interview-format-and-scenario-coding) | |

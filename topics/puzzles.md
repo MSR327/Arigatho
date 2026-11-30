@@ -1,9 +1,12 @@
 # Puzzles
 
-37 questions from 17 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+40 questions from 18 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Plutus Research](../companies/plutus-research.md) | Unknown | [Plutus Research interview rounds](../companies/plutus-research.md#q1-plutus-research-interview-rounds) | |
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Step-by-step logical puzzle with dry run](../companies/transunion.md#q5-step-by-step-logical-puzzle-with-dry-run) | |
+| 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [Weighing balance logic puzzle](../companies/kla.md#q3-weighing-balance-logic-puzzle) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [Probability puzzles](../companies/point72.md#q4-probability-puzzles) | |
 | 2026-11-26 | [DE Shaw](../companies/de-shaw.md) | Unknown | [DE Shaw interview topics](../companies/de-shaw.md#q1-de-shaw-interview-topics) | |
 | 2026-11-25 | [KLA](../companies/kla.md) | Unknown | [Technical round 1: CV, project, KLA, semiconductor market, puzzles](../companies/kla.md#q2-technical-round-1-cv-project-kla-semiconductor-market-puzzles) | |

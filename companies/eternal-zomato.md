@@ -1,13 +1,23 @@
 # Eternal (Zomato)
 
-**213 questions** · 114 drives · latest 28 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**221 questions** · 116 drives · latest 29 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 85 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Math](../topics/math.md) 13 · +23 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 86 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 14 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · FTE · APM · Other round](#2026-11-29--unknown--fte--apm--other-round)
+  - [Improve the Zomato app's user experience](#q1-improve-the-zomato-apps-user-experience)
+  - [Increase Blinkit daily active users](#q2-increase-blinkit-daily-active-users)
+  - [Feature to improve food delivery tracking](#q3-feature-to-improve-food-delivery-tracking)
+  - [Reduce order cancellations on Zomato](#q4-reduce-order-cancellations-on-zomato)
+  - [Improve restaurant discovery experience](#q5-improve-restaurant-discovery-experience)
+  - [Product for first-time food delivery users](#q6-product-for-first-time-food-delivery-users)
+  - [Compete with Swiggy](#q7-compete-with-swiggy)
+- [2026-11-29 · Unknown · Unknown · Software · Interview](#2026-11-29--unknown--unknown--software--interview)
+  - [Eternal software interview topics (summary of shared experiences)](#q1-eternal-software-interview-topics-summary-of-shared-experiences)
 - [2026-11-28 · IIT BHU · FTE · APM](#2026-11-28--iit-bhu--fte--apm)
   - [What would you do as APM manager](#q1-what-would-you-do-as-apm-manager)
 - [2026-11-27 · VNIT Nagpur · FTE · APM](#2026-11-27--vnit-nagpur--fte--apm)
@@ -339,6 +349,65 @@
 </details>
 
 ---
+
+## 2026-11-29 · Unknown · FTE · APM · Other round
+
+### Q1. Improve the Zomato app's user experience
+
+How would you improve the Zomato app's user experience?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q2. Increase Blinkit daily active users
+
+How would you increase the number of daily active users on Blinkit?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q3. Feature to improve food delivery tracking
+
+Design a feature to improve food delivery tracking.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q4. Reduce order cancellations on Zomato
+
+How would you reduce order cancellations on Zomato?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q5. Improve restaurant discovery experience
+
+How would you improve the restaurant discovery experience?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q6. Product for first-time food delivery users
+
+Design a product for first-time online food delivery users.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+### Q7. Compete with Swiggy
+
+How would you compete with Swiggy?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+
+## 2026-11-29 · Unknown · Unknown · Software · Interview
+
+### Q1. Eternal software interview topics (summary of shared experiences)
+
+From 5 shared experiences:
+
+- First tech round is mostly DSA: arrays, hashing, DP, graphs
+- Projects came up in 4, with deep dives into API design, schemas and auth
+- Core CS: OS in 3, DBMS and OOPs in 2 each, SQL joins and indexing in 2
+- LLD/HLD design in 4, like ride-sharing app, food delivery, URL shortener
+
+Exact questions are not given.
+
+<sub>Topics: OA Format, Software Engineering, OS/DBMS/CN MCQ · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L319)</sub>
 
 ## 2026-11-28 · IIT BHU · FTE · APM
 

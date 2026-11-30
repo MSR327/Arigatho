@@ -1,13 +1,17 @@
 # SEDEMAC
 
-**3 questions** · 2 drives · latest 14 Nov 2026 · [← all companies](../README.md#companies)
+**5 questions** · 4 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 2 · [Circuits](../topics/circuits.md) 2 · [Mechanical](../topics/mechanical.md) 1 · [Signals & Systems](../topics/signals-systems.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
-**Seen at:** IIT Indore, IIT Roorkee
+**Asks about:** [OA Format](../topics/oa-format.md) 3 · [Mechanical](../topics/mechanical.md) 3 · [Circuits](../topics/circuits.md) 2 · [Signals & Systems](../topics/signals-systems.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1 · [Aptitude](../topics/aptitude.md) 1  
+**Seen at:** IIT Indore, IIT Madras, IIT Roorkee
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · IIT Madras · FTE · Manufacturing Engineer · Interview](#2026-11-29--iit-madras--fte--manufacturing-engineer--interview)
+  - [SEDEMAC manufacturing engineer interview topics](#q1-sedemac-manufacturing-engineer-interview-topics)
+- [2026-11-29 · IIT Madras · FTE · Manufacturing Engineer](#2026-11-29--iit-madras--fte--manufacturing-engineer)
+  - [SEDEMAC manufacturing engineer OA pattern](#q1-sedemac-manufacturing-engineer-oa-pattern)
 - [2026-11-14 · IIT Roorkee · FTE · R&D](#2026-11-14--iit-roorkee--fte--rd)
   - [SEDEMAC R&D process and topics](#q1-sedemac-rd-process-and-topics)
 - [2026-11-07 · IIT Indore · FTE · Interview](#2026-11-07--iit-indore--fte--interview)
@@ -17,6 +21,24 @@
 </details>
 
 ---
+
+## 2026-11-29 · IIT Madras · FTE · Manufacturing Engineer · Interview
+
+### Q1. SEDEMAC manufacturing engineer interview topics
+
+From 1 shared experience:
+- Interviews covered casting defects, welding, CNC machining and material selection.
+- Also CAD/CAM, quality control, and the candidate's internship project on production lines.
+
+<sub>Topics: Mechanical · Source: [chat, 29 Nov](../archive/sedemac-oa/2026-11.jsonl#L12)</sub>
+
+## 2026-11-29 · IIT Madras · FTE · Manufacturing Engineer
+
+### Q1. SEDEMAC manufacturing engineer OA pattern
+
+The OA had aptitude + basic engineering, with a few manufacturing questions.
+
+<sub>Topics: OA Format, Aptitude, Mechanical · Source: [chat, 29 Nov](../archive/sedemac-oa/2026-11.jsonl#L12)</sub>
 
 ## 2026-11-14 · IIT Roorkee · FTE · R&D
 

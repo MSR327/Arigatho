@@ -1,8 +1,8 @@
 # Urban Company
 
-**12 questions** · 7 drives · latest 25 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**13 questions** · 8 drives · latest 25 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 6 · [DP](../topics/dp.md) 3 · [Arrays](../topics/arrays.md) 3 · [Graphs](../topics/graphs.md) 3 · [Aptitude](../topics/aptitude.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 2 · [Strings](../topics/strings.md) 1  
+**Asks about:** [OA Format](../topics/oa-format.md) 6 · [DP](../topics/dp.md) 3 · [Arrays](../topics/arrays.md) 3 · [Graphs](../topics/graphs.md) 3 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 3 · [Aptitude](../topics/aptitude.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · [Strings](../topics/strings.md) 1 · +1 more  
 **Seen at:** IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Roorkee, NIT Kurukshetra, NIT Surathkal
 
 <details>
@@ -10,6 +10,8 @@
 
 - [2026-11-24 · Unknown · Unknown](#2026-11-24--unknown--unknown)
   - [Urban Company OA coding round (summary of 3 experiences)](#q1-urban-company-oa-coding-round-summary-of-3-experiences)
+- [2026-11-20 · Unknown · FTE · Interview](#2026-11-20--unknown--fte--interview)
+  - [Urban Company interview pattern by role](#q1-urban-company-interview-pattern-by-role)
 - [2026-11-20 · IIT Roorkee · FTE · Senior Category Manager · Interview](#2026-11-20--iit-roorkee--fte--senior-category-manager--interview)
   - [Senior Category Manager interview rounds](#q1-senior-category-manager-interview-rounds)
 - [2026-11-13 · NIT Kurukshetra · FTE](#2026-11-13--nit-kurukshetra--fte)
@@ -44,6 +46,16 @@ As per 3 shared experiences:
 Exact problem statements are not given.
 
 <sub>Topics: OA Format, DP, Graphs · Close variant: [LeetCode 994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (Medium), Multi-source BFS on a grid, the named rotten oranges style · Source: [chat, 24 Nov](../archive/urban-company-oa/2026-11.jsonl#L3) · Also asked at: IIT Kharagpur (2026-11-25)</sub>
+
+## 2026-11-20 · Unknown · FTE · Interview
+
+### Q1. Urban Company interview pattern by role
+
+Summary from 4 shared on-campus experiences (last interviews on 20 Nov):
+- SDE drives had DSA + LLD.
+- Category roles had case study + guesstimates.
+
+<sub>Topics: Software Engineering, Guesstimates & Cases · Source: [chat, 30 Nov](../archive/urban-company-oa/2026-11.jsonl#L9)</sub>
 
 ## 2026-11-20 · IIT Roorkee · FTE · Senior Category Manager · Interview
 

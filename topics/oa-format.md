@@ -1,9 +1,23 @@
 # OA Format
 
-1033 questions from 187 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1048 questions from 191 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) | |
+| 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [Niva Bupa](../companies/niva-bupa.md) | IIT Bombay | [Niva Bupa OA pattern](../companies/niva-bupa.md#q1-niva-bupa-oa-pattern) | |
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Online assessment pattern](../companies/transunion.md#q1-online-assessment-pattern) | |
+| 2026-11-29 | [Petronet LNG](../companies/petronet-lng.md) | IIT BHU | [Petronet LNG interview pattern](../companies/petronet-lng.md#q1-petronet-lng-interview-pattern) | |
+| 2026-11-29 | [NexusOne](../companies/nexusone.md) | IIT Bombay | [NexusOne MCQ test pattern](../companies/nexusone.md#q1-nexusone-mcq-test-pattern) | |
+| 2026-11-29 | [Niva Bupa](../companies/niva-bupa.md) | IIT Hyderabad | [Take-home assignment format](../companies/niva-bupa.md#q1-take-home-assignment-format) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA software engineer interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-software-engineer-interview-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA interview rounds and topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-interview-rounds-and-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [Navi](../companies/navi.md) | NIT Trichy | [Navi SDE interview round structure](../companies/navi.md#q1-navi-sde-interview-round-structure) | |
+| 2026-11-29 | [SEDEMAC](../companies/sedemac.md) | IIT Madras | [SEDEMAC manufacturing engineer OA pattern](../companies/sedemac.md#q1-sedemac-manufacturing-engineer-oa-pattern) | |
+| 2026-11-29 | [Meesho](../companies/meesho.md) | NIT Surathkal | [Meesho interview rounds by role (5 experiences)](../companies/meesho.md#q1-meesho-interview-rounds-by-role-5-experiences) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Walmart online assessment pattern](../companies/walmart.md#q1-walmart-online-assessment-pattern) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst interview pattern](../companies/accordion.md#q1-accordion-analyst-interview-pattern) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
 | 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |
@@ -517,6 +531,7 @@
 | 2026-11-04 | [Wex](../companies/wex.md) | IIT Guwahati | [Wex OA pattern](../companies/wex.md#q1-wex-oa-pattern) | |
 | 2026-11-04 | [Capital One](../companies/capital-one.md) | VNIT Nagpur | [Capital One Business Analyst OA overview](../companies/capital-one.md#q1-capital-one-business-analyst-oa-overview) | |
 | 2026-11-04 | [Tech Mahindra](../companies/tech-mahindra.md) | Unknown | [Tech Mahindra Technorise interview topics](../companies/tech-mahindra.md#q1-tech-mahindra-technorise-interview-topics) | |
+| 2026-11-03 | [BEL](../companies/bel.md) | IIT Dhanbad | [BEL OA: aptitude and basic electronics MCQs](../companies/bel.md#q1-bel-oa-aptitude-and-basic-electronics-mcqs) | |
 | 2026-11-03 | [American Express](../companies/american-express.md) | Unknown | [Amex SDE OA pattern](../companies/american-express.md#q1-amex-sde-oa-pattern) | |
 | 2026-11-03 | [WhiteOak Capital](../companies/whiteoak-capital.md) | IIT Kharagpur | [WhiteOak Capital interview rounds: topics covered](../companies/whiteoak-capital.md#q1-whiteoak-capital-interview-rounds-topics-covered) | |
 | 2026-11-03 | [Shadowfax](../companies/shadowfax.md) | IIT Guwahati | [Shadowfax OA pattern](../companies/shadowfax.md#q1-shadowfax-oa-pattern) | |

@@ -1,6 +1,6 @@
 # Standard Chartered
 
-**5 questions** · 3 drives · latest 27 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**5 questions** · 3 drives · latest 29 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 3 · [Aptitude](../topics/aptitude.md) 2 · [Arrays](../topics/arrays.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 1 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [OOP](../topics/oop.md) 1 · [Linked List](../topics/linked-list.md) 1 · [DP](../topics/dp.md) 1  
 **Seen at:** IIT BHU
@@ -39,7 +39,7 @@ Based on 2-3 shared experiences. Exact questions were not shared.
 
 Interviews are 3 to 4 technical rounds (from 5 shared experiences). Main topics: DSA, SQL, DBMS, OOPs, projects, plus some probability puzzles. Mostly array, sorting, greedy and string problems.
 
-<sub>Topics: OA Format, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/standard-chartered-oa/2026-11.jsonl#L21), [chat, 27 Nov](../archive/standard-chartered-oa/2026-11.jsonl#L25)</sub>
+<sub>Topics: OA Format, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/standard-chartered-oa/2026-11.jsonl#L21), [chat, 27 Nov](../archive/standard-chartered-oa/2026-11.jsonl#L25) · Also asked at: Unknown (2026-11-29)</sub>
 
 ### Q2. Subarray with given sum
 

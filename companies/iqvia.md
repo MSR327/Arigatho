@@ -1,13 +1,19 @@
 # IQVIA
 
-**47 questions** · 5 drives · latest 11 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**50 questions** · 8 drives · latest 29 Nov 2026 · [14 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 19 · [Verbal](../topics/verbal.md) 11 · [Math](../topics/math.md) 5 · [Arrays](../topics/arrays.md) 4 · [Graphs](../topics/graphs.md) 3 · [Other](../topics/other.md) 3 · [Linked List](../topics/linked-list.md) 3 · [Sorting](../topics/sorting.md) 2 · +10 more  
+**Asks about:** [Aptitude](../topics/aptitude.md) 19 · [Verbal](../topics/verbal.md) 11 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 4 · [OA Format](../topics/oa-format.md) 3 · [Graphs](../topics/graphs.md) 3 · [Other](../topics/other.md) 3 · [Linked List](../topics/linked-list.md) 3 · +14 more  
 **Seen at:** BITS, IIT BHU, IIT Bombay, IIT Delhi, MANIT Bhopal
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · Unknown · Analyst · Interview](#2026-11-29--unknown--unknown--analyst--interview)
+  - [IQVIA analyst interview topics (summary of shared experiences)](#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences)
+- [2026-11-29 · Unknown · Unknown · Software Engineer · Interview](#2026-11-29--unknown--unknown--software-engineer--interview)
+  - [IQVIA software engineer interview topics (summary of shared experiences)](#q1-iqvia-software-engineer-interview-topics-summary-of-shared-experiences)
+- [2026-11-29 · Unknown · FTE · Interview](#2026-11-29--unknown--fte--interview)
+  - [IQVIA interview rounds and topics (summary of shared experiences)](#q1-iqvia-interview-rounds-and-topics-summary-of-shared-experiences)
 - [2026-11-10 · IIT BHU · FTE](#2026-11-10--iit-bhu--fte)
   - [Quantitative Aptitude questions](#q1-quantitative-aptitude-questions)
   - [Logical Reasoning questions](#q2-logical-reasoning-questions)
@@ -64,6 +70,50 @@
 </details>
 
 ---
+
+## 2026-11-29 · Unknown · Unknown · Analyst · Interview
+
+### Q1. IQVIA analyst interview topics (summary of shared experiences)
+
+IQVIA interviews are mostly technical, 3 rounds. For analyst (from 3 experiences):
+
+- Resume talk
+- SQL joins
+- Nth highest salary
+- Python/pandas
+- p-value
+
+<sub>Topics: SQL, Python & Pandas, Math · Same problem: [LeetCode 177. Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) (Medium), SQL query for the Nth highest salary · Source: [chat, 29 Nov](../archive/iqvia-oa/2026-11.jsonl#L6)</sub>
+
+## 2026-11-29 · Unknown · Unknown · Software Engineer · Interview
+
+### Q1. IQVIA software engineer interview topics (summary of shared experiences)
+
+IQVIA interviews are mostly technical, 3 rounds. For software engineer (from 1 experience):
+
+- DSA
+- OS
+- DBMS
+- Projects
+- HLD
+
+Exact questions are not given.
+
+<sub>Topics: OA Format, OS/DBMS/CN MCQ, Software Engineering · Source: [chat, 29 Nov](../archive/iqvia-oa/2026-11.jsonl#L6)</sub>
+
+## 2026-11-29 · Unknown · FTE · Interview
+
+### Q1. IQVIA interview rounds and topics (summary of shared experiences)
+
+Summary of 4 shared experiences:
+
+- Interviews ran from 28 Oct to 13 Nov, 3 rounds each
+- Topics for analyst roles: SQL, Python, statistics
+- Topics for SWE roles: DSA and OS
+
+Exact questions are not given.
+
+<sub>Topics: OA Format, SQL, Python & Pandas · Source: [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2889)</sub>
 
 ## 2026-11-10 · IIT BHU · FTE
 
@@ -417,4 +467,4 @@ Answer given: 15
 
 IQVIA analyst OA consisted of normal aptitude, verbal ability (VA) and logical reasoning questions.
 
-<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L206) · Also asked at: BITS (2026-11-07), IIT Delhi ×2 (last 2026-11-08), IIT Bombay (2026-11-10), IIT BHU (2026-11-11)</sub>
+<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L206) · Also asked at: BITS (2026-11-07), IIT Delhi ×2 (last 2026-11-08), IIT Bombay (2026-11-10), IIT BHU (2026-11-11), Unknown (2026-11-29)</sub>

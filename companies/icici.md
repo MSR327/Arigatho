@@ -1,6 +1,6 @@
 # ICICI
 
-**56 questions** · 33 drives · latest 26 Nov 2026 · [← all companies](../README.md#companies)
+**56 questions** · 33 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 27 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 16 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 7 · [Aptitude](../topics/aptitude.md) 6 · [HR & Behavioral](../topics/hr-behavioral.md) 5 · [SQL](../topics/sql.md) 5 · [OOP](../topics/oop.md) 4 · [Python & Pandas](../topics/python-pandas.md) 2 · +11 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Roorkee +9 more
@@ -108,7 +108,7 @@
 
 2 rounds: a tech round (projects, SQL joins, a scenario such as customer churn for a bank), then HR. Reported as medium difficulty, from 1 shared experience. Exact questions were not shared.
 
-<sub>Topics: SQL, Guesstimates & Cases, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26)</sub>
+<sub>Topics: SQL, Guesstimates & Cases, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26), NIT Trichy (2026-11-29)</sub>
 
 ## 2026-11-25 · Unknown · Unknown
 
@@ -133,7 +133,7 @@ Mostly OOPs questions in different languages (C++, Java) and normal questions on
 
 Asked ML at a high level, and how ML is used in banking. Asked about projects. Some system design. HR questions covered banking principles. Interviewers come from different ICICI teams and ask about their own area: a risk interviewer asks risk-related questions, a data science/analytics interviewer asks ML. Everyone asks how core banking works.
 
-<sub>Topics: ML/AI, HR & Behavioral, Finance · Source: [chat, 23 Nov](../archive/icici-oa/2026-11.jsonl#L192), [chat, 23 Nov](../archive/icici-oa/2026-11.jsonl#L193)</sub>
+<sub>Topics: ML/AI, HR & Behavioral, Finance · Source: [chat, 23 Nov](../archive/icici-oa/2026-11.jsonl#L192), [chat, 23 Nov](../archive/icici-oa/2026-11.jsonl#L193) · Also asked at: Unknown (2026-11-29), NIT Trichy (2026-11-29)</sub>
 
 ## 2026-11-23 · IIT BHU · FTE · Manager I
 
@@ -275,7 +275,7 @@ John wants to delete a stored procedure in BigQuery. Which DDL statement should 
 
 Manager I OA (Nov 9th): aptitude, logical reasoning, verbal + some data/banking technical MCQs, nothing too hard. Individual questions were not shared.
 
-<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26), IIT BHU (2026-11-26)</sub>
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26), IIT BHU (2026-11-26), NIT Trichy (2026-11-29)</sub>
 
 ## 2026-11-08 · IIT Roorkee · FTE · Manager
 

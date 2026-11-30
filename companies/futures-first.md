@@ -1,13 +1,16 @@
 # Futures First
 
-**44 questions** · 15 drives · latest 26 Nov 2026 · [← all companies](../README.md#companies)
+**46 questions** · 16 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 39 · [OA Format](../topics/oa-format.md) 9 · [Math](../topics/math.md) 7 · [Puzzles](../topics/puzzles.md) 4 · [Finance](../topics/finance.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1 · [Strings](../topics/strings.md) 1  
-**Seen at:** BITS Pilani, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Madras, IIT Mandi +3 more
+**Asks about:** [Aptitude](../topics/aptitude.md) 39 · [OA Format](../topics/oa-format.md) 9 · [Math](../topics/math.md) 8 · [Puzzles](../topics/puzzles.md) 4 · [HR & Behavioral](../topics/hr-behavioral.md) 3 · [Finance](../topics/finance.md) 1 · [Strings](../topics/strings.md) 1  
+**Seen at:** BITS Pilani, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Madras, IIT Mandi +4 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · NIT Raipur · FTE · Quant International Markets · Interview](#2026-11-29--nit-raipur--fte--quant-international-markets--interview)
+  - [Round 1: HR interview](#q1-round-1-hr-interview)
+  - [Round 2: technical interview on resume, projects and maths](#q2-round-2-technical-interview-on-resume-projects-and-maths)
 - [2026-11-26 · Unknown · Unknown · International Market Trainee](#2026-11-26--unknown--unknown--international-market-trainee)
   - [Futures First trainee OA pattern: MCQs and coding](#q1-futures-first-trainee-oa-pattern-mcqs-and-coding)
 - [2026-11-24 · IIT Guwahati · FTE · Trainee (International Market) · Interview](#2026-11-24--iit-guwahati--fte--trainee-international-market--interview)
@@ -71,6 +74,24 @@
 </details>
 
 ---
+
+## 2026-11-29 · NIT Raipur · FTE · Quant International Markets · Interview
+
+### Q1. Round 1: HR interview
+
+2 interview rounds were conducted. The 1st round was totally HR.
+
+The individual questions are not given.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2892), [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2893)</sub>
+
+### Q2. Round 2: technical interview on resume, projects and maths
+
+The 2nd round was technical: resume, projects, maths (probability, statistics).
+
+The individual questions are not given.
+
+<sub>Topics: Math, HR & Behavioral · Source: [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2892), [chat, 29 Nov](../archive/inter-nit/2026-11.jsonl#L2893)</sub>
 
 ## 2026-11-26 · Unknown · Unknown · International Market Trainee
 

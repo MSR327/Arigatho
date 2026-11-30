@@ -1,6 +1,6 @@
 # IBM
 
-**36 questions** · 23 drives · latest 27 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**36 questions** · 23 drives · latest 29 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 14 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Digital Electronics](../topics/digital-electronics.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +9 more  
 **Seen at:** IIIT, IIIT Kottayam, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +7 more
@@ -82,7 +82,7 @@ Summary from 3 shared SDE experiences; interviews mostly had DSA + OOPs:
 - OOPs: polymorphism, virtual functions, abstract classes
 - DBMS (joins, ACID) and OS (deadlock, scheduling) came up in 2 experiences
 
-<sub>Topics: OA Format, Heaps, OOP · Same problem: [LeetCode 215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Medium), Kth largest using a min-heap, as listed · Source: [chat, 27 Nov](../archive/ibm-oa/2026-11.jsonl#L178)</sub>
+<sub>Topics: OA Format, Heaps, OOP · Same problem: [LeetCode 215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Medium), Kth largest using a min-heap, as listed · Source: [chat, 27 Nov](../archive/ibm-oa/2026-11.jsonl#L178) · Also asked at: Unknown (2026-11-29)</sub>
 
 ## 2026-11-25 · IIT BHU · FTE
 

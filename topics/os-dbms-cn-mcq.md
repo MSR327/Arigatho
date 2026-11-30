@@ -1,9 +1,14 @@
 # OS/DBMS/CN MCQ
 
-174 questions from 49 companys, newest first. [← all topics](../README.md#topics)
+179 questions from 53 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [DBMS: cardinality, normalization, SQL and joins](../companies/transunion.md#q4-dbms-cardinality-normalization-sql-and-joins) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA software engineer interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-software-engineer-interview-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [Schlumberger](../companies/schlumberger.md) | Unknown | [OS questions and a real-life project problem](../companies/schlumberger.md#q2-os-questions-and-a-real-life-project-problem) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Walmart online assessment pattern](../companies/walmart.md#q1-walmart-online-assessment-pattern) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock OA contents](../companies/blackrock.md#q1-blackrock-oa-contents) | |
 | 2026-11-28 | [Qualcomm](../companies/qualcomm.md) | Unknown | [Software interview topics: DSA, C++, OS](../companies/qualcomm.md#q1-software-interview-topics-dsa-c-os) | |
 | 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [LLD + HLD of a payment gateway, OS/DBMS](../companies/capital-one.md#q3-lld--hld-of-a-payment-gateway-osdbms) | |

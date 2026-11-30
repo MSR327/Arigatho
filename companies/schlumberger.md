@@ -1,13 +1,16 @@
 # Schlumberger
 
-**9 questions** · 3 drives · latest 26 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**11 questions** · 4 drives · latest 29 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Math](../topics/math.md) 3 · [OA Format](../topics/oa-format.md) 2 · [Bit Manipulation](../topics/bit-manipulation.md) 2 · [Arrays](../topics/arrays.md) 2 · [Strings](../topics/strings.md) 1  
+**Asks about:** [Math](../topics/math.md) 3 · [OA Format](../topics/oa-format.md) 2 · [Bit Manipulation](../topics/bit-manipulation.md) 2 · [Arrays](../topics/arrays.md) 2 · [Strings](../topics/strings.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [Other](../topics/other.md) 1  
 **Seen at:** IIT BHU, IIT Roorkee, NIT Kurukshetra
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · FTE · SDE · Interview](#2026-11-29--unknown--fte--sde--interview)
+  - [Group discussion: AI pros and cons](#q1-group-discussion-ai-pros-and-cons)
+  - [OS questions and a real-life project problem](#q2-os-questions-and-a-real-life-project-problem)
 - [2026-11-26 · IIT BHU · FTE · Software](#2026-11-26--iit-bhu--fte--software)
   - [SLB software role OA pattern](#q1-slb-software-role-oa-pattern)
 - [2026-11-18 · Unknown · FTE](#2026-11-18--unknown--fte)
@@ -24,6 +27,20 @@
 </details>
 
 ---
+
+## 2026-11-29 · Unknown · FTE · SDE · Interview
+
+### Q1. Group discussion: AI pros and cons
+
+Round 1: group discussion on the pros and cons of AI.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 29 Nov](../archive/inter-iit/2026-11.jsonl#L1440)</sub>
+
+### Q2. OS questions and a real-life project problem
+
+Round 2: OS questions + a real-life problem from their project. Summary of 1 shared experience (the interview had 3 rounds); the specific questions are not given.
+
+<sub>Topics: OS/DBMS/CN MCQ, Other · Source: [chat, 29 Nov](../archive/inter-iit/2026-11.jsonl#L1440)</sub>
 
 ## 2026-11-26 · IIT BHU · FTE · Software
 

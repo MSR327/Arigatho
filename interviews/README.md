@@ -83,7 +83,6 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Intel](intel.md) | 1 | 12 Nov 2025 |
 | [Intellimation.ai](intellimation-ai.md) | 1 | 2025-26 season |
 | [Intuitive.Cloud](intuitive-cloud.md) | 1 | 27 Dec 2025 |
-| [Jaguar Land Rover](jaguar-land-rover.md) | 1 | 29 Nov 2024 |
 | [Josh Technology Group (JTG)](josh-technology-group-jtg.md) | 1 | 29 Oct 2026 |
 | [JPMorgan Chase](jpmorgan-chase.md) | 1 | 2025-26 season |
 | [Junomoneta Finsol](junomoneta-finsol.md) | 2 | 19 Nov 2025 |
@@ -100,7 +99,7 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Myntra](myntra.md) | 1 | 14 Nov 2025 |
 | [Nation With Namo](nation-with-namo.md) | 1 | 9 Oct 2025 |
 | [NatWest](natwest.md) | 2 | 2025-26 season |
-| [Navi](navi.md) | 3 | 2025-26 season |
+| [Navi](navi.md) | 2 | 2025-26 season |
 | [Netradyne](netradyne.md) | 1 | 2025-26 season |
 | [Nielsen](nielsen.md) | 1 | 2025-26 season |
 | [NK Securities](nk-securities.md) | 1 | 2025-26 season |

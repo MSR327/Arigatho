@@ -1,13 +1,15 @@
 # Plutus Research
 
-**13 questions** · 6 drives · latest 5 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**14 questions** · 7 drives · latest 29 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 5 · [DP](../topics/dp.md) 3 · [Trees](../topics/trees.md) 2 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Math](../topics/math.md) 2 · [Arrays](../topics/arrays.md) 2 · [Graphs](../topics/graphs.md) 1 · +3 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 5 · [DP](../topics/dp.md) 4 · [Graphs](../topics/graphs.md) 2 · [Trees](../topics/trees.md) 2 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Puzzles](../topics/puzzles.md) 2 · [Math](../topics/math.md) 2 · +3 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Kharagpur, IIT Kharagpur/Kanpur
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · Unknown · FTE · Interview](#2026-11-29--unknown--fte--interview)
+  - [Plutus Research interview rounds](#q1-plutus-research-interview-rounds)
 - [2026-11-05 · IIT Kharagpur · FTE · Quant](#2026-11-05--iit-kharagpur--fte--quant)
   - [Plutus quant OA topics](#q1-plutus-quant-oa-topics)
 - [2026-10-30 · IIT Kharagpur/Kanpur · FTE](#2026-10-30--iit-kharagpurkanpur--fte)
@@ -31,6 +33,17 @@
 </details>
 
 ---
+
+## 2026-11-29 · Unknown · FTE · Interview
+
+### Q1. Plutus Research interview rounds
+
+Summary from 4 shared experiences:
+- Round 1 is DSA, mostly 2 problems (hard DP, graph) on a shared doc.
+- Round 2 is C++ + OS or low-latency systems (from 3 experiences).
+- For the quant role, round 2 was probability + brainteasers.
+
+<sub>Topics: DP, Graphs, Puzzles · Source: [chat, 29 Nov](../archive/plutus-research-oa/2026-11.jsonl#L8)</sub>
 
 ## 2026-11-05 · IIT Kharagpur · FTE · Quant
 

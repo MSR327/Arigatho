@@ -1,13 +1,15 @@
 # Petronet LNG
 
-**4 questions** · 2 drives · latest 27 Nov 2026 · [← all companies](../README.md#companies)
+**5 questions** · 3 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Mechanical](../topics/mechanical.md) 2 · [OA Format](../topics/oa-format.md) 1 · [Other](../topics/other.md) 1  
+**Asks about:** [OA Format](../topics/oa-format.md) 2 · [Mechanical](../topics/mechanical.md) 2 · [Other](../topics/other.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
 **Seen at:** IIT BHU, IIT Roorkee
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-29 · IIT BHU · FTE · Interview](#2026-11-29--iit-bhu--fte--interview)
+  - [Petronet LNG interview pattern](#q1-petronet-lng-interview-pattern)
 - [2026-11-27 · IIT Roorkee · FTE · Chemical](#2026-11-27--iit-roorkee--fte--chemical)
   - [Petronet chemical OA format](#q1-petronet-chemical-oa-format)
 - [2026-11-27 · IIT Roorkee · FTE · Chemical Engineering](#2026-11-27--iit-roorkee--fte--chemical-engineering)
@@ -18,6 +20,16 @@
 </details>
 
 ---
+
+## 2026-11-29 · IIT BHU · FTE · Interview
+
+### Q1. Petronet LNG interview pattern
+
+Mostly HR, with 1-2 technical questions. The poster also remarked that the candidate with the highest CGPA is strongly favoured.
+
+Individual questions were not given.
+
+<sub>Topics: OA Format, HR & Behavioral · Source: [chat, 29 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L813), [chat, 29 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L814)</sub>
 
 ## 2026-11-27 · IIT Roorkee · FTE · Chemical
 

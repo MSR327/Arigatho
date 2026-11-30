@@ -1,9 +1,12 @@
 # Arrays
 
-308 questions from 84 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+311 questions from 85 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Longest consecutive 1s](../companies/walmart.md#q2-longest-consecutive-1s) | [LC 485](https://leetcode.com/problems/max-consecutive-ones/) Easy |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Second-largest element in an array](../companies/walmart.md#q1-second-largest-element-in-an-array) | [GfG](https://www.geeksforgeeks.org/problems/second-largest3735/1) |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Walmart online assessment pattern](../companies/walmart.md#q1-walmart-online-assessment-pattern) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Frequency of the minimum element](../companies/accordion.md#q3-frequency-of-the-minimum-element) | [HackerRank](https://www.hackerrank.com/challenges/birthday-cake-candles/problem) Easy |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Diamond sums in a matrix](../companies/accordion.md#q2-diamond-sums-in-a-matrix) | [LC 1878](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) Medium |
 | 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Interview flow: projects, then DSA](../companies/capital-one.md#q1-interview-flow-projects-then-dsa) | |

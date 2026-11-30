@@ -1,9 +1,15 @@
 # SQL
 
-150 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+156 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) | |
+| 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [DBMS: cardinality, normalization, SQL and joins](../companies/transunion.md#q4-dbms-cardinality-normalization-sql-and-joins) | |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA analyst interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
+| 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA interview rounds and topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-interview-rounds-and-topics-summary-of-shared-experiences) | |
+| 2026-11-29 | [Meesho](../companies/meesho.md) | NIT Surathkal | [Meesho interview rounds by role (5 experiences)](../companies/meesho.md#q1-meesho-interview-rounds-by-role-5-experiences) | |
+| 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Technical round 1 fundamentals and projects](../companies/walmart.md#q3-technical-round-1-fundamentals-and-projects) | |
 | 2026-11-28 | [BlackRock](../companies/blackrock.md) | Unknown | [BlackRock technical interview topics](../companies/blackrock.md#q1-blackrock-technical-interview-topics) | |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Easy SQL queries](../companies/accordion.md#q3-easy-sql-queries) | |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Walt Disney DA OA format](../companies/walt-disney.md#q1-walt-disney-da-oa-format) | |
