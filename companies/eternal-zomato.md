@@ -1,13 +1,15 @@
 # Eternal (Zomato)
 
-**221 questions** · 116 drives · latest 29 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**222 questions** · 117 drives · latest 30 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 86 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 14 · +23 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 87 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 14 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · FTE](#2026-11-30--unknown--fte)
+  - [Eternal OA: repeated questions, 2 medium level](#q1-eternal-oa-repeated-questions-2-medium-level)
 - [2026-11-29 · Unknown · FTE · APM · Other round](#2026-11-29--unknown--fte--apm--other-round)
   - [Improve the Zomato app's user experience](#q1-improve-the-zomato-apps-user-experience)
   - [Increase Blinkit daily active users](#q2-increase-blinkit-daily-active-users)
@@ -349,6 +351,16 @@
 </details>
 
 ---
+
+## 2026-11-30 · Unknown · FTE
+
+### Q1. Eternal OA: repeated questions, 2 medium level
+
+Asked whether questions are repeating for the Eternal OA, the poster said yes, they repeated in their OA, mentioning NIT Allahabad and 2 questions of medium level.
+
+The questions themselves were not given.
+
+<sub>Topics: OA Format · Source: [chat, 30 Nov](../archive/eternal-oa/2026-11.jsonl#L320)</sub>
 
 ## 2026-11-29 · Unknown · FTE · APM · Other round
 

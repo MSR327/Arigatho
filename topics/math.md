@@ -1,9 +1,11 @@
 # Math
 
-238 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+240 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Bayesian probability](../companies/infoedge.md#q4-bayesian-probability) | |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Implement PCA from scratch](../companies/infoedge.md#q3-implement-pca-from-scratch) | |
 | 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 2: technical interview on resume, projects and maths](../companies/futures-first.md#q2-round-2-technical-interview-on-resume-projects-and-maths) | |
 | 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA analyst interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
 | 2026-11-28 | [Deloitte](../companies/deloitte.md) | Unknown | [Reverse a number](../companies/deloitte.md#q2-reverse-a-number) | [LC 7](https://leetcode.com/problems/reverse-integer/) Medium |

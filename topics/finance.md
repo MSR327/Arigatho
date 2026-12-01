@@ -1,9 +1,10 @@
 # Finance
 
-20 questions from 10 companys, newest first. [← all topics](../README.md#topics)
+21 questions from 10 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-30 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Axxela tech + HR interview: basic finance and fast math](../companies/axxela.md#q1-axxela-tech--hr-interview-basic-finance-and-fast-math) |
 | 2026-11-28 | [Axxela](../companies/axxela.md) | Unknown | [Market events, why finance and risk appetite](../companies/axxela.md#q1-market-events-why-finance-and-risk-appetite) |
 | 2026-11-25 | [Axxela](../companies/axxela.md) | Unknown | [Axxela interview rounds (summary of 5 experiences)](../companies/axxela.md#q1-axxela-interview-rounds-summary-of-5-experiences) |
 | 2026-11-24 | [Futures First](../companies/futures-first.md) | IIT Guwahati | [GD: Impact of AI on global stock markets](../companies/futures-first.md#q1-gd-impact-of-ai-on-global-stock-markets) |

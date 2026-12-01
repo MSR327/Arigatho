@@ -1,9 +1,11 @@
 # Arrays
 
-311 questions from 85 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+313 questions from 86 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Longest consecutive 1s](../companies/walmart.md#q2-longest-consecutive-1s) | [LC 485](https://leetcode.com/problems/max-consecutive-ones/) Easy |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Second-largest element in an array](../companies/walmart.md#q1-second-largest-element-in-an-array) | [GfG](https://www.geeksforgeeks.org/problems/second-largest3735/1) |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Walmart online assessment pattern](../companies/walmart.md#q1-walmart-online-assessment-pattern) | |

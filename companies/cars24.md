@@ -1,6 +1,6 @@
 # Cars24
 
-**68 questions** · 30 drives · latest 25 Nov 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**69 questions** · 31 drives · latest 30 Nov 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 23 · [ML/AI](../topics/ml-ai.md) 23 · [Graphs](../topics/graphs.md) 7 · [Arrays](../topics/arrays.md) 6 · [Python & Pandas](../topics/python-pandas.md) 6 · [DP](../topics/dp.md) 4 · [Strings](../topics/strings.md) 4 · [Other](../topics/other.md) 4 · +15 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Roorkee +1 more
@@ -8,6 +8,8 @@
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · Unknown · Interview](#2026-11-30--unknown--unknown--interview)
+  - [OS: process vs thread, deadlock, mutex vs semaphore](#q1-os-process-vs-thread-deadlock-mutex-vs-semaphore)
 - [2026-11-24 · Unknown · Unknown · SDE](#2026-11-24--unknown--unknown--sde)
   - [Cars24 SDE OA pattern (candidate-reported)](#q1-cars24-sde-oa-pattern-candidate-reported)
   - [Longest Common Subsequence](#q2-longest-common-subsequence)
@@ -110,6 +112,18 @@
 </details>
 
 ---
+
+## 2026-11-30 · Unknown · Unknown · Interview
+
+### Q1. OS: process vs thread, deadlock, mutex vs semaphore
+
+OS topics that came up (in 3 of 5 experiences):
+
+- Process vs thread
+- Deadlock
+- Mutex vs semaphore
+
+<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 30 Nov](../archive/cars24-oa/2026-11.jsonl#L22), [chat, 30 Nov](../archive/cars24-oa/2026-11.jsonl#L27)</sub>
 
 ## 2026-11-24 · Unknown · Unknown · SDE
 
@@ -473,7 +487,7 @@ As per 4 shared experiences (OA was on Nov 10 per the calendar):
 
 Exact questions were not given.
 
-<sub>Topics: OA Format · Source: [chat, 24 Nov](../archive/cars24-oa/2026-11.jsonl#L3) · Also asked at: Unknown ×4 (last 2026-11-25)</sub>
+<sub>Topics: OA Format · Source: [chat, 24 Nov](../archive/cars24-oa/2026-11.jsonl#L3) · Also asked at: Unknown ×5 (last 2026-11-30)</sub>
 
 ## 2026-11-10 · IIT Roorkee · FTE
 

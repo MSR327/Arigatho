@@ -1,9 +1,12 @@
 # DP
 
-190 questions from 69 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+193 questions from 70 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Medium-hard DP problem](../companies/hilabs.md#q2-medium-hard-dp-problem) | |
+| 2026-11-30 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [DSA: linked list in groups of k, knapsack variant, tree traversal](../companies/commonwealth-bank-of-australia.md#q1-dsa-linked-list-in-groups-of-k-knapsack-variant-tree-traversal) | [LC 25](https://leetcode.com/problems/reverse-nodes-in-k-group/) Hard |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Longest Increasing Subsequence](../companies/alvarez-marsal.md#q4-longest-increasing-subsequence) | [LC 300](https://leetcode.com/problems/longest-increasing-subsequence/) Medium |
 | 2026-11-29 | [Plutus Research](../companies/plutus-research.md) | Unknown | [Plutus Research interview rounds](../companies/plutus-research.md#q1-plutus-research-interview-rounds) | |
 | 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Interview flow: projects, then DSA](../companies/capital-one.md#q1-interview-flow-projects-then-dsa) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [DSA topics: graphs, DP and trees](../companies/point72.md#q1-dsa-topics-graphs-dp-and-trees) | |

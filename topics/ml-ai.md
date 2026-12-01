@@ -1,9 +1,19 @@
 # ML/AI
 
-206 questions from 36 companys, newest first. [← all topics](../README.md#topics)
+216 questions from 37 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [ML inference system design](../companies/hilabs.md#q4-ml-inference-system-design) |
+| 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Transformers, attention and RNN vs CNN for NLP](../companies/hilabs.md#q3-transformers-attention-and-rnn-vs-cnn-for-nlp) |
+| 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Deep dive on ML projects](../companies/hilabs.md#q1-deep-dive-on-ml-projects) |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [InfoEdge AI Scientist OA format](../companies/infoedge.md#q1-infoedge-ai-scientist-oa-format) |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Round 2: ML and DSA](../companies/infoedge.md#q5-round-2-ml-and-dsa) |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Implement PCA from scratch](../companies/infoedge.md#q3-implement-pca-from-scratch) |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Round 1: projects, loss functions, regularization and imbalance](../companies/infoedge.md#q2-round-1-projects-loss-functions-regularization-and-imbalance) |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Projects, chatbot architecture, RAG, LangChain and GenAI](../companies/alvarez-marsal.md#q3-projects-chatbot-architecture-rag-langchain-and-genai) |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 2: basic DSA, sliding window and AI/ML concepts](../companies/alvarez-marsal.md#q2-round-2-basic-dsa-sliding-window-and-aiml-concepts) |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [AI/ML and Generative AI fundamentals](../companies/accenture.md#q3-aiml-and-generative-ai-fundamentals) |
 | 2026-11-29 | [Moneyview](../companies/moneyview.md) | Unknown | [Normalisation, NumPy and data analysis tools](../companies/moneyview.md#q1-normalisation-numpy-and-data-analysis-tools) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | IIT Kharagpur/Kanpur | [Accordion Data and AI Engineer OA pattern](../companies/accordion.md#q1-accordion-data-and-ai-engineer-oa-pattern) |
 | 2026-11-28 | [InfoEdge](../companies/infoedge.md) | IIT BHU | [AI Scientist OA pattern: 40 ML MCQs](../companies/infoedge.md#q1-ai-scientist-oa-pattern-40-ml-mcqs) |

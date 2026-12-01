@@ -1,9 +1,13 @@
 # HR & Behavioral
 
-127 questions from 62 companys, newest first. [← all topics](../README.md#topics)
+131 questions from 63 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Axxela tech + HR interview: basic finance and fast math](../companies/axxela.md#q1-axxela-tech--hr-interview-basic-finance-and-fast-math) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIT BHU | [Introduction, one project and HR questions](../companies/accenture.md#q1-introduction-one-project-and-hr-questions) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [HR/managerial round questions](../companies/alvarez-marsal.md#q6-hrmanagerial-round-questions) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Introduction, skills and project discussion](../companies/accenture.md#q1-introduction-skills-and-project-discussion) | |
 | 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
 | 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 2: technical interview on resume, projects and maths](../companies/futures-first.md#q2-round-2-technical-interview-on-resume-projects-and-maths) | |
 | 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 1: HR interview](../companies/futures-first.md#q1-round-1-hr-interview) | |

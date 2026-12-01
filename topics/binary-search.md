@@ -1,9 +1,11 @@
 # Binary Search
 
-62 questions from 35 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+64 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Longest Increasing Subsequence](../companies/alvarez-marsal.md#q4-longest-increasing-subsequence) | [LC 300](https://leetcode.com/problems/longest-increasing-subsequence/) Medium |
 | 2026-11-25 | [KLA](../companies/kla.md) | Unknown | [DSA topics in KLA technical rounds](../companies/kla.md#q1-dsa-topics-in-kla-technical-rounds) | |
 | 2026-11-24 | [Amazon](../companies/amazon.md) | Unknown | [Search in a row-wise and column-wise sorted matrix](../companies/amazon.md#q5-search-in-a-row-wise-and-column-wise-sorted-matrix) | [LC 240](https://leetcode.com/problems/search-a-2d-matrix-ii/) Medium |
 | 2026-11-22 | [KLA](../companies/kla.md) | IIT Madras | [KLA round 2: binary search on answer and 1D DP](../companies/kla.md#q2-kla-round-2-binary-search-on-answer-and-1d-dp) | |

@@ -1,9 +1,12 @@
 # Software Engineering
 
-96 questions from 43 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+99 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [ML inference system design](../companies/hilabs.md#q4-ml-inference-system-design) | |
+| 2026-11-30 | [Capgemini](../companies/capgemini.md) | IIT Indore | [Capgemini single interview round](../companies/capgemini.md#q1-capgemini-single-interview-round) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Introduction, skills and project discussion](../companies/accenture.md#q1-introduction-skills-and-project-discussion) | |
 | 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
 | 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
 | 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ STL internals and product support scenarios](../companies/kla.md#q2-c-stl-internals-and-product-support-scenarios) | |

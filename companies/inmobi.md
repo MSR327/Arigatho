@@ -1,9 +1,9 @@
 # InMobi
 
-**42 questions** · 24 drives · latest 29 Nov 2026 · [28 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**42 questions** · 24 drives · latest 30 Nov 2026 · [28 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [Arrays](../topics/arrays.md) 13 · [Graphs](../topics/graphs.md) 12 · [DP](../topics/dp.md) 10 · [OA Format](../topics/oa-format.md) 9 · [Binary Search](../topics/binary-search.md) 6 · [Strings](../topics/strings.md) 6 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 2 · [Greedy](../topics/greedy.md) 2 · +10 more  
-**Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Mandi +2 more
+**Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur +3 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
@@ -94,7 +94,7 @@ Rounds were mostly:
 
 Specific questions were not given.
 
-<sub>Topics: OA Format, Software Engineering, Graphs · Source: [chat, 27 Nov](../archive/inmobi-oa/2026-11.jsonl#L117) · Also asked at: Unknown (2026-11-29)</sub>
+<sub>Topics: OA Format, Software Engineering, Graphs · Source: [chat, 27 Nov](../archive/inmobi-oa/2026-11.jsonl#L117) · Also asked at: Unknown (2026-11-29), IIT Hyderabad (2026-11-30)</sub>
 
 ## 2026-11-24 · IIT Roorkee · FTE · Interview
 

@@ -1,13 +1,15 @@
 # Deutsche Bank
 
-**21 questions** · 12 drives · latest 23 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**22 questions** · 13 drives · latest 30 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Arrays](../topics/arrays.md) 6 · [OA Format](../topics/oa-format.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · [Strings](../topics/strings.md) 3 · [Greedy](../topics/greedy.md) 3 · [Two Pointers](../topics/two-pointers.md) 2 · [Graphs](../topics/graphs.md) 2 · [Trees](../topics/trees.md) 2 · +5 more  
+**Asks about:** [Arrays](../topics/arrays.md) 6 · [OA Format](../topics/oa-format.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · [Strings](../topics/strings.md) 3 · [Greedy](../topics/greedy.md) 3 · [Two Pointers](../topics/two-pointers.md) 2 · [Graphs](../topics/graphs.md) 2 · [Trees](../topics/trees.md) 2 · +8 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Kanpur, IIT Kharagpur, IIT Kharagpur/Kanpur
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · Unknown · Interview](#2026-11-30--unknown--unknown--interview)
+  - [Deutsche Bank interview pattern (summary of 5 experiences)](#q1-deutsche-bank-interview-pattern-summary-of-5-experiences)
 - [2026-11-23 · IIT Kharagpur/Kanpur · FTE · Global Strategic Analytics](#2026-11-23--iit-kharagpurkanpur--fte--global-strategic-analytics)
   - [Deutsche Bank Global Strategic Analytics OA format](#q1-deutsche-bank-global-strategic-analytics-oa-format)
 - [2026-11-19 · IIT BHU · FTE](#2026-11-19--iit-bhu--fte)
@@ -45,6 +47,20 @@
 </details>
 
 ---
+
+## 2026-11-30 · Unknown · Unknown · Interview
+
+### Q1. Deutsche Bank interview pattern (summary of 5 experiences)
+
+From 5 shared experiences, interviews were on campus (IIT Guwahati, MNNIT, IIT Roorkee) and off campus:
+
+- Mostly 3 to 4 rounds
+- OOPs in all 5, DSA in 4, SQL in 3
+- Puzzles and projects also came up in a few rounds
+
+The exact questions were not given.
+
+<sub>Topics: OOP, SQL, Puzzles · Source: [chat, 30 Nov](../archive/deutsche-bank-oa/2026-11.jsonl#L25)</sub>
 
 ## 2026-11-23 · IIT Kharagpur/Kanpur · FTE · Global Strategic Analytics
 

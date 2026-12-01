@@ -1,6 +1,6 @@
 # Alvarez & Marsal: interviews
 
-**3 written experiences**, newest first · [← all companies](README.md)
+**3 written experiences**, newest first · [OA questions](../companies/alvarez-marsal.md) · [← all companies](README.md)
 
 ## 2025-26 season · Associate · IIT Kanpur · on-campus
 

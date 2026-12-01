@@ -1,13 +1,15 @@
 # Accordion
 
-**52 questions** · 21 drives · latest 28 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**53 questions** · 22 drives · latest 30 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 17 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 11 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
+**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 18 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 11 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT BHU · FTE · Interview](#2026-11-30--iit-bhu--fte--interview)
+  - [Accordion interview topics by role](#q1-accordion-interview-topics-by-role)
 - [2026-11-28 · Unknown · Unknown · Analyst](#2026-11-28--unknown--unknown--analyst)
   - [Accordion analyst OA contents](#q1-accordion-analyst-oa-contents)
 - [2026-11-28 · Unknown · Unknown · Analyst · Interview](#2026-11-28--unknown--unknown--analyst--interview)
@@ -85,6 +87,20 @@
 </details>
 
 ---
+
+## 2026-11-30 · IIT BHU · FTE · Interview
+
+### Q1. Accordion interview topics by role
+
+Interview depends on role (summary of 5 shared experiences):
+
+- SDE: DSA + OOPs (2 experiences)
+- Analyst/BA: case study + guesstimates + SQL (2 experiences)
+- AIML: probability, stats, ML concepts (1 experience)
+
+Individual questions not given.
+
+<sub>Topics: OA Format · Source: [chat, 30 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L830) · Also asked at: Unknown (2026-11-30)</sub>
 
 ## 2026-11-28 · Unknown · Unknown · Analyst
 

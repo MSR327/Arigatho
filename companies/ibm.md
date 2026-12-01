@@ -1,13 +1,20 @@
 # IBM
 
-**36 questions** · 23 drives · latest 29 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**41 questions** · 25 drives · latest 30 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 14 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Digital Electronics](../topics/digital-electronics.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +9 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 15 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Digital Electronics](../topics/digital-electronics.md) 8 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +10 more  
 **Seen at:** IIIT, IIIT Kottayam, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +7 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · Unknown](#2026-11-30--unknown--unknown)
+  - [IBM OA pattern: coding and behavioral sections](#q1-ibm-oa-pattern-coding-and-behavioral-sections)
+- [2026-11-30 · Unknown · FTE · Hardware · Interview](#2026-11-30--unknown--fte--hardware--interview)
+  - [Digital logic: FSMs, timing diagrams, setup/hold](#q1-digital-logic-fsms-timing-diagrams-setuphold)
+  - [Verilog code for a simple processor pipeline](#q2-verilog-code-for-a-simple-processor-pipeline)
+  - [Computer architecture and OS memory management](#q3-computer-architecture-and-os-memory-management)
+  - [Deep dive on VLSI design project](#q4-deep-dive-on-vlsi-design-project)
 - [2026-11-27 · Unknown · Unknown · SDE · Interview](#2026-11-27--unknown--unknown--sde--interview)
   - [IBM SDE interview topics summary](#q1-ibm-sde-interview-topics-summary)
 - [2026-11-25 · IIT BHU · FTE](#2026-11-25--iit-bhu--fte)
@@ -72,6 +79,48 @@
 
 ---
 
+## 2026-11-30 · Unknown · Unknown
+
+### Q1. IBM OA pattern: coding and behavioral sections
+
+Summary of shared experiences: the OA had 2 coding questions + a behavioral section (from 2 experiences).
+
+The actual questions are not given.
+
+<sub>Topics: OA Format · Source: [chat, 30 Nov](../archive/ibm-oa/2026-11.jsonl#L183)</sub>
+
+## 2026-11-30 · Unknown · FTE · Hardware · Interview
+
+### Q1. Digital logic: FSMs, timing diagrams, setup/hold
+
+Interview questions on digital logic: FSMs, timing diagrams, setup/hold.
+
+The exact questions are not given.
+
+<sub>Topics: Digital Electronics · Source: [chat, 30 Nov](../archive/ibm-oa/2026-11.jsonl#L187)</sub>
+
+### Q2. Verilog code for a simple processor pipeline
+
+Write Verilog code for a simple processor pipeline.
+
+Further specifications are not given.
+
+<sub>Topics: Digital Electronics · Source: [chat, 30 Nov](../archive/ibm-oa/2026-11.jsonl#L187)</sub>
+
+### Q3. Computer architecture and OS memory management
+
+Next round: computer architecture (memory hierarchy, cache coherence) + some OS memory management.
+
+The exact questions are not given.
+
+<sub>Topics: Digital Electronics, OS/DBMS/CN MCQ · Source: [chat, 30 Nov](../archive/ibm-oa/2026-11.jsonl#L187)</sub>
+
+### Q4. Deep dive on VLSI design project
+
+Last round was a 45 min grilling on your VLSI design project.
+
+<sub>Topics: Digital Electronics · Source: [chat, 30 Nov](../archive/ibm-oa/2026-11.jsonl#L187)</sub>
+
 ## 2026-11-27 · Unknown · Unknown · SDE · Interview
 
 ### Q1. IBM SDE interview topics summary
@@ -82,7 +131,7 @@ Summary from 3 shared SDE experiences; interviews mostly had DSA + OOPs:
 - OOPs: polymorphism, virtual functions, abstract classes
 - DBMS (joins, ACID) and OS (deadlock, scheduling) came up in 2 experiences
 
-<sub>Topics: OA Format, Heaps, OOP · Same problem: [LeetCode 215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Medium), Kth largest using a min-heap, as listed · Source: [chat, 27 Nov](../archive/ibm-oa/2026-11.jsonl#L178) · Also asked at: Unknown (2026-11-29)</sub>
+<sub>Topics: OA Format, Heaps, OOP · Same problem: [LeetCode 215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Medium), Kth largest using a min-heap, as listed · Source: [chat, 27 Nov](../archive/ibm-oa/2026-11.jsonl#L178) · Also asked at: Unknown ×2 (last 2026-11-30), IIT Roorkee (2026-11-30)</sub>
 
 ## 2026-11-25 · IIT BHU · FTE
 
@@ -274,7 +323,7 @@ AI-based recorded interview: you get 1 minute to prepare for each question and t
 
 The test had MCQs, a Verilog coding question and a Python coding question.
 
-<sub>Topics: OA Format, Digital Electronics · Source: [chat, 27 Oct](../archive/ibm-oa/2026-10.jsonl#L42) · Also asked at: IIT Guwahati (2026-11-06), IIT Dhanbad (2026-11-12), IIIT (2026-11-24), Netaji Subhas University of Technology (2026-11-24), IIT Kharagpur ×2 (last 2026-11-24)</sub>
+<sub>Topics: OA Format, Digital Electronics · Source: [chat, 27 Oct](../archive/ibm-oa/2026-10.jsonl#L42) · Also asked at: IIT Guwahati (2026-11-06), IIT Dhanbad (2026-11-12), IIIT (2026-11-24), Netaji Subhas University of Technology (2026-11-24), IIT Kharagpur ×2 (last 2026-11-24), Unknown (2026-11-30)</sub>
 
 ## 2026-10-27 · IIT Kanpur · FTE · Interview
 

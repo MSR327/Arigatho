@@ -1,9 +1,13 @@
 # OOP
 
-62 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+66 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
+| 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 1: resume, Python, OOP, Pandas and SQL](../companies/alvarez-marsal.md#q1-round-1-resume-python-oop-pandas-and-sql) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Python, OOP, SQL and DBMS concepts](../companies/accenture.md#q2-python-oop-sql-and-dbms-concepts) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Java OOP pillars with polymorphism and encapsulation code](../companies/transunion.md#q1-java-oop-pillars-with-polymorphism-and-encapsulation-code) | |
 | 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ STL internals and product support scenarios](../companies/kla.md#q2-c-stl-internals-and-product-support-scenarios) | |
 | 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [C++ OOP, smart pointers and memory management](../companies/kla.md#q1-c-oop-smart-pointers-and-memory-management) | |

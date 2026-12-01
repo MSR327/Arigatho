@@ -1,9 +1,14 @@
 # SQL
 
-156 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+161 questions from 46 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics interview topics](../companies/tiger-analytics.md#q1-tiger-analytics-interview-topics) | |
+| 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics OA format](../companies/tiger-analytics.md#q1-tiger-analytics-oa-format) | |
+| 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 1: resume, Python, OOP, Pandas and SQL](../companies/alvarez-marsal.md#q1-round-1-resume-python-oop-pandas-and-sql) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Python, OOP, SQL and DBMS concepts](../companies/accenture.md#q2-python-oop-sql-and-dbms-concepts) | |
 | 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [DBMS: cardinality, normalization, SQL and joins](../companies/transunion.md#q4-dbms-cardinality-normalization-sql-and-joins) | |
 | 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA analyst interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |

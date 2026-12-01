@@ -1,13 +1,15 @@
 # Kanini
 
-**4 questions** · 3 drives · latest 9 Nov 2026 · [← all companies](../README.md#companies)
+**5 questions** · 4 drives · latest 30 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 4  
+**Asks about:** [OA Format](../topics/oa-format.md) 5  
 **Seen at:** IIT BHU, IIT Guwahati, IIT Hyderabad
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT Guwahati · FTE · Interview](#2026-11-30--iit-guwahati--fte--interview)
+  - [Kanini interview rounds and topics](#q1-kanini-interview-rounds-and-topics)
 - [2026-11-06 · Unknown · FTE · Software](#2026-11-06--unknown--fte--software)
   - [Kanini OA and LWS round format](#q1-kanini-oa-and-lws-round-format)
 - [2026-11-06 · IIT Guwahati · FTE](#2026-11-06--iit-guwahati--fte)
@@ -19,6 +21,21 @@
 </details>
 
 ---
+
+## 2026-11-30 · IIT Guwahati · FTE · Interview
+
+### Q1. Kanini interview rounds and topics
+
+Summary of 5 shared IIT Guwahati experiences, all on campus, 3 to 4 rounds:
+
+- Projects came up in 4 of 5, often in the first tech round
+- DSA in all 5 (DP, graphs, arrays, LRU cache)
+- OS in 4
+- LLD, OOP and some SQL/DBMS in a few
+
+Individual questions not given.
+
+<sub>Topics: OA Format · Source: [chat, 30 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L747)</sub>
 
 ## 2026-11-06 · Unknown · FTE · Software
 

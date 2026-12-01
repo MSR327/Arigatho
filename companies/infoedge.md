@@ -1,13 +1,21 @@
 # InfoEdge
 
-**42 questions** · 14 drives · latest 28 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**48 questions** · 16 drives · latest 30 Nov 2026 · [12 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 10 · [ML/AI](../topics/ml-ai.md) 7 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Aptitude](../topics/aptitude.md) 4 · [Strings](../topics/strings.md) 4 · [Python & Pandas](../topics/python-pandas.md) 4 · +13 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 12 · [ML/AI](../topics/ml-ai.md) 11 · [Math](../topics/math.md) 8 · [Arrays](../topics/arrays.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Aptitude](../topics/aptitude.md) 4 · [Strings](../topics/strings.md) 4 · [Python & Pandas](../topics/python-pandas.md) 4 · +14 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Roorkee, MNNIT Allahabad, NIT Kurukshetra +3 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · FTE · AI Scientist · Interview](#2026-11-30--unknown--fte--ai-scientist--interview)
+  - [InfoEdge AI Scientist interview structure](#q1-infoedge-ai-scientist-interview-structure)
+  - [Round 1: projects, loss functions, regularization and imbalance](#q2-round-1-projects-loss-functions-regularization-and-imbalance)
+  - [Implement PCA from scratch](#q3-implement-pca-from-scratch)
+  - [Bayesian probability](#q4-bayesian-probability)
+  - [Round 2: ML and DSA](#q5-round-2-ml-and-dsa)
+- [2026-11-30 · Unknown · FTE · AI Scientist](#2026-11-30--unknown--fte--ai-scientist)
+  - [InfoEdge AI Scientist OA format](#q1-infoedge-ai-scientist-oa-format)
 - [2026-11-28 · IIT BHU · FTE · AI Scientist](#2026-11-28--iit-bhu--fte--ai-scientist)
   - [AI Scientist OA pattern: 40 ML MCQs](#q1-ai-scientist-oa-pattern-40-ml-mcqs)
 - [2026-11-27 · Unknown · Unknown · AI Scientist · Interview](#2026-11-27--unknown--unknown--ai-scientist--interview)
@@ -68,6 +76,52 @@
 </details>
 
 ---
+
+## 2026-11-30 · Unknown · FTE · AI Scientist · Interview
+
+### Q1. InfoEdge AI Scientist interview structure
+
+From 1 shared AI Scientist experience: the interview was 4 rounds, hard level.
+
+<sub>Topics: OA Format · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
+
+### Q2. Round 1: projects, loss functions, regularization and imbalance
+
+Round 1: deep dive into your projects, model choices, loss functions, regularization, and data imbalance.
+
+<sub>Topics: ML/AI · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
+
+### Q3. Implement PCA from scratch
+
+Round 1: implement PCA from scratch.
+
+<sub>Topics: ML/AI, Math · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
+
+### Q4. Bayesian probability
+
+Round 1: questions on Bayesian probability.
+
+The exact question was not shared.
+
+<sub>Topics: Math · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
+
+### Q5. Round 2: ML and DSA
+
+Round 2: ML + DSA.
+
+Exact questions were not shared.
+
+<sub>Topics: ML/AI, Other · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
+
+## 2026-11-30 · Unknown · FTE · AI Scientist
+
+### Q1. InfoEdge AI Scientist OA format
+
+From the same shared experience: the OA had ML MCQs plus 1 DP problem and 1 graph problem.
+
+Exact questions were not shared.
+
+<sub>Topics: OA Format, ML/AI · Source: [chat, 30 Nov](../archive/inter-nit/2026-11.jsonl#L2910)</sub>
 
 ## 2026-11-28 · IIT BHU · FTE · AI Scientist
 

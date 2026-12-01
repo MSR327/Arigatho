@@ -1,13 +1,15 @@
 # Axxela
 
-**10 questions** · 5 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
+**11 questions** · 6 drives · latest 30 Nov 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 6 · [OA Format](../topics/oa-format.md) 3 · [Finance](../topics/finance.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · [Math](../topics/math.md) 1  
+**Asks about:** [Aptitude](../topics/aptitude.md) 7 · [OA Format](../topics/oa-format.md) 3 · [Finance](../topics/finance.md) 3 · [HR & Behavioral](../topics/hr-behavioral.md) 3 · [Math](../topics/math.md) 1  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Roorkee, SVNIT Surat
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT Dhanbad · FTE · Interview](#2026-11-30--iit-dhanbad--fte--interview)
+  - [Axxela tech + HR interview: basic finance and fast math](#q1-axxela-tech--hr-interview-basic-finance-and-fast-math)
 - [2026-11-28 · Unknown · FTE · Interview](#2026-11-28--unknown--fte--interview)
   - [Market events, why finance and risk appetite](#q1-market-events-why-finance-and-risk-appetite)
 - [2026-11-25 · Unknown · Unknown · Interview](#2026-11-25--unknown--unknown--interview)
@@ -27,6 +29,16 @@
 </details>
 
 ---
+
+## 2026-11-30 · IIT Dhanbad · FTE · Interview
+
+### Q1. Axxela tech + HR interview: basic finance and fast math
+
+Only 1 round (tech + HR). Those who gave the interview say it is really chill, around 15-20 minutes, with basic finance and a few fast math questions.
+
+The exact questions were not given.
+
+<sub>Topics: Finance, Aptitude, HR & Behavioral · Source: [chat, 30 Nov](../archive/axxela-oa/2026-11.jsonl#L21), [chat, 30 Nov](../archive/axxela-oa/2026-11.jsonl#L22)</sub>
 
 ## 2026-11-28 · Unknown · FTE · Interview
 
@@ -48,7 +60,7 @@ From 5 shared experiences, Axxela interviews are 3 rounds:
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×4 (last 2026-11-28)</sub>
+<sub>Topics: OA Format, Finance, HR & Behavioral · Source: [chat, 25 Nov](../archive/axxela-oa/2026-11.jsonl#L13) · Also asked at: Unknown ×5 (last 2026-11-30)</sub>
 
 ## 2026-11-10 · IIT BHU · FTE
 

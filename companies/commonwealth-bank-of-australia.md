@@ -1,13 +1,16 @@
 # Commonwealth Bank of Australia
 
-**61 questions** · 24 drives · latest 29 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**63 questions** · 25 drives · latest 30 Nov 2026 · [8 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 23 · [Aptitude](../topics/aptitude.md) 16 · [ML/AI](../topics/ml-ai.md) 13 · [Math](../topics/math.md) 10 · [Puzzles](../topics/puzzles.md) 6 · [Arrays](../topics/arrays.md) 5 · [Graphs](../topics/graphs.md) 5 · [DP](../topics/dp.md) 3 · +7 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 23 · [Aptitude](../topics/aptitude.md) 16 · [ML/AI](../topics/ml-ai.md) 13 · [Math](../topics/math.md) 10 · [Puzzles](../topics/puzzles.md) 6 · [Arrays](../topics/arrays.md) 5 · [Graphs](../topics/graphs.md) 5 · [DP](../topics/dp.md) 4 · +9 more  
 **Seen at:** IIT BHU, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Roorkee
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · Unknown · FTE · Graduate Engineer · Interview](#2026-11-30--unknown--fte--graduate-engineer--interview)
+  - [DSA: linked list in groups of k, knapsack variant, tree traversal](#q1-dsa-linked-list-in-groups-of-k-knapsack-variant-tree-traversal)
+  - [Core CS: OS, DBMS and AWS cloud](#q2-core-cs-os-dbms-and-aws-cloud)
 - [2026-11-25 · Unknown · Unknown · Interview](#2026-11-25--unknown--unknown--interview)
   - [CBA interview topics (summary of 5 experiences)](#q1-cba-interview-topics-summary-of-5-experiences)
 - [2026-11-23 · IIT Guwahati · FTE · Data Scientist · Interview](#2026-11-23--iit-guwahati--fte--data-scientist--interview)
@@ -98,6 +101,28 @@
 
 ---
 
+## 2026-11-30 · Unknown · FTE · Graduate Engineer · Interview
+
+### Q1. DSA: linked list in groups of k, knapsack variant, tree traversal
+
+DSA came up in all 3 experiences:
+
+- Linked list in groups of k
+- Knapsack DP variant
+- Tree traversal
+
+Full problem statements were not given.
+
+<sub>Topics: Linked List, DP, Trees · Close variant: [LeetCode 25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) (Hard), processing a linked list in groups of k · Source: [chat, 30 Nov](../archive/commonwealth-bank-oa/2026-11.jsonl#L10)</sub>
+
+### Q2. Core CS: OS, DBMS and AWS cloud
+
+- OS in 2 of 3 experiences: virtual memory, deadlock, process vs thread
+- DBMS in 2 experiences
+- Cloud (AWS) in 2 experiences
+
+<sub>Topics: OS/DBMS/CN MCQ · Source: [chat, 30 Nov](../archive/commonwealth-bank-oa/2026-11.jsonl#L10)</sub>
+
 ## 2026-11-25 · Unknown · Unknown · Interview
 
 ### Q1. CBA interview topics (summary of 5 experiences)
@@ -110,7 +135,7 @@ From 5 shared experiences, CBA interviews were mostly projects + DSA + behaviora
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, DP, HR & Behavioral · Source: [chat, 25 Nov](../archive/commonwealth-bank-oa/2026-11.jsonl#L3) · Also asked at: Unknown (2026-11-29)</sub>
+<sub>Topics: OA Format, DP, HR & Behavioral · Source: [chat, 25 Nov](../archive/commonwealth-bank-oa/2026-11.jsonl#L3) · Also asked at: Unknown ×2 (last 2026-11-30)</sub>
 
 ## 2026-11-23 · IIT Guwahati · FTE · Data Scientist · Interview
 

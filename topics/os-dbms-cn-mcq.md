@@ -1,9 +1,14 @@
 # OS/DBMS/CN MCQ
 
-179 questions from 53 companys, newest first. [← all topics](../README.md#topics)
+184 questions from 54 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Computer architecture and OS memory management](../companies/ibm.md#q3-computer-architecture-and-os-memory-management) | |
+| 2026-11-30 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [Core CS: OS, DBMS and AWS cloud](../companies/commonwealth-bank-of-australia.md#q2-core-cs-os-dbms-and-aws-cloud) | |
+| 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Python, OOP, SQL and DBMS concepts](../companies/accenture.md#q2-python-oop-sql-and-dbms-concepts) | |
+| 2026-11-30 | [Cars24](../companies/cars24.md) | Unknown | [OS: process vs thread, deadlock, mutex vs semaphore](../companies/cars24.md#q1-os-process-vs-thread-deadlock-mutex-vs-semaphore) | |
 | 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [DBMS: cardinality, normalization, SQL and joins](../companies/transunion.md#q4-dbms-cardinality-normalization-sql-and-joins) | |
 | 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA software engineer interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-software-engineer-interview-topics-summary-of-shared-experiences) | |

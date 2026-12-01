@@ -1,13 +1,19 @@
 # Accenture
 
-**367 questions** · 138 drives · latest 29 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**371 questions** · 140 drives · latest 30 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 100 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 65 · [SQL](../topics/sql.md) 37 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 27 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
-**Seen at:** BITS Pilani, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore +20 more
+**Asks about:** [OA Format](../topics/oa-format.md) 100 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 66 · [SQL](../topics/sql.md) 38 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 28 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
+**Seen at:** BITS Pilani, IIIT, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +21 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT BHU · FTE · Elite · Interview](#2026-11-30--iit-bhu--fte--elite--interview)
+  - [Introduction, one project and HR questions](#q1-introduction-one-project-and-hr-questions)
+- [2026-11-30 · IIIT · FTE · I&E AI and Data Tech · Interview](#2026-11-30--iiit--fte--ie-ai-and-data-tech--interview)
+  - [Introduction, skills and project discussion](#q1-introduction-skills-and-project-discussion)
+  - [Python, OOP, SQL and DBMS concepts](#q2-python-oop-sql-and-dbms-concepts)
+  - [AI/ML and Generative AI fundamentals](#q3-aiml-and-generative-ai-fundamentals)
 - [2026-11-28 · Unknown · Unknown · Consulting · Interview](#2026-11-28--unknown--unknown--consulting--interview)
   - [Guesstimate: coffee shops or smartphones sold](#q1-guesstimate-coffee-shops-or-smartphones-sold)
   - [Market entry and supply chain cases](#q2-market-entry-and-supply-chain-cases)
@@ -518,6 +524,55 @@
 
 ---
 
+## 2026-11-30 · IIT BHU · FTE · Elite · Interview
+
+### Q1. Introduction, one project and HR questions
+
+The interview was 15 to 20 minutes at most, with simple questions, both resume-based and HR:
+- Introduction
+- Explanation of any one project
+- Mostly HR questions
+
+(Exact HR questions were not shared.)
+
+<sub>Topics: HR & Behavioral · Source: [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L765), [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L772), [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L777), [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L778) · Also asked at: IIT Indore (2026-11-30)</sub>
+
+## 2026-11-30 · IIIT · FTE · I&E AI and Data Tech · Interview
+
+### Q1. Introduction, skills and project discussion
+
+- Self-introduction
+- Questions about technical skills and projects
+- Explain your projects, the technologies used, challenges faced and their real-world applications
+
+<sub>Topics: HR & Behavioral, Software Engineering · Source: [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L741)</sub>
+
+### Q2. Python, OOP, SQL and DBMS concepts
+
+Questions on:
+- Python
+- OOP concepts
+- SQL joins, subqueries and window functions
+- Basic DBMS concepts
+
+(Exact questions were not shared.)
+
+<sub>Topics: SQL, OOP, OS/DBMS/CN MCQ · Source: [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L741)</sub>
+
+### Q3. AI/ML and Generative AI fundamentals
+
+Questions on:
+- Supervised and unsupervised learning
+- Regression and classification
+- Overfitting and underfitting
+- Random Forest and model evaluation metrics
+- Generative AI, LLMs, RAG architecture, prompt engineering and embeddings
+- Difference between AI, ML and Deep Learning
+
+(Exact wording was not shared.)
+
+<sub>Topics: ML/AI · Source: [chat, 30 Nov](../archive/accenture-oa/2026-11.jsonl#L741)</sub>
+
 ## 2026-11-28 · Unknown · Unknown · Consulting · Interview
 
 ### Q1. Guesstimate: coffee shops or smartphones sold
@@ -542,7 +597,7 @@ Full case details are not given.
 
 Round 1 was the case, then behavioral, then HR (from 2 shared experiences).
 
-<sub>Topics: HR & Behavioral, Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L728)</sub>
+<sub>Topics: HR & Behavioral, Guesstimates & Cases · Source: [chat, 28 Nov](../archive/accenture-oa/2026-11.jsonl#L728) · Also asked at: IIT BHU (2026-11-30)</sub>
 
 ## 2026-11-28 · IIT Roorkee · FTE · Strategy & Consulting (AI & Data) · Interview
 
@@ -578,7 +633,7 @@ Summary compiled from 5 shared interview experiences:
 
 No individual questions were given.
 
-<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16) · Also asked at: IIT Delhi ×2 (last 2026-11-29), Unknown (2026-11-29)</sub>
+<sub>Topics: HR & Behavioral, OS/DBMS/CN MCQ, OOP · Source: [chat, 27 Nov](../archive/campus-nit-jalandhar-placements/2026-11.jsonl#L16) · Also asked at: IIT Delhi ×2 (last 2026-11-29), Unknown (2026-11-29), IIT BHU (2026-11-30)</sub>
 
 ## 2026-11-26 · IIT Roorkee · FTE · Interview
 
@@ -1366,7 +1421,7 @@ Most important HR questions:
 11. What do you know about Accenture?
 12. Do you have any questions for us?
 
-<sub>Topics: HR & Behavioral · Source: [chat, 12 Nov](../archive/accenture-oa/2026-11.jsonl#L350) · Also asked at: NIT Delhi (2026-11-18)</sub>
+<sub>Topics: HR & Behavioral · Source: [chat, 12 Nov](../archive/accenture-oa/2026-11.jsonl#L350) · Also asked at: NIT Delhi (2026-11-18), IIIT (2026-11-30)</sub>
 
 ### Q2. Accenture teamwork and leadership questions
 

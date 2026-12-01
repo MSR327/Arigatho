@@ -1,13 +1,18 @@
 # HiLabs
 
-**24 questions** · 13 drives · latest 25 Nov 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**28 questions** · 14 drives · latest 30 Nov 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 6 · [Math](../topics/math.md) 5 · [Arrays](../topics/arrays.md) 5 · [Strings](../topics/strings.md) 4 · [Greedy](../topics/greedy.md) 3 · [DP](../topics/dp.md) 3 · [Graphs](../topics/graphs.md) 3 · [Sorting](../topics/sorting.md) 3 · +9 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 6 · [Math](../topics/math.md) 5 · [Arrays](../topics/arrays.md) 5 · [ML/AI](../topics/ml-ai.md) 5 · [Strings](../topics/strings.md) 4 · [DP](../topics/dp.md) 4 · [Greedy](../topics/greedy.md) 3 · [Graphs](../topics/graphs.md) 3 · +9 more  
 **Seen at:** IIIT, IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur +2 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT Kharagpur · FTE · AI Engineer · Interview](#2026-11-30--iit-kharagpur--fte--ai-engineer--interview)
+  - [Deep dive on ML projects](#q1-deep-dive-on-ml-projects)
+  - [Medium-hard DP problem](#q2-medium-hard-dp-problem)
+  - [Transformers, attention and RNN vs CNN for NLP](#q3-transformers-attention-and-rnn-vs-cnn-for-nlp)
+  - [ML inference system design](#q4-ml-inference-system-design)
 - [2026-11-25 · IIT Bombay · FTE · AI Engineer · Other round](#2026-11-25--iit-bombay--fte--ai-engineer--other-round)
   - [HiLabs AI Engineer question topics](#q1-hilabs-ai-engineer-question-topics)
 - [2026-11-05 · IIT Delhi · FTE](#2026-11-05--iit-delhi--fte)
@@ -49,6 +54,36 @@
 </details>
 
 ---
+
+## 2026-11-30 · IIT Kharagpur · FTE · AI Engineer · Interview
+
+### Q1. Deep dive on ML projects
+
+Technical round 1: deep dive on your ML projects (models used, why they were chosen, evaluation).
+
+<sub>Topics: ML/AI · Source: [chat, 30 Nov](../archive/campus-iit-kharagpur-placements/2026-11.jsonl#L625)</sub>
+
+### Q2. Medium-hard DP problem
+
+Technical round 1: a medium-hard dynamic programming problem.
+
+The problem statement was not shared.
+
+<sub>Topics: DP · Source: [chat, 30 Nov](../archive/campus-iit-kharagpur-placements/2026-11.jsonl#L625)</sub>
+
+### Q3. Transformers, attention and RNN vs CNN for NLP
+
+Technical round 2: questions on transformers, attention, and RNN vs CNN for NLP.
+
+<sub>Topics: ML/AI · Source: [chat, 30 Nov](../archive/campus-iit-kharagpur-placements/2026-11.jsonl#L625)</sub>
+
+### Q4. ML inference system design
+
+Technical round 2: ML inference system design.
+
+The exact design prompt was not shared.
+
+<sub>Topics: ML/AI, Software Engineering · Source: [chat, 30 Nov](../archive/campus-iit-kharagpur-placements/2026-11.jsonl#L625)</sub>
 
 ## 2026-11-25 · IIT Bombay · FTE · AI Engineer · Other round
 
@@ -233,7 +268,7 @@ Multiply two numbers given as strings/linked lists (poster described it as 'mult
 
 2 DSA questions (all languages allowed) and MCQs on LLMs, agents and RAG, as mentioned in the company PPT.
 
-<sub>Topics: OA Format · Source: [chat, 31 Oct](../archive/inter-iit/2026-10.jsonl#L1296) · Also asked at: IIT Guwahati ×3 (last 2026-10-31), IIT Hyderabad (2026-11-01), IIT Delhi (2026-11-01), IIT BHU ×2 (last 2026-11-06)</sub>
+<sub>Topics: OA Format · Source: [chat, 31 Oct](../archive/inter-iit/2026-10.jsonl#L1296) · Also asked at: IIT Guwahati ×3 (last 2026-10-31), IIT Hyderabad (2026-11-01), IIT Delhi (2026-11-01), IIT Kharagpur (2026-11-04), IIT BHU ×2 (last 2026-11-06)</sub>
 
 ## 2026-10-31 · IIT BHU · FTE · AI Engineer
 

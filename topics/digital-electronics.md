@@ -1,9 +1,13 @@
 # Digital Electronics
 
-37 questions from 9 companys, newest first. [← all topics](../README.md#topics)
+41 questions from 9 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Deep dive on VLSI design project](../companies/ibm.md#q4-deep-dive-on-vlsi-design-project) |
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Computer architecture and OS memory management](../companies/ibm.md#q3-computer-architecture-and-os-memory-management) |
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Verilog code for a simple processor pipeline](../companies/ibm.md#q2-verilog-code-for-a-simple-processor-pipeline) |
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Digital logic: FSMs, timing diagrams, setup/hold](../companies/ibm.md#q1-digital-logic-fsms-timing-diagrams-setuphold) |
 | 2026-11-27 | [Qualcomm](../companies/qualcomm.md) | Netaji Subhas University of Technology | [Qualcomm hardware interview topics](../companies/qualcomm.md#q1-qualcomm-hardware-interview-topics) |
 | 2026-11-26 | [DATOMS](../companies/datoms.md) | IIT Roorkee | [DATOMS technical interview rounds](../companies/datoms.md#q1-datoms-technical-interview-rounds) |
 | 2026-11-24 | [IBM](../companies/ibm.md) | NIT Karnataka Surathkal | [Verilog: overlap-safe memory block copy or shift](../companies/ibm.md#q3-verilog-overlap-safe-memory-block-copy-or-shift) |

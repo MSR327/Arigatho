@@ -68,7 +68,7 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Hindustan Unilever](hindustan-unilever.md) | 1 | 2025-26 season |
 | [House Of Edtech](house-of-edtech.md) | 1 | 2025-26 season |
 | [HPCL](hpcl.md) | 1 | 15 Nov 2025 |
-| [HSBC](hsbc.md) | 4 | 2025-26 season |
+| [HSBC](hsbc.md) | 3 | 2025-26 season |
 | [IBM](ibm.md) | 4 | 23 Oct 2026 |
 | [ICICI](icici.md) | 2 | 2025-26 season |
 | [ICICI Lombard](icici-lombard.md) | 3 | 2025-26 season |

@@ -1,9 +1,11 @@
 # Puzzles
 
-40 questions from 18 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+42 questions from 20 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Logical puzzle](../companies/alvarez-marsal.md#q5-logical-puzzle) | |
 | 2026-11-29 | [Plutus Research](../companies/plutus-research.md) | Unknown | [Plutus Research interview rounds](../companies/plutus-research.md#q1-plutus-research-interview-rounds) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Step-by-step logical puzzle with dry run](../companies/transunion.md#q5-step-by-step-logical-puzzle-with-dry-run) | |
 | 2026-11-29 | [KLA](../companies/kla.md) | IIT Hyderabad | [Weighing balance logic puzzle](../companies/kla.md#q3-weighing-balance-logic-puzzle) | |

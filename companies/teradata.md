@@ -1,13 +1,17 @@
 # Teradata
 
-**8 questions** · 3 drives · latest 15 Nov 2026 · [3 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**10 questions** · 5 drives · latest 1 Dec 2026 · [3 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 4 · [OA Format](../topics/oa-format.md) 2 · [Graphs](../topics/graphs.md) 1 · [Math](../topics/math.md) 1 · [Heaps](../topics/heaps.md) 1 · [Greedy](../topics/greedy.md) 1 · [Sorting](../topics/sorting.md) 1 · [DP](../topics/dp.md) 1  
+**Asks about:** [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 5 · [OA Format](../topics/oa-format.md) 3 · [Arrays](../topics/arrays.md) 2 · [Graphs](../topics/graphs.md) 1 · [Math](../topics/math.md) 1 · [Heaps](../topics/heaps.md) 1 · [Greedy](../topics/greedy.md) 1 · [Sorting](../topics/sorting.md) 1 · +3 more  
 **Seen at:** IIT BHU
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-01 · Unknown · Unknown](#2026-12-01--unknown--unknown)
+  - [Teradata OA pattern: 3 coding questions](#q1-teradata-oa-pattern-3-coding-questions)
+- [2026-12-01 · Unknown · Unknown · Interview](#2026-12-01--unknown--unknown--interview)
+  - [Teradata technical interview topics](#q1-teradata-technical-interview-topics)
 - [2026-11-15 · Unknown · FTE · Other round](#2026-11-15--unknown--fte--other-round)
   - [Explain channel driver in Teradata](#q1-explain-channel-driver-in-teradata)
   - [Importance of using Teradata](#q2-importance-of-using-teradata)
@@ -23,6 +27,26 @@
 </details>
 
 ---
+
+## 2026-12-01 · Unknown · Unknown
+
+### Q1. Teradata OA pattern: 3 coding questions
+
+Per 4 shared experiences, the OA is 3 coding questions, mostly LeetCode medium-hard. Common DSA topics: array, binary search, string, greedy.
+
+The actual questions are not given.
+
+<sub>Topics: OA Format, Arrays, Binary Search · Source: [chat, 1 Dec](../archive/teradata-oa/2026-12.jsonl#L2)</sub>
+
+## 2026-12-01 · Unknown · Unknown · Interview
+
+### Q1. Teradata technical interview topics
+
+From 4 shared experiences: 2 technical rounds with DSA + OS, DBMS, projects, sometimes LLD. Common DSA topics: array, binary search, string, greedy.
+
+The actual questions are not given.
+
+<sub>Topics: OS/DBMS/CN MCQ, OOP, Arrays · Source: [chat, 1 Dec](../archive/teradata-oa/2026-12.jsonl#L2)</sub>
 
 ## 2026-11-15 · Unknown · FTE · Other round
 

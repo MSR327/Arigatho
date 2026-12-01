@@ -1,9 +1,11 @@
 # Python & Pandas
 
-91 questions from 27 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+93 questions from 28 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics OA format](../companies/tiger-analytics.md#q1-tiger-analytics-oa-format) | |
+| 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 1: resume, Python, OOP, Pandas and SQL](../companies/alvarez-marsal.md#q1-round-1-resume-python-oop-pandas-and-sql) | |
 | 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA analyst interview topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-analyst-interview-topics-summary-of-shared-experiences) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
 | 2026-11-29 | [IQVIA](../companies/iqvia.md) | Unknown | [IQVIA interview rounds and topics (summary of shared experiences)](../companies/iqvia.md#q1-iqvia-interview-rounds-and-topics-summary-of-shared-experiences) | |
 | 2026-11-29 | [Moneyview](../companies/moneyview.md) | Unknown | [Normalisation, NumPy and data analysis tools](../companies/moneyview.md#q1-normalisation-numpy-and-data-analysis-tools) | |

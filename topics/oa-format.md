@@ -1,9 +1,19 @@
 # OA Format
 
-1048 questions from 191 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1059 questions from 192 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
+| 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics interview topics](../companies/tiger-analytics.md#q1-tiger-analytics-interview-topics) | |
+| 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics OA format](../companies/tiger-analytics.md#q1-tiger-analytics-oa-format) | |
+| 2026-11-30 | [Capgemini](../companies/capgemini.md) | IIT Indore | [Capgemini single interview round](../companies/capgemini.md#q1-capgemini-single-interview-round) | |
+| 2026-11-30 | [Accordion](../companies/accordion.md) | IIT BHU | [Accordion interview topics by role](../companies/accordion.md#q1-accordion-interview-topics-by-role) | |
+| 2026-11-30 | [Kanini](../companies/kanini.md) | IIT Guwahati | [Kanini interview rounds and topics](../companies/kanini.md#q1-kanini-interview-rounds-and-topics) | |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [InfoEdge AI Scientist OA format](../companies/infoedge.md#q1-infoedge-ai-scientist-oa-format) | |
+| 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [InfoEdge AI Scientist interview structure](../companies/infoedge.md#q1-infoedge-ai-scientist-interview-structure) | |
+| 2026-11-30 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal OA: repeated questions, 2 medium level](../companies/eternal-zomato.md#q1-eternal-oa-repeated-questions-2-medium-level) | |
+| 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [IBM OA pattern: coding and behavioral sections](../companies/ibm.md#q1-ibm-oa-pattern-coding-and-behavioral-sections) | |
 | 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) | |
 | 2026-11-29 | [Harness](../companies/harness.md) | Unknown | [Harness SDE interview rounds (summary of shared experiences)](../companies/harness.md#q1-harness-sde-interview-rounds-summary-of-shared-experiences) | |
 | 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Eternal software interview topics (summary of shared experiences)](../companies/eternal-zomato.md#q1-eternal-software-interview-topics-summary-of-shared-experiences) | |
@@ -261,6 +271,7 @@
 | 2026-11-14 | [ICICI](../companies/icici.md) | IIT Indore | [ICICI OA format](../companies/icici.md#q1-icici-oa-format) | |
 | 2026-11-14 | [Nutanix](../companies/nutanix.md) | IIT Madras | [Nutanix MTS 2 OA format](../companies/nutanix.md#q1-nutanix-mts-2-oa-format) | |
 | 2026-11-14 | [Goldman Sachs](../companies/goldman-sachs.md) | MNNIT Allahabad | [OA format](../companies/goldman-sachs.md#q1-oa-format) | |
+| 2026-11-13 | [Hyundai Motor](../companies/hyundai-motor.md) | VIT Vellore | [Hyundai GET OA contents](../companies/hyundai-motor.md#q1-hyundai-get-oa-contents) | |
 | 2026-11-13 | [Goldman Sachs](../companies/goldman-sachs.md) | IIT Kharagpur | [Goldman Sachs OA format: 2 DSA + 15 stats](../companies/goldman-sachs.md#q1-goldman-sachs-oa-format-2-dsa--15-stats) | |
 | 2026-11-13 | [Moneyview](../companies/moneyview.md) | NIT Surathkal | [Moneyview two-round Linux/networking assessment](../companies/moneyview.md#q1-moneyview-two-round-linuxnetworking-assessment) | |
 | 2026-11-13 | [MathWorks](../companies/mathworks.md) | IIT Kharagpur | [MathWorks Technical Writer OA pattern](../companies/mathworks.md#q1-mathworks-technical-writer-oa-pattern) | |

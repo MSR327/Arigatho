@@ -1,9 +1,10 @@
 # Linked List
 
-28 questions from 21 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+29 questions from 22 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-11-30 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [DSA: linked list in groups of k, knapsack variant, tree traversal](../companies/commonwealth-bank-of-australia.md#q1-dsa-linked-list-in-groups-of-k-knapsack-variant-tree-traversal) | [LC 25](https://leetcode.com/problems/reverse-nodes-in-k-group/) Hard |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Technical round 1 fundamentals and projects](../companies/walmart.md#q3-technical-round-1-fundamentals-and-projects) | |
 | 2026-11-27 | [Standard Chartered](../companies/standard-chartered.md) | Unknown | [Linked list and DP questions](../companies/standard-chartered.md#q3-linked-list-and-dp-questions) | |
 | 2026-11-24 | [Ola](../companies/ola.md) | Unknown | [Reverse a linked list](../companies/ola.md#q2-reverse-a-linked-list) | [LC 206](https://leetcode.com/problems/reverse-linked-list/) Easy |

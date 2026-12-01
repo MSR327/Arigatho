@@ -1,6 +1,6 @@
 # NoBroker
 
-**12 questions** · 9 drives · latest 27 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**12 questions** · 9 drives · latest 30 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 3 · [Arrays](../topics/arrays.md) 2 · [Greedy](../topics/greedy.md) 2 · [SQL](../topics/sql.md) 2 · [Sorting](../topics/sorting.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
 **Seen at:** IIT BHU, IIT Guwahati, IIT Indore, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras, IIT Roorkee
@@ -42,7 +42,7 @@ Round 1: guesstimates.
 
 Exact guesstimate questions were not shared.
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 27 Nov](../archive/nobroker-oa/2026-11.jsonl#L66)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 27 Nov](../archive/nobroker-oa/2026-11.jsonl#L66) · Also asked at: Unknown (2026-11-30)</sub>
 
 ### Q2. Basic SQL on user data
 
@@ -56,7 +56,7 @@ Exact queries were not shared.
 
 Round 2: case study on marketing campaign data.
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 27 Nov](../archive/nobroker-oa/2026-11.jsonl#L66)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 27 Nov](../archive/nobroker-oa/2026-11.jsonl#L66) · Also asked at: Unknown (2026-11-30)</sub>
 
 ### Q4. Grilling on market research project
 
@@ -76,7 +76,7 @@ On-campus Marketing Analyst rounds (from 1 shared experience):
 
 Exact questions were not given.
 
-<sub>Topics: OA Format, SQL, Guesstimates & Cases · Source: [chat, 25 Nov](../archive/nobroker-oa/2026-11.jsonl#L64) · Also asked at: IIT Guwahati (2026-11-27)</sub>
+<sub>Topics: OA Format, SQL, Guesstimates & Cases · Source: [chat, 25 Nov](../archive/nobroker-oa/2026-11.jsonl#L64) · Also asked at: IIT Guwahati (2026-11-27), Unknown (2026-11-30)</sub>
 
 ## 2026-11-17 · IIT Madras · FTE
 

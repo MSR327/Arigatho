@@ -1,13 +1,15 @@
 # Capgemini
 
-**19 questions** · 11 drives · latest 26 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**20 questions** · 12 drives · latest 30 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 11 · [Arrays](../topics/arrays.md) 3 · [Strings](../topics/strings.md) 2 · [Web Dev](../topics/web-dev.md) 2 · [Verbal](../topics/verbal.md) 2 · [Greedy](../topics/greedy.md) 1 · [ML/AI](../topics/ml-ai.md) 1 · [Hashing](../topics/hashing.md) 1 · +3 more  
-**Seen at:** IIIT Allahabad, IIT BHU, IIT Bhilai, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur/Kanpur, IIT Roorkee +6 more
+**Asks about:** [OA Format](../topics/oa-format.md) 12 · [Arrays](../topics/arrays.md) 3 · [Strings](../topics/strings.md) 2 · [Web Dev](../topics/web-dev.md) 2 · [Verbal](../topics/verbal.md) 2 · [Greedy](../topics/greedy.md) 1 · [ML/AI](../topics/ml-ai.md) 1 · [Hashing](../topics/hashing.md) 1 · +4 more  
+**Seen at:** IIIT Allahabad, IIT BHU, IIT Bhilai, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kharagpur/Kanpur +7 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-30 · IIT Indore · FTE · Interview](#2026-11-30--iit-indore--fte--interview)
+  - [Capgemini single interview round](#q1-capgemini-single-interview-round)
 - [2026-11-26 · Unknown · Unknown · Interview](#2026-11-26--unknown--unknown--interview)
   - [Capgemini interview rounds (shared experiences summary)](#q1-capgemini-interview-rounds-shared-experiences-summary)
 - [2026-11-21 · IIT Hyderabad · FTE](#2026-11-21--iit-hyderabad--fte)
@@ -43,6 +45,16 @@
 
 ---
 
+## 2026-11-30 · IIT Indore · FTE · Interview
+
+### Q1. Capgemini single interview round
+
+Only 1 round of 1 hr 15 min. Mostly project based, plus deep development questions.
+
+Individual questions not given.
+
+<sub>Topics: OA Format, Software Engineering · Source: [chat, 30 Nov](../archive/campus-iit-bhu-placements/2026-11.jsonl#L835)</sub>
+
 ## 2026-11-26 · Unknown · Unknown · Interview
 
 ### Q1. Capgemini interview rounds (shared experiences summary)
@@ -54,7 +66,7 @@ Summary of shared experiences.
 - One had 4 rounds with system design; one was just 1 round of SQL + projects + HR.
 - HR asked "why capgemini" and expects crisp answers.
 
-<sub>Topics: OA Format, HR & Behavioral · Source: [chat, 26 Nov](../archive/capgemini-oa/2026-11.jsonl#L120)</sub>
+<sub>Topics: OA Format, HR & Behavioral · Source: [chat, 26 Nov](../archive/capgemini-oa/2026-11.jsonl#L120) · Also asked at: Unknown ×4 (last 2026-11-30)</sub>
 
 ## 2026-11-21 · IIT Hyderabad · FTE
 
@@ -62,7 +74,7 @@ Summary of shared experiences.
 
 Reported pattern of the Capgemini technical assessment: 1 DSA question, 1 prompt writing question, 2 feature implementation questions with AI.
 
-<sub>Topics: OA Format · Source: [chat, 21 Nov](../archive/capgemini-oa/2026-11.jsonl#L111) · Also asked at: Unknown (2026-11-26)</sub>
+<sub>Topics: OA Format · Source: [chat, 21 Nov](../archive/capgemini-oa/2026-11.jsonl#L111) · Also asked at: Unknown ×2 (last 2026-11-30)</sub>
 
 ## 2026-11-12 · NIT Patna · FTE · SDE (Exceller)
 

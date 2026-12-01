@@ -1,6 +1,6 @@
 # Meesho
 
-**12 questions** · 10 drives · latest 29 Nov 2026 · [← all companies](../README.md#companies)
+**12 questions** · 10 drives · latest 30 Nov 2026 · [← all companies](../README.md#companies)
 
 **Asks about:** [Guesstimates & Cases](../topics/guesstimates-cases.md) 8 · [HR & Behavioral](../topics/hr-behavioral.md) 4 · [OA Format](../topics/oa-format.md) 3 · [SQL](../topics/sql.md) 2  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Roorkee, NIT Surathkal
@@ -48,7 +48,7 @@ From 5 shared experiences:
 
 Exact questions are not given.
 
-<sub>Topics: OA Format, Guesstimates & Cases, SQL · Source: [chat, 29 Nov](../archive/campus-nit-surathkal-placements/2026-11.jsonl#L85), [chat, 29 Nov](../archive/campus-nit-surathkal-placements/2026-11.jsonl#L86)</sub>
+<sub>Topics: OA Format, Guesstimates & Cases, SQL · Source: [chat, 29 Nov](../archive/campus-nit-surathkal-placements/2026-11.jsonl#L85), [chat, 29 Nov](../archive/campus-nit-surathkal-placements/2026-11.jsonl#L86) · Also asked at: Unknown ×2 (last 2026-11-30)</sub>
 
 ## 2026-11-27 · Unknown · Unknown · Senior Associate (Business Management) · Interview
 
