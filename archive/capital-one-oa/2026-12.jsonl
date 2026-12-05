@@ -10,3 +10,5 @@
 {"id": 37210, "group": "capital-one-oa", "sent_at": "2026-12-03T10:54:50.199869+00:00", "text": "What's the ctc of capital one", "author_tag": "IITG", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 37211, "group": "capital-one-oa", "sent_at": "2026-12-03T10:55:02.780085+00:00", "text": "At iit kanpur ?", "author_tag": "IITG", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 37212, "group": "capital-one-oa", "sent_at": "2026-12-03T11:06:50.699045+00:00", "text": "In iitb it is 38.50 lac", "author_tag": "IITB", "reply_to": null, "attachment": null, "deleted": false}
+{"id": 37292, "group": "capital-one-oa", "sent_at": "2026-12-03T18:52:40.144277+00:00", "text": "when did capital one came", "author_tag": "IITD", "reply_to": null, "attachment": null, "deleted": false}
+{"id": 37433, "group": "capital-one-oa", "sent_at": "2026-12-04T23:44:49.216638+00:00", "text": "Day 2 slot 2interview", "author_tag": "IITB", "reply_to": {"id": 37292, "text": "when did capital one came", "author_tag": "IITD"}, "attachment": null, "deleted": false}
