@@ -1,13 +1,15 @@
 # Phnx Securities
 
-**2 questions** · 2 drives · latest 8 Nov 2026 · [← all companies](../README.md#companies)
+**3 questions** · 3 drives · latest 6 Dec 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 2  
+**Asks about:** [OA Format](../topics/oa-format.md) 3  
 **Seen at:** IIT Delhi, IIT Roorkee
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-11-09 · IIT Roorkee · FTE · Quant Dev · Interview](#2026-11-09--iit-roorkee--fte--quant-dev--interview)
+  - [Phnx quant dev interview pattern](#q1-phnx-quant-dev-interview-pattern)
 - [2026-11-08 · IIT Roorkee · FTE](#2026-11-08--iit-roorkee--fte)
   - [Phnx Securities OA format](#q1-phnx-securities-oa-format)
 - [2026-11-06 · IIT Delhi · FTE](#2026-11-06--iit-delhi--fte)
@@ -16,6 +18,14 @@
 </details>
 
 ---
+
+## 2026-11-09 · IIT Roorkee · FTE · Quant Dev · Interview
+
+### Q1. Phnx quant dev interview pattern
+
+3 to 4 rounds. Probability, puzzles and C++ in all 4 reported experiences (smart pointers, virtual functions, templates). DSA or DP in all 4, projects in 1. Interviews ran 9 to 16 Nov; all rated hard.
+
+<sub>Topics: OA Format · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L37) · Also asked at: Unknown (2026-12-06)</sub>
 
 ## 2026-11-08 · IIT Roorkee · FTE
 

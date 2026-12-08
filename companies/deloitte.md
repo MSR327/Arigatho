@@ -1,13 +1,23 @@
 # Deloitte
 
-**82 questions** · 27 drives · latest 28 Nov 2026 · [4 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**89 questions** · 30 drives · latest 3 Dec 2026 · [4 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 23 · [OA Format](../topics/oa-format.md) 17 · [Verbal](../topics/verbal.md) 9 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [Math](../topics/math.md) 7 · [SQL](../topics/sql.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 6 · +16 more  
+**Asks about:** [Aptitude](../topics/aptitude.md) 23 · [OA Format](../topics/oa-format.md) 18 · [Verbal](../topics/verbal.md) 9 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 9 · [SQL](../topics/sql.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [Math](../topics/math.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 6 · +16 more  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Roorkee, IIT Ropar +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-03 · IIT Roorkee · FTE · Analyst · Interview](#2026-12-03--iit-roorkee--fte--analyst--interview)
+  - [Resume and internship discussion](#q1-resume-and-internship-discussion)
+  - [Factory carbon emissions case study](#q2-factory-carbon-emissions-case-study)
+  - [Guesstimate question](#q3-guesstimate-question)
+  - [SQL theory: joins and WHERE vs HAVING](#q4-sql-theory-joins-and-where-vs-having)
+  - [Why Deloitte? and generic HR](#q5-why-deloitte-and-generic-hr)
+- [2026-12-02 · NIT Rourkela · FTE · Analyst · Interview](#2026-12-02--nit-rourkela--fte--analyst--interview)
+  - [Analyst interview format](#q1-analyst-interview-format)
+- [2026-12-02 · IIT Indore · FTE · USI Analyst · Interview](#2026-12-02--iit-indore--fte--usi-analyst--interview)
+  - [Deloitte USI Analyst interview: resume and case study](#q1-deloitte-usi-analyst-interview-resume-and-case-study)
 - [2026-11-28 · Unknown · Unknown · Interview](#2026-11-28--unknown--unknown--interview)
   - [Interview process: usually 3 rounds](#q1-interview-process-usually-3-rounds)
 - [2026-11-28 · Unknown · FTE · Analyst](#2026-11-28--unknown--fte--analyst)
@@ -121,6 +131,67 @@
 </details>
 
 ---
+
+## 2026-12-03 · IIT Roorkee · FTE · Analyst · Interview
+
+### Q1. Resume and internship discussion
+
+Round 1 started with a resume discussion, mostly about the candidate's internship.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L12), [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L13)</sub>
+
+### Q2. Factory carbon emissions case study
+
+Case study: if a factory is generating a lot of carbon emissions, what would you suggest to reduce it?
+
+Round 1 had two case-study based questions. Only this one was given.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L12), [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L13)</sub>
+
+### Q3. Guesstimate question
+
+A guesstimate question was also asked in the first round to some students.
+
+(The question itself was not given.)
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L12), [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L13)</sub>
+
+### Q4. SQL theory: joins and WHERE vs HAVING
+
+Round 2 (technical + HR) asked basic SQL theory questions:
+
+- What is the difference between INNER JOIN and LEFT JOIN?
+- What is the difference between HAVING and WHERE?
+
+A case study could also come up in this round, depending on the interviewer.
+
+<sub>Topics: SQL · Source: [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L12), [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L13)</sub>
+
+### Q5. Why Deloitte? and generic HR
+
+Generic HR questions, e.g. "Why Deloitte?".
+
+<sub>Topics: HR & Behavioral · Source: [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L12), [chat, 3 Dec](../archive/deloitte-oa/2026-12.jsonl#L13)</sub>
+
+## 2026-12-02 · NIT Rourkela · FTE · Analyst · Interview
+
+### Q1. Analyst interview format
+
+The interview is mostly based on the resume. There is also one coding question in the candidate's chosen language.
+
+(The coding question itself was not given.)
+
+<sub>Topics: OA Format · Source: [chat, 2 Dec](../archive/deloitte-oa/2026-12.jsonl#L8)</sub>
+
+## 2026-12-02 · IIT Indore · FTE · USI Analyst · Interview
+
+### Q1. Deloitte USI Analyst interview: resume and case study
+
+Questions were mostly from the resume, plus a case study. Example case: a company is facing losses due to repair costs; how would you apply technology to overcome this? Some people said SQL was also asked.
+
+Exact SQL questions were not given.
+
+<sub>Topics: Guesstimates & Cases, SQL, HR & Behavioral · Source: [chat, 2 Dec](../archive/campus-iit-hyderabad-placements/2026-12.jsonl#L7)</sub>
 
 ## 2026-11-28 · Unknown · Unknown · Interview
 

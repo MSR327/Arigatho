@@ -1,13 +1,15 @@
 # Capital One
 
-**47 questions** · 22 drives · latest 28 Nov 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**48 questions** · 23 drives · latest 2 Dec 2026 · [24 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Arrays](../topics/arrays.md) 13 · [OA Format](../topics/oa-format.md) 12 · [Graphs](../topics/graphs.md) 7 · [Software Engineering](../topics/software-engineering.md) 7 · [Math](../topics/math.md) 5 · [DP](../topics/dp.md) 4 · [Sliding Window](../topics/sliding-window.md) 3 · [OOP](../topics/oop.md) 3 · +14 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 13 · [Arrays](../topics/arrays.md) 13 · [Graphs](../topics/graphs.md) 7 · [Software Engineering](../topics/software-engineering.md) 7 · [Math](../topics/math.md) 5 · [DP](../topics/dp.md) 4 · [Sliding Window](../topics/sliding-window.md) 3 · [OOP](../topics/oop.md) 3 · +14 more  
 **Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +2 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · IIT Delhi · FTE · Interview](#2026-12-02--iit-delhi--fte--interview)
+  - [Capital One interview rounds](#q1-capital-one-interview-rounds)
 - [2026-11-28 · Unknown · Unknown · Interview](#2026-11-28--unknown--unknown--interview)
   - [Interview flow: projects, then DSA](#q1-interview-flow-projects-then-dsa)
   - [System design: short URL service](#q2-system-design-short-url-service)
@@ -81,6 +83,14 @@
 </details>
 
 ---
+
+## 2026-12-02 · IIT Delhi · FTE · Interview
+
+### Q1. Capital One interview rounds
+
+One system design round based on the OA design questions, then one behaviour round and one CV round. No DSA was asked.
+
+<sub>Topics: OA Format · Source: [chat, 2 Dec](../archive/capital-one-oa/2026-12.jsonl#L8), [chat, 2 Dec](../archive/capital-one-oa/2026-12.jsonl#L9)</sub>
 
 ## 2026-11-28 · Unknown · Unknown · Interview
 
@@ -323,7 +333,7 @@ Round 2 had DSA coding and CS fundamentals.
 
 Round 2 would be a design question, as stated in the company's presentation.
 
-<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L174)</sub>
+<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-iit-guwahati-placements/2026-11.jsonl#L174) · Also asked at: IIT Kharagpur/Kanpur (2026-12-01)</sub>
 
 ## 2026-11-04 · VNIT Nagpur · FTE · Business Analyst
 

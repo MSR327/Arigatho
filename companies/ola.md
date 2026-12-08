@@ -1,13 +1,21 @@
 # Ola
 
-**19 questions** · 11 drives · latest 26 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**26 questions** · 12 drives · latest 1 Dec 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 7 · [HR & Behavioral](../topics/hr-behavioral.md) 4 · [Arrays](../topics/arrays.md) 3 · [Heaps](../topics/heaps.md) 2 · [Sorting](../topics/sorting.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [Strings](../topics/strings.md) 1 · +5 more  
-**Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Roorkee, NIT Surathkal
+**Asks about:** [OA Format](../topics/oa-format.md) 7 · [HR & Behavioral](../topics/hr-behavioral.md) 5 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 5 · [Arrays](../topics/arrays.md) 3 · [Heaps](../topics/heaps.md) 2 · [Sorting](../topics/sorting.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · +7 more  
+**Seen at:** IIIT, IIT BHU, IIT Delhi, IIT Guwahati, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Roorkee, NIT Surathkal
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-01 · IIIT · FTE · Product Manager · Interview](#2026-12-01--iiit--fte--product-manager--interview)
+  - [Improve the Ola booking experience](#q1-improve-the-ola-booking-experience)
+  - [Feature to reduce lost-item complaints](#q2-feature-to-reduce-lost-item-complaints)
+  - [Improve experience for differently-abled users](#q3-improve-experience-for-differently-abled-users)
+  - [Product case studies](#q4-product-case-studies)
+  - [Product management concepts and guesstimates](#q5-product-management-concepts-and-guesstimates)
+  - [SQL, data analysis and how ChatGPT works](#q6-sql-data-analysis-and-how-chatgpt-works)
+  - [Final round: motivation and behavioral](#q7-final-round-motivation-and-behavioral)
 - [2026-11-24 · Unknown · Unknown · Cloud · Interview](#2026-11-24--unknown--unknown--cloud--interview)
   - [Ola Cloud selection process](#q1-ola-cloud-selection-process)
   - [Reverse a linked list](#q2-reverse-a-linked-list)
@@ -42,6 +50,50 @@
 </details>
 
 ---
+
+## 2026-12-01 · IIIT · FTE · Product Manager · Interview
+
+### Q1. Improve the Ola booking experience
+
+How would you improve the Ola booking experience? (Asked in the first round, which focused on product management concepts.)
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q2. Feature to reduce lost-item complaints
+
+Design a feature to reduce passenger complaints about lost items.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q3. Improve experience for differently-abled users
+
+How would you improve the Ola experience for differently-abled users?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q4. Product case studies
+
+Product case studies were given involving user engagement, customer retention, and feature prioritization. (Specific case prompts were not shared.)
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q5. Product management concepts and guesstimates
+
+Second round questions covered product lifecycle management, Agile methodology, A/B testing, product metrics, user segmentation, and guesstimates. The interviewer also asked the candidate to identify a problem in an existing product and suggest technology-based solutions. (Exact questions were not shared.)
+
+<sub>Topics: Guesstimates & Cases, Software Engineering · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q6. SQL, data analysis and how ChatGPT works
+
+Discussion around SQL, data analysis, and how a ChatGPT-like system works. (Exact questions were not shared.)
+
+<sub>Topics: SQL, ML/AI · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
+
+### Q7. Final round: motivation and behavioral
+
+The final round covered motivation for joining Ola, why pursue product management, leadership skills, stakeholder management, and handling challenging situations. The first round also began with an introduction and a discussion of the resume, projects and work experience.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L3), [chat, 1 Dec](../archive/inter-iit/2026-12.jsonl#L7)</sub>
 
 ## 2026-11-24 · Unknown · Unknown · Cloud · Interview
 

@@ -1,6 +1,6 @@
 # Paytm
 
-**32 questions** · 15 drives · latest 30 Nov 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**32 questions** · 15 drives · latest 1 Dec 2026 · [11 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 11 · [Strings](../topics/strings.md) 4 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 4 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [Linked List](../topics/linked-list.md) 2 · [Two Pointers](../topics/two-pointers.md) 2 · [OOP](../topics/oop.md) 2 · +12 more  
 **Seen at:** BIT Mesra, BITS Pilani, Delhi Technological University, IIIT Delhi, IIT BHU, IIT Bombay, IIT Hyderabad, IIT Indore +6 more
@@ -101,7 +101,7 @@ Summary of 5 shared experiences:
 
 Individual questions not given.
 
-<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/paytm-oa/2026-11.jsonl#L62) · Also asked at: IIIT Delhi (2026-11-26), NIT Durgapur (2026-11-29), Unknown ×3 (last 2026-11-30)</sub>
+<sub>Topics: OA Format · Source: [chat, 26 Nov](../archive/paytm-oa/2026-11.jsonl#L62) · Also asked at: IIIT Delhi (2026-11-26), NIT Durgapur (2026-11-29), Unknown ×3 (last 2026-11-30), MNNIT Allahabad (2026-12-01)</sub>
 
 ## 2026-11-23 · IIT Kharagpur/Kanpur · FTE
 

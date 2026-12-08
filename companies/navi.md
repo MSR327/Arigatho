@@ -1,13 +1,21 @@
 # Navi
 
-**58 questions** · 31 drives · latest 29 Nov 2026 · [13 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**65 questions** · 32 drives · latest 2 Dec 2026 · [18 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 16 · [Arrays](../topics/arrays.md) 11 · [Aptitude](../topics/aptitude.md) 11 · [Graphs](../topics/graphs.md) 7 · [Strings](../topics/strings.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · +10 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 17 · [Arrays](../topics/arrays.md) 13 · [Aptitude](../topics/aptitude.md) 11 · [Graphs](../topics/graphs.md) 8 · [Strings](../topics/strings.md) 6 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 6 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 5 · [DP](../topics/dp.md) 4 · +13 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur, IIT Madras +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · Unknown · FTE · SDE · Interview](#2026-12-02--unknown--fte--sde--interview)
+  - [Merge Intervals](#q1-merge-intervals)
+  - [Rod Cutting](#q2-rod-cutting)
+  - [Spiral Matrix traversal](#q3-spiral-matrix-traversal)
+  - [Vertical Order Traversal of a Binary Tree](#q4-vertical-order-traversal-of-a-binary-tree)
+  - [Cycle detection using DFS and DSU](#q5-cycle-detection-using-dfs-and-dsu)
+  - [Low-level design: digital lending application](#q6-low-level-design-digital-lending-application)
+  - [Core CS and final round questions](#q7-core-cs-and-final-round-questions)
 - [2026-11-29 · NIT Trichy · FTE · SDE · Interview](#2026-11-29--nit-trichy--fte--sde--interview)
   - [Navi SDE interview round structure](#q1-navi-sde-interview-round-structure)
 - [2026-11-28 · Unknown · Unknown · Business Analyst · Interview](#2026-11-28--unknown--unknown--business-analyst--interview)
@@ -101,6 +109,50 @@
 </details>
 
 ---
+
+## 2026-12-02 · Unknown · FTE · SDE · Interview
+
+### Q1. Merge Intervals
+
+Coding problem asked in the technical interview: Merge Intervals.
+
+<sub>Topics: Arrays, Sorting · Similar: [LeetCode 56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) (Medium) · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q2. Rod Cutting
+
+Coding problem asked in the technical interview: Rod Cutting (DP).
+
+<sub>Topics: DP · Same problem: [GeeksforGeeks: Rod Cutting](https://www.geeksforgeeks.org/problems/rod-cutting0840/1), rod cutting DP · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q3. Spiral Matrix traversal
+
+Coding problem asked in the technical interview: Spiral Matrix traversal.
+
+<sub>Topics: Arrays · Similar: [LeetCode 54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (Medium) · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q4. Vertical Order Traversal of a Binary Tree
+
+Coding problem asked in the technical interview: Vertical Order Traversal of a Binary Tree.
+
+<sub>Topics: Trees · Similar: [LeetCode 987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) (Hard) · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q5. Cycle detection using DFS and DSU
+
+Detect a cycle in a graph using DFS and Disjoint Set Union.
+
+<sub>Topics: Graphs · Same idea: [LeetCode 684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) (Medium), cycle detection in graph using DSU · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q6. Low-level design: digital lending application
+
+Design a digital lending application for Navi (low-level design). Also asked about projects, technical architecture, technologies used, challenges faced.
+
+<sub>Topics: Software Engineering, OOP · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
+
+### Q7. Core CS and final round questions
+
+Questions on OOPs, DBMS, Operating Systems, Computer Networks and SQL. Final round on problem-solving approach, ownership, teamwork, why Navi, and career goals. The online assessment had aptitude, quantitative reasoning, CS fundamentals and coding questions.
+
+<sub>Topics: OS/DBMS/CN MCQ, HR & Behavioral, OA Format · Source: [chat, 2 Dec](../archive/inter-iit/2026-12.jsonl#L17)</sub>
 
 ## 2026-11-29 · NIT Trichy · FTE · SDE · Interview
 

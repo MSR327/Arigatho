@@ -1,9 +1,24 @@
 # Guesstimates & Cases
 
-87 questions from 27 companys, newest first. [← all topics](../README.md#topics)
+102 questions from 28 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Guesstimate question](../companies/deloitte.md#q3-guesstimate-question) |
+| 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Factory carbon emissions case study](../companies/deloitte.md#q2-factory-carbon-emissions-case-study) |
+| 2026-12-02 | [Deloitte](../companies/deloitte.md) | IIT Indore | [Deloitte USI Analyst interview: resume and case study](../companies/deloitte.md#q1-deloitte-usi-analyst-interview-resume-and-case-study) |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Delhi | [Interview rounds: CV, Blinkit store case, POR](../companies/eternal-zomato.md#q1-interview-rounds-cv-blinkit-store-case-por) |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Feature prioritization case study](../companies/eternal-zomato.md#q5-feature-prioritization-case-study) |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Product metrics questions](../companies/eternal-zomato.md#q4-product-metrics-questions) |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Estimate daily food orders in a city and fix declining orders](../companies/eternal-zomato.md#q3-estimate-daily-food-orders-in-a-city-and-fix-declining-orders) |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Improve Zomato ordering, cancellations, retention and Blinkit delivery](../companies/eternal-zomato.md#q2-improve-zomato-ordering-cancellations-retention-and-blinkit-delivery) |
+| 2026-12-01 | [Accordion](../companies/accordion.md) | IIIT | [New product investment business case](../companies/accordion.md#q2-new-product-investment-business-case) |
+| 2026-12-01 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Blinkit and District product case studies](../companies/eternal-zomato.md#q1-blinkit-and-district-product-case-studies) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Product management concepts and guesstimates](../companies/ola.md#q5-product-management-concepts-and-guesstimates) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Product case studies](../companies/ola.md#q4-product-case-studies) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Improve experience for differently-abled users](../companies/ola.md#q3-improve-experience-for-differently-abled-users) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Feature to reduce lost-item complaints](../companies/ola.md#q2-feature-to-reduce-lost-item-complaints) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Improve the Ola booking experience](../companies/ola.md#q1-improve-the-ola-booking-experience) |
 | 2026-11-29 | [EXL](../companies/exl.md) | Unknown | [EXL analyst interview rounds (summary of shared experiences)](../companies/exl.md#q1-exl-analyst-interview-rounds-summary-of-shared-experiences) |
 | 2026-11-29 | [Meesho](../companies/meesho.md) | NIT Surathkal | [Meesho interview rounds by role (5 experiences)](../companies/meesho.md#q1-meesho-interview-rounds-by-role-5-experiences) |
 | 2026-11-29 | [Eternal (Zomato)](../companies/eternal-zomato.md) | Unknown | [Compete with Swiggy](../companies/eternal-zomato.md#q7-compete-with-swiggy) |

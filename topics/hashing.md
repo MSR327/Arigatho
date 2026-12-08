@@ -1,9 +1,11 @@
 # Hashing
 
-128 questions from 58 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+130 questions from 60 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [First non-repeating character in a string](../companies/ltm.md#q3-first-non-repeating-character-in-a-string) | [LC 387](https://leetcode.com/problems/first-unique-character-in-a-string/) Easy |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Technical round 1: DSA](../companies/walt-disney.md#q1-technical-round-1-dsa) | [LC 53](https://leetcode.com/problems/maximum-subarray/) Medium |
 | 2026-11-28 | [American Express](../companies/american-express.md) | Unknown | [Find quadruplets with target sum](../companies/american-express.md#q1-find-quadruplets-with-target-sum) | [LC 18](https://leetcode.com/problems/4sum/) Medium |
 | 2026-11-24 | [IBM](../companies/ibm.md) | NIT Karnataka Surathkal | [Python: parse logs and count events](../companies/ibm.md#q4-python-parse-logs-and-count-events) | ≈ [LC 811](https://leetcode.com/problems/subdomain-visit-count/) Medium |
 | 2026-11-24 | [Amazon](../companies/amazon.md) | Unknown | [Clone linked list with random pointer](../companies/amazon.md#q6-clone-linked-list-with-random-pointer) | [LC 138](https://leetcode.com/problems/copy-list-with-random-pointer/) Medium |

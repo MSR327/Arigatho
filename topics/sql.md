@@ -1,9 +1,18 @@
 # SQL
 
-161 questions from 46 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+170 questions from 49 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [SQL theory: joins and WHERE vs HAVING](../companies/deloitte.md#q4-sql-theory-joins-and-where-vs-having) | |
+| 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI interview: SQL and banking terms](../companies/icici.md#q1-icici-interview-sql-and-banking-terms) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
+| 2026-12-02 | [IndusInd Bank](../companies/indusind-bank.md) | Unknown | [IndusInd Bank interview: DSA, SQL, projects](../companies/indusind-bank.md#q1-indusind-bank-interview-dsa-sql-projects) | |
+| 2026-12-02 | [ICICI](../companies/icici.md) | IIT Indore | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics) | |
+| 2026-12-02 | [Deloitte](../companies/deloitte.md) | IIT Indore | [Deloitte USI Analyst interview: resume and case study](../companies/deloitte.md#q1-deloitte-usi-analyst-interview-resume-and-case-study) | |
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [Technical interview: Python, Java, OOPs, DBMS, SQL, OS](../companies/ltm.md#q1-technical-interview-python-java-oops-dbms-sql-os) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Core CS fundamentals round](../companies/walt-disney.md#q2-core-cs-fundamentals-round) | |
+| 2026-12-01 | [Accordion](../companies/accordion.md) | IIIT | [Technical and analytics discussion](../companies/accordion.md#q3-technical-and-analytics-discussion) | |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [SQL, data analysis and how ChatGPT works](../companies/ola.md#q6-sql-data-analysis-and-how-chatgpt-works) | |
 | 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics interview topics](../companies/tiger-analytics.md#q1-tiger-analytics-interview-topics) | |
 | 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics OA format](../companies/tiger-analytics.md#q1-tiger-analytics-oa-format) | |
 | 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |

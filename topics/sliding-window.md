@@ -1,9 +1,10 @@
 # Sliding Window
 
-46 questions from 30 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+47 questions from 30 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Technical round 1: DSA](../companies/walt-disney.md#q1-technical-round-1-dsa) | [LC 53](https://leetcode.com/problems/maximum-subarray/) Medium |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 2: basic DSA, sliding window and AI/ML concepts](../companies/alvarez-marsal.md#q2-round-2-basic-dsa-sliding-window-and-aiml-concepts) | |
 | 2026-11-27 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Sum of max-min over subarrays with length in [a, b]](../companies/walt-disney.md#q1-sum-of-max-min-over-subarrays-with-length-in-a-b) | [LC 2104](https://leetcode.com/problems/sum-of-subarray-ranges/) Medium |
 | 2026-11-26 | [Walt Disney](../companies/walt-disney.md) | IIT Guwahati | [Sliding window max-min for size k](../companies/walt-disney.md#q1-sliding-window-max-min-for-size-k) | [LC 239](https://leetcode.com/problems/sliding-window-maximum/) Hard |

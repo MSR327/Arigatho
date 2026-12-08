@@ -1,13 +1,26 @@
 # Eternal (Zomato)
 
-**222 questions** · 117 drives · latest 30 Nov 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**231 questions** · 121 drives · latest 5 Dec 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 87 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 14 · +23 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 88 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-05 · IIT Roorkee · FTE · Associate Program Manager (APM)](#2026-12-05--iit-roorkee--fte--associate-program-manager-apm)
+  - [Eternal APM OA format](#q1-eternal-apm-oa-format)
+- [2026-12-02 · IIT Delhi · FTE · Associate Program Manager · Interview](#2026-12-02--iit-delhi--fte--associate-program-manager--interview)
+  - [Interview rounds: CV, Blinkit store case, POR](#q1-interview-rounds-cv-blinkit-store-case-por)
+- [2026-12-02 · IIIT · FTE · APM · Interview](#2026-12-02--iiit--fte--apm--interview)
+  - [Introduction, academics, internships and projects](#q1-introduction-academics-internships-and-projects)
+  - [Improve Zomato ordering, cancellations, retention and Blinkit delivery](#q2-improve-zomato-ordering-cancellations-retention-and-blinkit-delivery)
+  - [Estimate daily food orders in a city and fix declining orders](#q3-estimate-daily-food-orders-in-a-city-and-fix-declining-orders)
+  - [Product metrics questions](#q4-product-metrics-questions)
+  - [Feature prioritization case study](#q5-feature-prioritization-case-study)
+  - [Why Eternal, leadership, ownership and challenges](#q6-why-eternal-leadership-ownership-and-challenges)
+- [2026-12-01 · IIIT · FTE · APM · Interview](#2026-12-01--iiit--fte--apm--interview)
+  - [Blinkit and District product case studies](#q1-blinkit-and-district-product-case-studies)
 - [2026-11-30 · Unknown · FTE](#2026-11-30--unknown--fte)
   - [Eternal OA: repeated questions, 2 medium level](#q1-eternal-oa-repeated-questions-2-medium-level)
 - [2026-11-29 · Unknown · FTE · APM · Other round](#2026-11-29--unknown--fte--apm--other-round)
@@ -352,6 +365,76 @@
 
 ---
 
+## 2026-12-05 · IIT Roorkee · FTE · Associate Program Manager (APM)
+
+### Q1. Eternal APM OA format
+
+About 30 questions in roughly 30-40 minutes. Very easy one-liner numericals from aptitude, plus inventory, warehouse, supply chain and delivery experience questions, which can be solved by common sense even without knowing inventory or supply chain theory.
+
+<sub>Topics: OA Format · Source: [chat, 5 Dec](../archive/eternal-oa/2026-12.jsonl#L9)</sub>
+
+## 2026-12-02 · IIT Delhi · FTE · Associate Program Manager · Interview
+
+### Q1. Interview rounds: CV, Blinkit store case, POR
+
+Secondhand account from a friend who gave the interview:
+
+- One round only asked about the CV.
+- The next round was case-based, e.g. "What would you do to open a Blinkit store?" and "Predict the number of orders at a single Blinkit store", followed by a question on the number of stakeholders and related topics.
+- Round 1 also had questions on positions of responsibility (PORs).
+
+Exact wording and further details were not given.
+
+<sub>Topics: Guesstimates & Cases, HR & Behavioral · Source: [chat, 2 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L10)</sub>
+
+## 2026-12-02 · IIIT · FTE · APM · Interview
+
+### Q1. Introduction, academics, internships and projects
+
+Introduce yourself and discuss your academic background, internships, and projects.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7)</sub>
+
+### Q2. Improve Zomato ordering, cancellations, retention and Blinkit delivery
+
+Product thinking and business case questions: How would you improve the Zomato food-ordering experience? How would you reduce order cancellations? How would you increase customer retention? How would you improve Blinkit's delivery experience?
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7) · Also asked at: IIIT (2026-12-01)</sub>
+
+### Q3. Estimate daily food orders in a city and fix declining orders
+
+Estimate the number of daily food orders in a particular city, identify the reasons behind declining orders, and suggest data-driven solutions.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7) · Also asked at: IIIT (2026-12-01)</sub>
+
+### Q4. Product metrics questions
+
+Questions covered product metrics such as DAU, MAU, conversion rate, retention, churn, A/B testing, and North Star metrics. (Exact questions not given.)
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7)</sub>
+
+### Q5. Feature prioritization case study
+
+Case study involving feature prioritization: identify user problems, evaluate business impact, and suggest suitable solutions.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7)</sub>
+
+### Q6. Why Eternal, leadership, ownership and challenges
+
+Final discussion: why do you want to join Eternal, your understanding of its businesses like Zomato, Blinkit, and District, leadership skills, ownership, and handling challenging situations.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 2 Dec](../archive/eternal-oa/2026-12.jsonl#L7) · Also asked at: IIIT (2026-12-01)</sub>
+
+## 2026-12-01 · IIIT · FTE · APM · Interview
+
+### Q1. Blinkit and District product case studies
+
+Product-based case studies involving Blinkit and District: identify user problems, suggest solutions, prioritize features, and define success metrics.
+
+Other topics covered: North Star metrics, A/B testing, user engagement, customer segmentation, root cause analysis, product prioritization.
+
+<sub>Topics: Guesstimates & Cases · Source: [chat, 1 Dec](../archive/inter-nit/2026-12.jsonl#L8)</sub>
+
 ## 2026-11-30 · Unknown · FTE
 
 ### Q1. Eternal OA: repeated questions, 2 medium level
@@ -368,7 +451,7 @@ The questions themselves were not given.
 
 How would you improve the Zomato app's user experience?
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300) · Also asked at: IIIT (2026-12-01)</sub>
 
 ### Q2. Increase Blinkit daily active users
 
@@ -386,7 +469,7 @@ Design a feature to improve food delivery tracking.
 
 How would you reduce order cancellations on Zomato?
 
-<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300)</sub>
+<sub>Topics: Guesstimates & Cases · Source: [chat, 29 Nov](../archive/eternal-oa/2026-11.jsonl#L300) · Also asked at: IIIT (2026-12-01)</sub>
 
 ### Q5. Improve restaurant discovery experience
 
@@ -850,7 +933,7 @@ The interview has 2 case studies. Pen and paper are provided. Take enough time, 
 
 The actual case prompts were not shared.
 
-<sub>Topics: Guesstimates & Cases, OA Format · Source: [chat, 31 Oct](../archive/eternal-oa/2026-10.jsonl#L382)</sub>
+<sub>Topics: Guesstimates & Cases, OA Format · Source: [chat, 31 Oct](../archive/eternal-oa/2026-10.jsonl#L382) · Also asked at: IIT Guwahati (2026-12-02)</sub>
 
 ## 2026-10-30 · Unknown · FTE · Associate Program Manager
 

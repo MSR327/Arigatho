@@ -1,9 +1,17 @@
 # OS/DBMS/CN MCQ
 
-184 questions from 54 companys, newest first. [← all topics](../README.md#topics)
+192 questions from 59 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | IIT BHU | [Juspay interview rounds and topics](../companies/juspay.md#q1-juspay-interview-rounds-and-topics) | |
+| 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay second round: LLD, projects, OS](../companies/juspay.md#q2-juspay-second-round-lld-projects-os) | |
+| 2026-12-03 | [Capgemini](../companies/capgemini.md) | Unknown | [Capgemini OA and interview process overview](../companies/capgemini.md#q1-capgemini-oa-and-interview-process-overview) | |
+| 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI SDE interview: DSA, OS and system design](../companies/icici.md#q3-icici-sde-interview-dsa-os-and-system-design) | |
+| 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi interview: projects, LLD, OS, DBMS](../companies/inmobi.md#q2-inmobi-interview-projects-lld-os-dbms) | |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Core CS and final round questions](../companies/navi.md#q7-core-cs-and-final-round-questions) | |
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [Technical interview: Python, Java, OOPs, DBMS, SQL, OS](../companies/ltm.md#q1-technical-interview-python-java-oops-dbms-sql-os) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Core CS fundamentals round](../companies/walt-disney.md#q2-core-cs-fundamentals-round) | |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
 | 2026-11-30 | [IBM](../companies/ibm.md) | Unknown | [Computer architecture and OS memory management](../companies/ibm.md#q3-computer-architecture-and-os-memory-management) | |
 | 2026-11-30 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [Core CS: OS, DBMS and AWS cloud](../companies/commonwealth-bank-of-australia.md#q2-core-cs-os-dbms-and-aws-cloud) | |

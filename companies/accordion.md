@@ -1,13 +1,17 @@
 # Accordion
 
-**53 questions** · 22 drives · latest 30 Nov 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**56 questions** · 23 drives · latest 1 Dec 2026 · [2 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 18 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 11 · [Finance](../topics/finance.md) 10 · [Math](../topics/math.md) 6 · [Arrays](../topics/arrays.md) 3 · [SQL](../topics/sql.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +3 more  
-**Seen at:** IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +5 more
+**Asks about:** [Aptitude](../topics/aptitude.md) 29 · [OA Format](../topics/oa-format.md) 19 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 12 · [Finance](../topics/finance.md) 11 · [Math](../topics/math.md) 6 · [SQL](../topics/sql.md) 3 · [Arrays](../topics/arrays.md) 3 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · +5 more  
+**Seen at:** IIIT, IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +6 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-01 · IIIT · FTE · Data & AI Analyst 2 · Other round](#2026-12-01--iiit--fte--data--ai-analyst-2--other-round)
+  - [OA format: aptitude and data interpretation](#q1-oa-format-aptitude-and-data-interpretation)
+  - [New product investment business case](#q2-new-product-investment-business-case)
+  - [Technical and analytics discussion](#q3-technical-and-analytics-discussion)
 - [2026-11-30 · IIT BHU · FTE · Interview](#2026-11-30--iit-bhu--fte--interview)
   - [Accordion interview topics by role](#q1-accordion-interview-topics-by-role)
 - [2026-11-28 · Unknown · Unknown · Analyst](#2026-11-28--unknown--unknown--analyst)
@@ -87,6 +91,26 @@
 </details>
 
 ---
+
+## 2026-12-01 · IIIT · FTE · Data & AI Analyst 2 · Other round
+
+### Q1. OA format: aptitude and data interpretation
+
+Online assessment that included aptitude, logical reasoning, quantitative analysis, and data interpretation questions.
+
+<sub>Topics: OA Format · Source: [chat, 1 Dec](../archive/inter-nit/2026-12.jsonl#L9)</sub>
+
+### Q2. New product investment business case
+
+Round 1: A company is planning to invest in a new product. Estimate the target market, calculate potential revenue, consider development costs, and determine the breakeven point.
+
+<sub>Topics: Guesstimates & Cases, Finance · Source: [chat, 1 Dec](../archive/inter-nit/2026-12.jsonl#L9)</sub>
+
+### Q3. Technical and analytics discussion
+
+Discussion covered resume, academic projects, data-cleaning techniques, Excel, Pivot Tables, SQL queries, Python, basic statistical concepts, Power BI, data modelling, analytical problem-solving, and how AI tools can improve data analysis. Also: how would you analyze business data, identify trends, generate insights, and present recommendations to clients.
+
+<sub>Topics: SQL, Python & Pandas, Other · Source: [chat, 1 Dec](../archive/inter-nit/2026-12.jsonl#L9)</sub>
 
 ## 2026-11-30 · IIT BHU · FTE · Interview
 
@@ -582,7 +606,7 @@ D. Radio
 
 Answer given: Radio. The table values are not legible.
 
-<sub>Topics: Aptitude, Guesstimates & Cases · Source: [chat, 7 Nov](../archive/inter-iit/2026-11.jsonl#L373), [Accordion.pdf](../archive/files/22967-Accordion.pdf), [chat, 7 Nov](../archive/inter-iit/2026-11.jsonl#L375) · Also asked at: IIT Delhi (2026-11-09), NIT Karnataka Surathkal ×2 (last 2026-11-19)</sub>
+<sub>Topics: Aptitude, Guesstimates & Cases · Source: [chat, 7 Nov](../archive/inter-iit/2026-11.jsonl#L373), [Accordion.pdf](../archive/files/22967-Accordion.pdf), [chat, 7 Nov](../archive/inter-iit/2026-11.jsonl#L375) · Also asked at: IIT Delhi (2026-11-09), NIT Karnataka Surathkal ×2 (last 2026-11-19), IIIT (2026-12-01)</sub>
 
 ### Q18. Expected surgeries from Beyonce's leads
 

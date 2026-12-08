@@ -1,13 +1,16 @@
 # Axxela
 
-**11 questions** · 6 drives · latest 30 Nov 2026 · [← all companies](../README.md#companies)
+**13 questions** · 7 drives · latest 1 Dec 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [Aptitude](../topics/aptitude.md) 7 · [OA Format](../topics/oa-format.md) 3 · [Finance](../topics/finance.md) 3 · [HR & Behavioral](../topics/hr-behavioral.md) 3 · [Math](../topics/math.md) 1  
+**Asks about:** [Aptitude](../topics/aptitude.md) 9 · [OA Format](../topics/oa-format.md) 3 · [Math](../topics/math.md) 3 · [Finance](../topics/finance.md) 3 · [HR & Behavioral](../topics/hr-behavioral.md) 3  
 **Seen at:** IIT BHU, IIT Dhanbad, IIT Guwahati, IIT Roorkee, SVNIT Surat
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-01 · IIT Dhanbad · FTE](#2026-12-01--iit-dhanbad--fte)
+  - [Sum of first 15 odd numbers](#q1-sum-of-first-15-odd-numbers)
+  - [Probability of 5 on both dice](#q2-probability-of-5-on-both-dice)
 - [2026-11-30 · IIT Dhanbad · FTE · Interview](#2026-11-30--iit-dhanbad--fte--interview)
   - [Axxela tech + HR interview: basic finance and fast math](#q1-axxela-tech--hr-interview-basic-finance-and-fast-math)
 - [2026-11-28 · Unknown · FTE · Interview](#2026-11-28--unknown--fte--interview)
@@ -29,6 +32,20 @@
 </details>
 
 ---
+
+## 2026-12-01 · IIT Dhanbad · FTE
+
+### Q1. Sum of first 15 odd numbers
+
+Find the sum of the first 15 odd numbers.
+
+<sub>Topics: Math, Aptitude · Source: [chat, 1 Dec](../archive/axxela-oa/2026-12.jsonl#L1)</sub>
+
+### Q2. Probability of 5 on both dice
+
+Rolling 2 dice simultaneously, what is the probability of getting 5 on both dice?
+
+<sub>Topics: Math, Aptitude · Source: [chat, 1 Dec](../archive/axxela-oa/2026-12.jsonl#L1)</sub>
 
 ## 2026-11-30 · IIT Dhanbad · FTE · Interview
 

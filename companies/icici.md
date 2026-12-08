@@ -1,13 +1,19 @@
 # ICICI
 
-**56 questions** · 33 drives · latest 30 Nov 2026 · [← all companies](../README.md#companies)
+**60 questions** · 35 drives · latest 3 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 27 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 16 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 7 · [Aptitude](../topics/aptitude.md) 6 · [HR & Behavioral](../topics/hr-behavioral.md) 5 · [SQL](../topics/sql.md) 5 · [OOP](../topics/oop.md) 4 · [Python & Pandas](../topics/python-pandas.md) 2 · +11 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 27 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 17 · [HR & Behavioral](../topics/hr-behavioral.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 7 · [SQL](../topics/sql.md) 7 · [Aptitude](../topics/aptitude.md) 6 · [OOP](../topics/oop.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · +11 more  
 **Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Roorkee +9 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · Unknown · FTE · Interview](#2026-12-02--unknown--fte--interview)
+  - [ICICI interview: SQL and banking terms](#q1-icici-interview-sql-and-banking-terms)
+  - [ICICI interview: HR rounds](#q2-icici-interview-hr-rounds)
+  - [ICICI SDE interview: DSA, OS and system design](#q3-icici-sde-interview-dsa-os-and-system-design)
+- [2026-12-02 · IIT Indore · FTE · Interview](#2026-12-02--iit-indore--fte--interview)
+  - [ICICI interview topics](#q1-icici-interview-topics)
 - [2026-11-25 · Unknown · FTE · Manager I · Interview](#2026-11-25--unknown--fte--manager-i--interview)
   - [ICICI Manager I technical and HR rounds](#q1-icici-manager-i-technical-and-hr-rounds)
 - [2026-11-25 · Unknown · Unknown](#2026-11-25--unknown--unknown)
@@ -15,7 +21,7 @@
 - [2026-11-23 · IIT Roorkee · FTE · Manager](#2026-11-23--iit-roorkee--fte--manager)
   - [ICICI OA topics: OOPs and computer networks](#q1-icici-oa-topics-oops-and-computer-networks)
 - [2026-11-23 · IIT Delhi · FTE · Interview](#2026-11-23--iit-delhi--fte--interview)
-  - [ICICI interview topics](#q1-icici-interview-topics)
+  - [ICICI interview topics](#q1-icici-interview-topics-1)
 - [2026-11-23 · IIT BHU · FTE · Manager I](#2026-11-23--iit-bhu--fte--manager-i)
   - [ICICI Manager OA format](#q1-icici-manager-oa-format)
 - [2026-11-19 · Unknown · FTE](#2026-11-19--unknown--fte)
@@ -102,13 +108,41 @@
 
 ---
 
+## 2026-12-02 · Unknown · FTE · Interview
+
+### Q1. ICICI interview: SQL and banking terms
+
+SQL (joins, nth highest salary, duplicate records) plus banking terms like NPA, KYC, CRR. Reported in 3 to 4 of 5 shared experiences. Interviews are mostly project based.
+
+<sub>Topics: SQL, Finance · Close variant: [LeetCode 177. Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) (Medium), nth highest salary SQL query · Source: [chat, 2 Dec](../archive/icici-oa/2026-12.jsonl#L19)</sub>
+
+### Q2. ICICI interview: HR rounds
+
+An HR round came up in 4 of 5 experiences, mostly 2 rounds in total.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 2 Dec](../archive/icici-oa/2026-12.jsonl#L19)</sub>
+
+### Q3. ICICI SDE interview: DSA, OS and system design
+
+The SDE role had DSA, OS and system design (payment gateway), from 1 experience.
+
+<sub>Topics: OS/DBMS/CN MCQ, Software Engineering · Source: [chat, 2 Dec](../archive/icici-oa/2026-12.jsonl#L19)</sub>
+
+## 2026-12-02 · IIT Indore · FTE · Interview
+
+### Q1. ICICI interview topics
+
+Interview covered the resume, SQL, banking-related questions and HR. Specific questions were not given.
+
+<sub>Topics: SQL, Finance, HR & Behavioral · Source: [chat, 2 Dec](../archive/campus-iit-hyderabad-placements/2026-12.jsonl#L8)</sub>
+
 ## 2026-11-25 · Unknown · FTE · Manager I · Interview
 
 ### Q1. ICICI Manager I technical and HR rounds
 
 2 rounds: a tech round (projects, SQL joins, a scenario such as customer churn for a bank), then HR. Reported as medium difficulty, from 1 shared experience. Exact questions were not shared.
 
-<sub>Topics: SQL, Guesstimates & Cases, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26), NIT Trichy (2026-11-29)</sub>
+<sub>Topics: SQL, Guesstimates & Cases, HR & Behavioral · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown ×3 (last 2026-11-26), NIT Trichy (2026-11-29)</sub>
 
 ## 2026-11-25 · Unknown · Unknown
 
@@ -275,7 +309,7 @@ John wants to delete a stored procedure in BigQuery. Which DDL statement should 
 
 Manager I OA (Nov 9th): aptitude, logical reasoning, verbal + some data/banking technical MCQs, nothing too hard. Individual questions were not shared.
 
-<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown (2026-11-26), IIT BHU (2026-11-26), NIT Trichy (2026-11-29)</sub>
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown ×2 (last 2026-11-26), IIT BHU (2026-11-26), NIT Trichy (2026-11-29)</sub>
 
 ## 2026-11-08 · IIT Roorkee · FTE · Manager
 
@@ -351,7 +385,7 @@ This discussion lasted almost 10 minutes, then moved on to club experience (the 
 
 The OA was straightforward and MCQ based, with no coding questions. The interview was easy and mostly resume based.
 
-<sub>Topics: OA Format · Source: [chat, 4 Nov](../archive/icici-oa/2026-11.jsonl#L15), [chat, 4 Nov](../archive/icici-oa/2026-11.jsonl#L17) · Also asked at: VNIT Nagpur (2026-11-05)</sub>
+<sub>Topics: OA Format · Source: [chat, 4 Nov](../archive/icici-oa/2026-11.jsonl#L15), [chat, 4 Nov](../archive/icici-oa/2026-11.jsonl#L17) · Also asked at: VNIT Nagpur ×2 (last 2026-12-03)</sub>
 
 ## 2026-11-04 · NIT Surathkal · FTE · Manager-1
 

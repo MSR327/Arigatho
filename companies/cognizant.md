@@ -1,13 +1,16 @@
 # Cognizant
 
-**79 questions** · 31 drives · latest 27 Nov 2026 · [28 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**81 questions** · 32 drives · latest 2 Dec 2026 · [29 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 23 · [Arrays](../topics/arrays.md) 13 · [Greedy](../topics/greedy.md) 10 · [DP](../topics/dp.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [Strings](../topics/strings.md) 8 · [Hashing](../topics/hashing.md) 7 · [Math](../topics/math.md) 6 · +18 more  
-**Seen at:** IIIT, IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +8 more
+**Asks about:** [OA Format](../topics/oa-format.md) 23 · [Arrays](../topics/arrays.md) 14 · [Greedy](../topics/greedy.md) 10 · [DP](../topics/dp.md) 9 · [ML/AI](../topics/ml-ai.md) 8 · [Strings](../topics/strings.md) 8 · [Hashing](../topics/hashing.md) 7 · [Sorting](../topics/sorting.md) 6 · +18 more  
+**Seen at:** IIIT, IIIT Allahabad, IIT BHU, IIT Bhubaneswar, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +9 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · IIT Dhanbad · FTE · Interview](#2026-12-02--iit-dhanbad--fte--interview)
+  - [Strengths-based technical questions](#q1-strengths-based-technical-questions)
+  - [Third highest element in an array](#q2-third-highest-element-in-an-array)
 - [2026-11-27 · Unknown · Unknown](#2026-11-27--unknown--unknown)
   - [Cognizant OA pattern summary](#q1-cognizant-oa-pattern-summary)
 - [2026-11-24 · Unknown · Unknown · Interview](#2026-11-24--unknown--unknown--interview)
@@ -122,6 +125,22 @@
 </details>
 
 ---
+
+## 2026-12-02 · IIT Dhanbad · FTE · Interview
+
+### Q1. Strengths-based technical questions
+
+Single interview round covering everything. The interviewer asked for the candidate's strengths and then asked questions on those topics. The candidate's strengths were C++, SQL, OOPs, React, Express and their projects.
+
+(Specific questions on these topics were not listed.)
+
+<sub>Topics: HR & Behavioral, OOP · Source: [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L8), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L9), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L10), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L11), [chat, 3 Dec](../archive/cognizant-oa/2026-12.jsonl#L17)</sub>
+
+### Q2. Third highest element in an array
+
+Given an array, find the 3rd highest element, both with and without removing duplicates.
+
+<sub>Topics: Arrays, Sorting · Similar: [LeetCode 414. Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) (Easy) · Source: [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L8), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L9), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L10), [chat, 2 Dec](../archive/cognizant-oa/2026-12.jsonl#L11), [chat, 3 Dec](../archive/cognizant-oa/2026-12.jsonl#L17)</sub>
 
 ## 2026-11-27 · Unknown · Unknown
 
@@ -873,7 +892,7 @@ The OA has four sections: DSA, prompt engineering, two debugging questions, and 
 
 DSA questions as recalled: one prefix-sum type, one difficult string DP, and one knapsack-type with very high constraints (even DP gave MLE).
 
-<sub>Topics: OA Format · Source: [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L40), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L44), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L45), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L46), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L48) · Also asked at: IIT Guwahati (2026-11-01), IIT Dhanbad (2026-11-02), IIT BHU (2026-11-03)</sub>
+<sub>Topics: OA Format · Source: [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L40), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L44), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L45), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L46), [chat, 31 Oct](../archive/cognizant-oa/2026-10.jsonl#L48) · Also asked at: IIT Guwahati (2026-11-01), IIT Dhanbad (2026-11-02), IIT BHU (2026-11-03), IIT Indore (2026-12-02)</sub>
 
 ### Q2. K-Complete Word (Codeforces 1332C)
 

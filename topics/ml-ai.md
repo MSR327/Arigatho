@@ -1,9 +1,11 @@
 # ML/AI
 
-216 questions from 37 companys, newest first. [← all topics](../README.md#topics)
+218 questions from 38 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-12-04 | [LTM](../companies/ltm.md) | IIT Roorkee | [LTM interview: agentic AI, LLMs and vibecoding](../companies/ltm.md#q1-ltm-interview-agentic-ai-llms-and-vibecoding) |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [SQL, data analysis and how ChatGPT works](../companies/ola.md#q6-sql-data-analysis-and-how-chatgpt-works) |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [ML inference system design](../companies/hilabs.md#q4-ml-inference-system-design) |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Transformers, attention and RNN vs CNN for NLP](../companies/hilabs.md#q3-transformers-attention-and-rnn-vs-cnn-for-nlp) |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Deep dive on ML projects](../companies/hilabs.md#q1-deep-dive-on-ml-projects) |
@@ -34,7 +36,7 @@
 | 2026-11-24 | [Straive](../companies/straive.md) | NIT Rourkela | [Straive second round: guesstimates, probability, ML/stats](../companies/straive.md#q2-straive-second-round-guesstimates-probability-mlstats) |
 | 2026-11-24 | [Tredence](../companies/tredence.md) | IIT Madras | [Second AI-ML interview round topics](../companies/tredence.md#q1-second-ai-ml-interview-round-topics) |
 | 2026-11-24 | [Tredence](../companies/tredence.md) | Unknown | [Tredence OA contents (summary of 5 experiences)](../companies/tredence.md#q1-tredence-oa-contents-summary-of-5-experiences) |
-| 2026-11-23 | [ICICI](../companies/icici.md) | IIT Delhi | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics) |
+| 2026-11-23 | [ICICI](../companies/icici.md) | IIT Delhi | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics-1) |
 | 2026-11-23 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | IIT Guwahati | [CBA DS interview focus and rounds](../companies/commonwealth-bank-of-australia.md#q1-cba-ds-interview-focus-and-rounds) |
 | 2026-11-23 | [Cars24](../companies/cars24.md) | IIT Guwahati | [Project-based text processing and embedding similarity](../companies/cars24.md#q1-project-based-text-processing-and-embedding-similarity) |
 | 2026-11-19 | [BlackRock](../companies/blackrock.md) | IIT Kharagpur | [Cosine similarity](../companies/blackrock.md#q2-cosine-similarity) |

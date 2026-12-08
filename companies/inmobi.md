@@ -1,13 +1,16 @@
 # InMobi
 
-**42 questions** · 24 drives · latest 30 Nov 2026 · [28 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**44 questions** · 25 drives · latest 2 Dec 2026 · [29 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [Arrays](../topics/arrays.md) 13 · [Graphs](../topics/graphs.md) 12 · [DP](../topics/dp.md) 10 · [OA Format](../topics/oa-format.md) 9 · [Binary Search](../topics/binary-search.md) 6 · [Strings](../topics/strings.md) 6 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 2 · [Greedy](../topics/greedy.md) 2 · +10 more  
-**Seen at:** IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur +3 more
+**Asks about:** [Graphs](../topics/graphs.md) 13 · [Arrays](../topics/arrays.md) 13 · [DP](../topics/dp.md) 11 · [OA Format](../topics/oa-format.md) 9 · [Binary Search](../topics/binary-search.md) 6 · [Strings](../topics/strings.md) 6 · [Greedy](../topics/greedy.md) 3 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 2 · +11 more  
+**Seen at:** IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur +4 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · IIIT Hyderabad · FTE · Interview](#2026-12-02--iiit-hyderabad--fte--interview)
+  - [InMobi coding rounds: DP and greedy](#q1-inmobi-coding-rounds-dp-and-greedy)
+  - [InMobi interview: projects, LLD, OS, DBMS](#q2-inmobi-interview-projects-lld-os-dbms)
 - [2026-11-27 · Unknown · Unknown · Interview](#2026-11-27--unknown--unknown--interview)
   - [InMobi interview topics summary](#q1-inmobi-interview-topics-summary)
 - [2026-11-24 · IIT Roorkee · FTE · Interview](#2026-11-24--iit-roorkee--fte--interview)
@@ -78,6 +81,20 @@
 </details>
 
 ---
+
+## 2026-12-02 · IIIT Hyderabad · FTE · Interview
+
+### Q1. InMobi coding rounds: DP and greedy
+
+As per 2 IIIT Hyderabad experiences: DP (knapsack type) and greedy (interval scheduling) in the coding rounds. One round had 2 LeetCode hard problems: a graph with divisors, and a tricky DP recurrence. Exact statements not given.
+
+<sub>Topics: DP, Greedy, Graphs · Same idea: [LeetCode 435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (Medium), greedy interval scheduling · Source: [chat, 2 Dec](../archive/inmobi-oa/2026-12.jsonl#L2)</sub>
+
+### Q2. InMobi interview: projects, LLD, OS, DBMS
+
+Projects deep dive, then LLD, OS and DBMS topics.
+
+<sub>Topics: OOP, OS/DBMS/CN MCQ · Source: [chat, 2 Dec](../archive/inmobi-oa/2026-12.jsonl#L2)</sub>
 
 ## 2026-11-27 · Unknown · Unknown · Interview
 

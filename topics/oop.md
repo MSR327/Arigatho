@@ -1,9 +1,16 @@
 # OOP
 
-66 questions from 40 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+73 questions from 43 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay second round: LLD, projects, OS](../companies/juspay.md#q2-juspay-second-round-lld-projects-os) | |
+| 2026-12-02 | [Cognizant](../companies/cognizant.md) | IIT Dhanbad | [Strengths-based technical questions](../companies/cognizant.md#q1-strengths-based-technical-questions) | |
+| 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi interview: projects, LLD, OS, DBMS](../companies/inmobi.md#q2-inmobi-interview-projects-lld-os-dbms) | |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Low-level design: digital lending application](../companies/navi.md#q6-low-level-design-digital-lending-application) | |
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [Technical interview: Python, Java, OOPs, DBMS, SQL, OS](../companies/ltm.md#q1-technical-interview-python-java-oops-dbms-sql-os) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Low-level and system design round](../companies/walt-disney.md#q3-low-level-and-system-design-round) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Core CS fundamentals round](../companies/walt-disney.md#q2-core-cs-fundamentals-round) | |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
 | 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Round 1: resume, Python, OOP, Pandas and SQL](../companies/alvarez-marsal.md#q1-round-1-resume-python-oop-pandas-and-sql) | |

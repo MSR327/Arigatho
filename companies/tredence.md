@@ -1,6 +1,6 @@
 # Tredence
 
-**82 questions** · 31 drives · latest 28 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**82 questions** · 31 drives · latest 2 Dec 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 28 · [Python & Pandas](../topics/python-pandas.md) 17 · [ML/AI](../topics/ml-ai.md) 17 · [Math](../topics/math.md) 11 · [SQL](../topics/sql.md) 8 · [Arrays](../topics/arrays.md) 7 · [Aptitude](../topics/aptitude.md) 7 · [Hashing](../topics/hashing.md) 5 · +13 more  
 **Seen at:** IIIT Hyderabad, IIT BHU, IIT Bhubaneswar, IIT Dhanbad, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur +5 more
@@ -147,7 +147,7 @@ From 5 shared experiences: the OA is 2 DSA questions (array, hashmap, string; me
 
 Specific questions are not given.
 
-<sub>Topics: OA Format, Aptitude, ML/AI · Source: [chat, 24 Nov](../archive/tredence-oa/2026-11.jsonl#L89) · Also asked at: Unknown ×2 (last 2026-11-28)</sub>
+<sub>Topics: OA Format, Aptitude, ML/AI · Source: [chat, 24 Nov](../archive/tredence-oa/2026-11.jsonl#L89) · Also asked at: Unknown ×3 (last 2026-12-02)</sub>
 
 ## 2026-11-24 · Unknown · Unknown · Interview
 

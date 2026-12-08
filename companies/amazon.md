@@ -1,6 +1,6 @@
 # Amazon
 
-**35 questions** · 27 drives · latest 30 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**35 questions** · 27 drives · latest 6 Dec 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 21 · [Arrays](../topics/arrays.md) 6 · [Greedy](../topics/greedy.md) 3 · [Hashing](../topics/hashing.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [Binary Search](../topics/binary-search.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Strings](../topics/strings.md) 2 · +9 more  
 **Seen at:** BITS, BITS Pilani, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur +7 more
@@ -336,7 +336,7 @@ One medium-level DSA question and one Node.js debugging task along with an AI as
 
 One DSA question and one code repo debugging task.
 
-<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L66) · Also asked at: MNNIT Allahabad (2026-11-14)</sub>
+<sub>Topics: OA Format · Source: [chat, 5 Nov](../archive/campus-mnnit-allahabad-placements/2026-11.jsonl#L66) · Also asked at: MNNIT Allahabad (2026-11-14), IIT BHU (2026-12-06)</sub>
 
 ## 2026-11-05 · IIT Delhi · FTE
 

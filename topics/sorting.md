@@ -1,9 +1,11 @@
 # Sorting
 
-84 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+86 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [Cognizant](../companies/cognizant.md) | IIT Dhanbad | [Third highest element in an array](../companies/cognizant.md#q2-third-highest-element-in-an-array) | [LC 414](https://leetcode.com/problems/third-maximum-number/) Easy |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Merge Intervals](../companies/navi.md#q1-merge-intervals) | [LC 56](https://leetcode.com/problems/merge-intervals/) Medium |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Maximum product of three numbers](../companies/microsoft.md#q2-maximum-product-of-three-numbers) | [LC 628](https://leetcode.com/problems/maximum-product-of-three-numbers/) Easy |
 | 2026-11-27 | [Wex](../companies/wex.md) | Unknown | [Medium DSA question in first round](../companies/wex.md#q2-medium-dsa-question-in-first-round) | [LC 56](https://leetcode.com/problems/merge-intervals/) Medium |
 | 2026-11-26 | [DE Shaw](../companies/de-shaw.md) | IIT Kharagpur | [Interval Coverage XOR](../companies/de-shaw.md#q1-interval-coverage-xor) | ≈ [LC 1943](https://leetcode.com/problems/describe-the-painting/) Medium |

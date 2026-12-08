@@ -1,9 +1,11 @@
 # Other
 
-87 questions from 35 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+89 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [Printing patterns](../companies/ltm.md#q4-printing-patterns) | |
+| 2026-12-01 | [Accordion](../companies/accordion.md) | IIIT | [Technical and analytics discussion](../companies/accordion.md#q3-technical-and-analytics-discussion) | |
 | 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Round 2: ML and DSA](../companies/infoedge.md#q5-round-2-ml-and-dsa) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Explain and write an OA coding solution](../companies/transunion.md#q3-explain-and-write-an-oa-coding-solution) | |
 | 2026-11-29 | [Schlumberger](../companies/schlumberger.md) | Unknown | [OS questions and a real-life project problem](../companies/schlumberger.md#q2-os-questions-and-a-real-life-project-problem) | |

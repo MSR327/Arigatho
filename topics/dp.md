@@ -1,9 +1,12 @@
 # DP
 
-193 questions from 70 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+196 questions from 71 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay first technical round: DSA](../companies/juspay.md#q1-juspay-first-technical-round-dsa) | |
+| 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi coding rounds: DP and greedy](../companies/inmobi.md#q1-inmobi-coding-rounds-dp-and-greedy) | ≈ [LC 435](https://leetcode.com/problems/non-overlapping-intervals/) Medium |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Rod Cutting](../companies/navi.md#q2-rod-cutting) | [GfG](https://www.geeksforgeeks.org/problems/rod-cutting0840/1) |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [Medium-hard DP problem](../companies/hilabs.md#q2-medium-hard-dp-problem) | |
 | 2026-11-30 | [Commonwealth Bank of Australia](../companies/commonwealth-bank-of-australia.md) | Unknown | [DSA: linked list in groups of k, knapsack variant, tree traversal](../companies/commonwealth-bank-of-australia.md#q1-dsa-linked-list-in-groups-of-k-knapsack-variant-tree-traversal) | [LC 25](https://leetcode.com/problems/reverse-nodes-in-k-group/) Hard |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Longest Increasing Subsequence](../companies/alvarez-marsal.md#q4-longest-increasing-subsequence) | [LC 300](https://leetcode.com/problems/longest-increasing-subsequence/) Medium |

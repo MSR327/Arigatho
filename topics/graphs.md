@@ -1,9 +1,12 @@
 # Graphs
 
-179 questions from 61 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+182 questions from 61 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay first technical round: DSA](../companies/juspay.md#q1-juspay-first-technical-round-dsa) | |
+| 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi coding rounds: DP and greedy](../companies/inmobi.md#q1-inmobi-coding-rounds-dp-and-greedy) | ≈ [LC 435](https://leetcode.com/problems/non-overlapping-intervals/) Medium |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Cycle detection using DFS and DSU](../companies/navi.md#q5-cycle-detection-using-dfs-and-dsu) | ≈ [LC 684](https://leetcode.com/problems/redundant-connection/) Medium |
 | 2026-11-29 | [Plutus Research](../companies/plutus-research.md) | Unknown | [Plutus Research interview rounds](../companies/plutus-research.md#q1-plutus-research-interview-rounds) | |
 | 2026-11-28 | [Capital One](../companies/capital-one.md) | Unknown | [Interview flow: projects, then DSA](../companies/capital-one.md#q1-interview-flow-projects-then-dsa) | |
 | 2026-11-27 | [Point72](../companies/point72.md) | Unknown | [DSA topics: graphs, DP and trees](../companies/point72.md#q1-dsa-topics-graphs-dp-and-trees) | |

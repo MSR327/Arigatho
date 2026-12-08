@@ -1,9 +1,13 @@
 # Software Engineering
 
-99 questions from 44 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+103 questions from 46 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI SDE interview: DSA, OS and system design](../companies/icici.md#q3-icici-sde-interview-dsa-os-and-system-design) | |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Low-level design: digital lending application](../companies/navi.md#q6-low-level-design-digital-lending-application) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Low-level and system design round](../companies/walt-disney.md#q3-low-level-and-system-design-round) | |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Product management concepts and guesstimates](../companies/ola.md#q5-product-management-concepts-and-guesstimates) | |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [ML inference system design](../companies/hilabs.md#q4-ml-inference-system-design) | |
 | 2026-11-30 | [Capgemini](../companies/capgemini.md) | IIT Indore | [Capgemini single interview round](../companies/capgemini.md#q1-capgemini-single-interview-round) | |
 | 2026-11-30 | [Accenture](../companies/accenture.md) | IIIT | [Introduction, skills and project discussion](../companies/accenture.md#q1-introduction-skills-and-project-discussion) | |

@@ -1,13 +1,18 @@
 # Walt Disney
 
-**13 questions** · 9 drives · latest 27 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**17 questions** · 10 drives · latest 2 Dec 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 5 · [Sliding Window](../topics/sliding-window.md) 3 · [DP](../topics/dp.md) 3 · [Graphs](../topics/graphs.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Arrays](../topics/arrays.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [Strings](../topics/strings.md) 1 · +3 more  
-**Seen at:** IIT Guwahati, IIT Madras, MNNIT Allahabad, NIT Kurukshetra, NIT Surathkal
+**Asks about:** [OA Format](../topics/oa-format.md) 5 · [Sliding Window](../topics/sliding-window.md) 4 · [DP](../topics/dp.md) 3 · [Arrays](../topics/arrays.md) 3 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [Graphs](../topics/graphs.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [SQL](../topics/sql.md) 2 · +7 more  
+**Seen at:** IIIT, IIT Guwahati, IIT Madras, MNNIT Allahabad, NIT Kurukshetra, NIT Surathkal
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-02 · IIIT · FTE · SDE · Other round](#2026-12-02--iiit--fte--sde--other-round)
+  - [Technical round 1: DSA](#q1-technical-round-1-dsa)
+  - [Core CS fundamentals round](#q2-core-cs-fundamentals-round)
+  - [Low-level and system design round](#q3-low-level-and-system-design-round)
+  - [Final rounds: projects and behavioral](#q4-final-rounds-projects-and-behavioral)
 - [2026-11-27 · IIT Madras · FTE · Software](#2026-11-27--iit-madras--fte--software)
   - [DP problem (unspecified)](#q1-dp-problem-unspecified)
 - [2026-11-27 · IIT Madras · FTE · Data Engineer](#2026-11-27--iit-madras--fte--data-engineer)
@@ -34,6 +39,32 @@
 </details>
 
 ---
+
+## 2026-12-02 · IIIT · FTE · SDE · Other round
+
+### Q1. Technical round 1: DSA
+
+DSA questions involving array manipulation, maximum subarray sum, matrix searching, anagram grouping, and sliding window techniques.
+
+<sub>Topics: Arrays, Sliding Window, Hashing · Same problem: [LeetCode 53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (Medium), maximum subarray sum · Source: [chat, 2 Dec](../archive/inter-nit/2026-12.jsonl#L39)</sub>
+
+### Q2. Core CS fundamentals round
+
+Core computer science subjects: OOPs, DBMS, Operating Systems, Computer Networks, and SQL. Also explain academic projects, technical contributions, and challenges faced.
+
+<sub>Topics: OS/DBMS/CN MCQ, OOP, SQL · Source: [chat, 2 Dec](../archive/inter-nit/2026-12.jsonl#L39)</sub>
+
+### Q3. Low-level and system design round
+
+Design applications such as BookMyShow and a booking platform, including database design, API development, scalability, and class relationships.
+
+<sub>Topics: Software Engineering, OOP · Source: [chat, 2 Dec](../archive/inter-nit/2026-12.jsonl#L39)</sub>
+
+### Q4. Final rounds: projects and behavioral
+
+Project discussions, problem-solving approaches, teamwork, and behavioural questions such as why you want to join Disney and how you handle challenging situations.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 2 Dec](../archive/inter-nit/2026-12.jsonl#L39)</sub>
 
 ## 2026-11-27 · IIT Madras · FTE · Software
 
@@ -146,4 +177,4 @@ Reported OA question (Medium): Number of Dice Rolls With Target Sum (Dynamic Pro
 
 Walt Disney SDE OA: 2 DSA questions + 15 MCQs. (Topics of the MCQs not given.)
 
-<sub>Topics: OA Format · Source: [chat, 19 Nov](../archive/inter-iit/2026-11.jsonl#L1082) · Also asked at: IIT Madras (2026-11-27)</sub>
+<sub>Topics: OA Format · Source: [chat, 19 Nov](../archive/inter-iit/2026-11.jsonl#L1082) · Also asked at: IIT Madras (2026-11-27), IIIT (2026-12-02)</sub>

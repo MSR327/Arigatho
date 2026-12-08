@@ -1,13 +1,15 @@
 # Capgemini
 
-**20 questions** · 12 drives · latest 30 Nov 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**21 questions** · 13 drives · latest 3 Dec 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 12 · [Arrays](../topics/arrays.md) 3 · [Strings](../topics/strings.md) 2 · [Web Dev](../topics/web-dev.md) 2 · [Verbal](../topics/verbal.md) 2 · [Greedy](../topics/greedy.md) 1 · [ML/AI](../topics/ml-ai.md) 1 · [Hashing](../topics/hashing.md) 1 · +4 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 13 · [Arrays](../topics/arrays.md) 3 · [Strings](../topics/strings.md) 2 · [Web Dev](../topics/web-dev.md) 2 · [Verbal](../topics/verbal.md) 2 · [HR & Behavioral](../topics/hr-behavioral.md) 2 · [Greedy](../topics/greedy.md) 1 · [ML/AI](../topics/ml-ai.md) 1 · +5 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Bhilai, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kharagpur/Kanpur +7 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-03 · Unknown · FTE · Other round](#2026-12-03--unknown--fte--other-round)
+  - [Capgemini OA and interview process overview](#q1-capgemini-oa-and-interview-process-overview)
 - [2026-11-30 · IIT Indore · FTE · Interview](#2026-11-30--iit-indore--fte--interview)
   - [Capgemini single interview round](#q1-capgemini-single-interview-round)
 - [2026-11-26 · Unknown · Unknown · Interview](#2026-11-26--unknown--unknown--interview)
@@ -44,6 +46,20 @@
 </details>
 
 ---
+
+## 2026-12-03 · Unknown · FTE · Other round
+
+### Q1. Capgemini OA and interview process overview
+
+Online assessment: aptitude, logical reasoning, verbal ability, pseudocode and coding questions.
+
+Technical interview: resume, academic projects, programming concepts, OOPs, DBMS, SQL queries, operating systems, computer networks and basic data structures and algorithms. The candidate was also asked to write a few coding programs and explain the approach.
+
+HR round: "Tell me about yourself", "Why Capgemini?", strengths and weaknesses, willingness to relocate, career goals.
+
+Specific questions were not given.
+
+<sub>Topics: OA Format, HR & Behavioral, OS/DBMS/CN MCQ · Source: [chat, 3 Dec](../archive/campus-iit-bombay-placements/2026-12.jsonl#L6)</sub>
 
 ## 2026-11-30 · IIT Indore · FTE · Interview
 

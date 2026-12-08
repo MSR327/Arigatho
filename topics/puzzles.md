@@ -1,9 +1,11 @@
 # Puzzles
 
-42 questions from 20 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+44 questions from 22 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | IIT BHU | [Juspay interview rounds and topics](../companies/juspay.md#q1-juspay-interview-rounds-and-topics) | |
+| 2026-12-02 | [IndusInd Bank](../companies/indusind-bank.md) | Unknown | [IndusInd Bank interview: DSA, SQL, projects](../companies/indusind-bank.md#q1-indusind-bank-interview-dsa-sql-projects) | |
 | 2026-11-30 | [Deutsche Bank](../companies/deutsche-bank.md) | Unknown | [Deutsche Bank interview pattern (summary of 5 experiences)](../companies/deutsche-bank.md#q1-deutsche-bank-interview-pattern-summary-of-5-experiences) | |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Logical puzzle](../companies/alvarez-marsal.md#q5-logical-puzzle) | |
 | 2026-11-29 | [Plutus Research](../companies/plutus-research.md) | Unknown | [Plutus Research interview rounds](../companies/plutus-research.md#q1-plutus-research-interview-rounds) | |

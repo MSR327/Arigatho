@@ -1,9 +1,15 @@
 # Arrays
 
-313 questions from 86 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+319 questions from 88 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-02 | [IndusInd Bank](../companies/indusind-bank.md) | Unknown | [IndusInd Bank interview: DSA, SQL, projects](../companies/indusind-bank.md#q1-indusind-bank-interview-dsa-sql-projects) | |
+| 2026-12-02 | [Cognizant](../companies/cognizant.md) | IIT Dhanbad | [Third highest element in an array](../companies/cognizant.md#q2-third-highest-element-in-an-array) | [LC 414](https://leetcode.com/problems/third-maximum-number/) Easy |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Spiral Matrix traversal](../companies/navi.md#q3-spiral-matrix-traversal) | [LC 54](https://leetcode.com/problems/spiral-matrix/) Medium |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Merge Intervals](../companies/navi.md#q1-merge-intervals) | [LC 56](https://leetcode.com/problems/merge-intervals/) Medium |
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [Second-largest element in an array](../companies/ltm.md#q2-second-largest-element-in-an-array) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Technical round 1: DSA](../companies/walt-disney.md#q1-technical-round-1-dsa) | [LC 53](https://leetcode.com/problems/maximum-subarray/) Medium |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata technical interview topics](../companies/teradata.md#q1-teradata-technical-interview-topics) | |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [Longest consecutive 1s](../companies/walmart.md#q2-longest-consecutive-1s) | [LC 485](https://leetcode.com/problems/max-consecutive-ones/) Easy |

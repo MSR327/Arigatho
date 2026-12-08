@@ -1,13 +1,17 @@
 # Accenture
 
-**371 questions** · 140 drives · latest 30 Nov 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**373 questions** · 142 drives · latest 4 Dec 2026 · [57 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 100 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 66 · [SQL](../topics/sql.md) 38 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 28 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 21 · +20 more  
-**Seen at:** BITS Pilani, IIIT, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +21 more
+**Asks about:** [OA Format](../topics/oa-format.md) 101 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 66 · [SQL](../topics/sql.md) 38 · [Web Dev](../topics/web-dev.md) 31 · [ML/AI](../topics/ml-ai.md) 28 · [Math](../topics/math.md) 26 · [Arrays](../topics/arrays.md) 23 · [HR & Behavioral](../topics/hr-behavioral.md) 22 · +20 more  
+**Seen at:** BITS Pilani, IIIT, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +22 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-04 · IIT Patna · FTE · ATE · Interview](#2026-12-04--iit-patna--fte--ate--interview)
+  - [Accenture ATE interview format](#q1-accenture-ate-interview-format)
+- [2026-12-02 · IIT Patna · FTE · Interview](#2026-12-02--iit-patna--fte--interview)
+  - [Company knowledge questions in interview](#q1-company-knowledge-questions-in-interview)
 - [2026-11-30 · IIT BHU · FTE · Elite · Interview](#2026-11-30--iit-bhu--fte--elite--interview)
   - [Introduction, one project and HR questions](#q1-introduction-one-project-and-hr-questions)
 - [2026-11-30 · IIIT · FTE · I&E AI and Data Tech · Interview](#2026-11-30--iiit--fte--ie-ai-and-data-tech--interview)
@@ -523,6 +527,24 @@
 </details>
 
 ---
+
+## 2026-12-04 · IIT Patna · FTE · ATE · Interview
+
+### Q1. Accenture ATE interview format
+
+Only one interview round, a mix of technical and HR questions. It lasted around 40 minutes, but the length may vary with the interviewer. The poster did not say what questions were asked.
+
+<sub>Topics: OA Format · Source: [chat, 4 Dec](../archive/accenture-oa/2026-12.jsonl#L58), [chat, 4 Dec](../archive/accenture-oa/2026-12.jsonl#L60), [chat, 4 Dec](../archive/accenture-oa/2026-12.jsonl#L61)</sub>
+
+## 2026-12-02 · IIT Patna · FTE · Interview
+
+### Q1. Company knowledge questions in interview
+
+In general they may ask about the company: who the CEO is, who the India head is, the working process, and what kind of work the company does.
+
+No exact questions were given.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 2 Dec](../archive/accenture-oa/2026-12.jsonl#L33)</sub>
 
 ## 2026-11-30 · IIT BHU · FTE · Elite · Interview
 

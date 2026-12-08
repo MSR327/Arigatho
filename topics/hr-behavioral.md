@@ -1,9 +1,25 @@
 # HR & Behavioral
 
-131 questions from 63 companys, newest first. [← all topics](../README.md#topics)
+147 questions from 66 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-03 | [Juspay](../companies/juspay.md) | IIT BHU | [Juspay interview rounds and topics](../companies/juspay.md#q1-juspay-interview-rounds-and-topics) | |
+| 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Why Deloitte? and generic HR](../companies/deloitte.md#q5-why-deloitte-and-generic-hr) | |
+| 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Resume and internship discussion](../companies/deloitte.md#q1-resume-and-internship-discussion) | |
+| 2026-12-03 | [Capgemini](../companies/capgemini.md) | Unknown | [Capgemini OA and interview process overview](../companies/capgemini.md#q1-capgemini-oa-and-interview-process-overview) | |
+| 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI interview: HR rounds](../companies/icici.md#q2-icici-interview-hr-rounds) | |
+| 2026-12-02 | [ICICI](../companies/icici.md) | IIT Indore | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics) | |
+| 2026-12-02 | [Deloitte](../companies/deloitte.md) | IIT Indore | [Deloitte USI Analyst interview: resume and case study](../companies/deloitte.md#q1-deloitte-usi-analyst-interview-resume-and-case-study) | |
+| 2026-12-02 | [Cognizant](../companies/cognizant.md) | IIT Dhanbad | [Strengths-based technical questions](../companies/cognizant.md#q1-strengths-based-technical-questions) | |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Delhi | [Interview rounds: CV, Blinkit store case, POR](../companies/eternal-zomato.md#q1-interview-rounds-cv-blinkit-store-case-por) | |
+| 2026-12-02 | [Accenture](../companies/accenture.md) | IIT Patna | [Company knowledge questions in interview](../companies/accenture.md#q1-company-knowledge-questions-in-interview) | |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Why Eternal, leadership, ownership and challenges](../companies/eternal-zomato.md#q6-why-eternal-leadership-ownership-and-challenges) | |
+| 2026-12-02 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIIT | [Introduction, academics, internships and projects](../companies/eternal-zomato.md#q1-introduction-academics-internships-and-projects) | |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Core CS and final round questions](../companies/navi.md#q7-core-cs-and-final-round-questions) | |
+| 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [HR round questions](../companies/ltm.md#q5-hr-round-questions) | |
+| 2026-12-02 | [Walt Disney](../companies/walt-disney.md) | IIIT | [Final rounds: projects and behavioral](../companies/walt-disney.md#q4-final-rounds-projects-and-behavioral) | |
+| 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [Final round: motivation and behavioral](../companies/ola.md#q7-final-round-motivation-and-behavioral) | |
 | 2026-11-30 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Axxela tech + HR interview: basic finance and fast math](../companies/axxela.md#q1-axxela-tech--hr-interview-basic-finance-and-fast-math) | |
 | 2026-11-30 | [Accenture](../companies/accenture.md) | IIT BHU | [Introduction, one project and HR questions](../companies/accenture.md#q1-introduction-one-project-and-hr-questions) | |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [HR/managerial round questions](../companies/alvarez-marsal.md#q6-hrmanagerial-round-questions) | |
@@ -69,7 +85,7 @@
 | 2026-11-24 | [Accenture](../companies/accenture.md) | Unknown | [Accenture interview rounds overview](../companies/accenture.md#q1-accenture-interview-rounds-overview) | |
 | 2026-11-24 | [NatWest](../companies/natwest.md) | Unknown | [NatWest interview rounds and topics (summary of 5 experiences)](../companies/natwest.md#q1-natwest-interview-rounds-and-topics-summary-of-5-experiences) | |
 | 2026-11-23 | [Ola](../companies/ola.md) | Unknown | [Ola Founder's Office GD/interview questions](../companies/ola.md#q1-ola-founders-office-gdinterview-questions) | |
-| 2026-11-23 | [ICICI](../companies/icici.md) | IIT Delhi | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics) | |
+| 2026-11-23 | [ICICI](../companies/icici.md) | IIT Delhi | [ICICI interview topics](../companies/icici.md#q1-icici-interview-topics-1) | |
 | 2026-11-23 | [Epsilon](../companies/epsilon.md) | Unknown | [Epsilon second round: resume deep dive](../companies/epsilon.md#q2-epsilon-second-round-resume-deep-dive) | |
 | 2026-11-22 | [Meesho](../companies/meesho.md) | IIT Roorkee | [Resume: project or internship you are proud of](../companies/meesho.md#q1-resume-project-or-internship-you-are-proud-of) | |
 | 2026-11-22 | [KLA](../companies/kla.md) | IIT Madras | [KLA round 3: project discussion, knight moves BFS, OOPs](../companies/kla.md#q3-kla-round-3-project-discussion-knight-moves-bfs-oops) | [LC 1197](https://leetcode.com/problems/minimum-knight-moves/) Medium |

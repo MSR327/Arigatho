@@ -1,13 +1,18 @@
 # Juspay
 
-**28 questions** · 21 drives · latest 29 Nov 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**31 questions** · 23 drives · latest 3 Dec 2026 · [5 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 14 · [Trees](../topics/trees.md) 5 · [Other](../topics/other.md) 4 · [Graphs](../topics/graphs.md) 4 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [OOP](../topics/oop.md) 2 · +3 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 14 · [Trees](../topics/trees.md) 5 · [Graphs](../topics/graphs.md) 5 · [Other](../topics/other.md) 4 · [OOP](../topics/oop.md) 3 · [Strings](../topics/strings.md) 2 · [Greedy](../topics/greedy.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · +7 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kanpur, IIT Roorkee +5 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-03 · Unknown · FTE · Interview](#2026-12-03--unknown--fte--interview)
+  - [Juspay first technical round: DSA](#q1-juspay-first-technical-round-dsa)
+  - [Juspay second round: LLD, projects, OS](#q2-juspay-second-round-lld-projects-os)
+- [2026-12-03 · IIT BHU · FTE · Interview](#2026-12-03--iit-bhu--fte--interview)
+  - [Juspay interview rounds and topics](#q1-juspay-interview-rounds-and-topics)
 - [2026-11-29 · Unknown · Unknown · Interview](#2026-11-29--unknown--unknown--interview)
   - [Low-level design: parking lot type design](#q1-low-level-design-parking-lot-type-design)
 - [2026-11-25 · Unknown · Unknown · Other round](#2026-11-25--unknown--unknown--other-round)
@@ -61,6 +66,28 @@
 </details>
 
 ---
+
+## 2026-12-03 · Unknown · FTE · Interview
+
+### Q1. Juspay first technical round: DSA
+
+From 3 shared experiences, the first technical round is mostly DSA: medium DP and graph problems. One was a hard graph problem with resource constraints. Exact statements not given.
+
+<sub>Topics: DP, Graphs · Source: [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L2)</sub>
+
+### Q2. Juspay second round: LLD, projects, OS
+
+The second round usually covers LLD, projects and OS (threads, deadlocks, scheduling). 2 of 3 also got DBMS or API security questions. Overall 3 to 4 rounds.
+
+<sub>Topics: OOP, OS/DBMS/CN MCQ · Source: [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L2)</sub>
+
+## 2026-12-03 · IIT BHU · FTE · Interview
+
+### Q1. Juspay interview rounds and topics
+
+Depends on the panel; there are 3 rounds. Mostly puzzles, a little projects, a little CS, scaling of your project, and HR questions. CS core can be anything. The poster was grilled on DBMS, DP optimisation and scaling. OS may also be asked, but less than DB.
+
+<sub>Topics: Puzzles, OS/DBMS/CN MCQ, HR & Behavioral · Source: [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L3), [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L4), [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L5), [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L9), [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L10), [chat, 3 Dec](../archive/juspay-oa/2026-12.jsonl#L11)</sub>
 
 ## 2026-11-29 · Unknown · Unknown · Interview
 

@@ -1,13 +1,15 @@
 # HCLTech
 
-**5 questions** · 3 drives · latest 28 Nov 2026 · [← all companies](../README.md#companies)
+**6 questions** · 4 drives · latest 3 Dec 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OA Format](../topics/oa-format.md) 1 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1  
-**Seen at:** NIT Patna
+**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OA Format](../topics/oa-format.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1  
+**Seen at:** NIT Patna, VNIT Nagpur
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-03 · VNIT Nagpur · FTE · FDE · Other round](#2026-12-03--vnit-nagpur--fte--fde--other-round)
+  - [HCLTech FDE recruitment process](#q1-hcltech-fde-recruitment-process)
 - [2026-11-24 · Unknown · FTE · Software Engineer · Interview](#2026-11-24--unknown--fte--software-engineer--interview)
   - [Technical round 1: DSA, projects and DP dry run](#q1-technical-round-1-dsa-projects-and-dp-dry-run)
   - [Technical round 2: DBMS, OS and scenario questions](#q2-technical-round-2-dbms-os-and-scenario-questions)
@@ -20,6 +22,14 @@
 </details>
 
 ---
+
+## 2026-12-03 · VNIT Nagpur · FTE · FDE · Other round
+
+### Q1. HCLTech FDE recruitment process
+
+The process has one OA round and 2 technical interview rounds. The interviews are mostly a mix of technical and HR questions. The poster gave no actual questions.
+
+<sub>Topics: OA Format · Source: [chat, 3 Dec](../archive/accenture-oa/2026-12.jsonl#L54)</sub>
 
 ## 2026-11-24 · Unknown · FTE · Software Engineer · Interview
 

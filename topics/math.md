@@ -1,9 +1,11 @@
 # Math
 
-240 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+242 questions from 66 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-01 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Probability of 5 on both dice](../companies/axxela.md#q2-probability-of-5-on-both-dice) | |
+| 2026-12-01 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Sum of first 15 odd numbers](../companies/axxela.md#q1-sum-of-first-15-odd-numbers) | |
 | 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Bayesian probability](../companies/infoedge.md#q4-bayesian-probability) | |
 | 2026-11-30 | [InfoEdge](../companies/infoedge.md) | Unknown | [Implement PCA from scratch](../companies/infoedge.md#q3-implement-pca-from-scratch) | |
 | 2026-11-29 | [Futures First](../companies/futures-first.md) | NIT Raipur | [Round 2: technical interview on resume, projects and maths](../companies/futures-first.md#q2-round-2-technical-interview-on-resume-projects-and-maths) | |

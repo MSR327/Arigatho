@@ -1,9 +1,11 @@
 # Aptitude
 
-296 questions from 46 companys, newest first. [← all topics](../README.md#topics)
+298 questions from 46 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-12-01 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Probability of 5 on both dice](../companies/axxela.md#q2-probability-of-5-on-both-dice) |
+| 2026-12-01 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Sum of first 15 odd numbers](../companies/axxela.md#q1-sum-of-first-15-odd-numbers) |
 | 2026-11-30 | [Axxela](../companies/axxela.md) | IIT Dhanbad | [Axxela tech + HR interview: basic finance and fast math](../companies/axxela.md#q1-axxela-tech--hr-interview-basic-finance-and-fast-math) |
 | 2026-11-29 | [SEDEMAC](../companies/sedemac.md) | IIT Madras | [SEDEMAC manufacturing engineer OA pattern](../companies/sedemac.md#q1-sedemac-manufacturing-engineer-oa-pattern) |
 | 2026-11-28 | [Accordion](../companies/accordion.md) | Unknown | [Accordion analyst OA contents](../companies/accordion.md#q1-accordion-analyst-oa-contents) |

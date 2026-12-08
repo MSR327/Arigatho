@@ -1,6 +1,6 @@
 # Tiger Analytics
 
-**13 questions** · 8 drives · latest 30 Nov 2026 · [3 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**13 questions** · 8 drives · latest 1 Dec 2026 · [3 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 9 · [Python & Pandas](../topics/python-pandas.md) 5 · [SQL](../topics/sql.md) 5 · [Binary Search](../topics/binary-search.md) 1 · [Sliding Window](../topics/sliding-window.md) 1 · [Aptitude](../topics/aptitude.md) 1  
 **Seen at:** IIIT Allahabad, IIT BHU
@@ -52,7 +52,7 @@ Off-campus interviews between 31 Oct and 14 Nov (summary of 4 shared experiences
 
 Individual questions not given.
 
-<sub>Topics: OA Format, SQL · Source: [chat, 30 Nov](../archive/campus-iit-bhubaneswar-placements/2026-11.jsonl#L124)</sub>
+<sub>Topics: OA Format, SQL · Source: [chat, 30 Nov](../archive/campus-iit-bhubaneswar-placements/2026-11.jsonl#L124) · Also asked at: Unknown (2026-12-01)</sub>
 
 ## 2026-11-26 · IIT BHU · FTE
 

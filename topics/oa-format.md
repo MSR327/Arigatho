@@ -1,9 +1,19 @@
 # OA Format
 
-1059 questions from 192 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1070 questions from 193 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-05 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Roorkee | [Eternal APM OA format](../companies/eternal-zomato.md#q1-eternal-apm-oa-format) | |
+| 2026-12-04 | [Accenture](../companies/accenture.md) | IIT Patna | [Accenture ATE interview format](../companies/accenture.md#q1-accenture-ate-interview-format) | |
+| 2026-12-03 | [Searce](../companies/searce.md) | IIT BHU | [Searce AI interview round format](../companies/searce.md#q1-searce-ai-interview-round-format) | |
+| 2026-12-03 | [HCLTech](../companies/hcltech.md) | VNIT Nagpur | [HCLTech FDE recruitment process](../companies/hcltech.md#q1-hcltech-fde-recruitment-process) | |
+| 2026-12-03 | [Capgemini](../companies/capgemini.md) | Unknown | [Capgemini OA and interview process overview](../companies/capgemini.md#q1-capgemini-oa-and-interview-process-overview) | |
+| 2026-12-02 | [Deloitte](../companies/deloitte.md) | NIT Rourkela | [Analyst interview format](../companies/deloitte.md#q1-analyst-interview-format) | |
+| 2026-12-02 | [Capital One](../companies/capital-one.md) | IIT Delhi | [Capital One interview rounds](../companies/capital-one.md#q1-capital-one-interview-rounds) | |
+| 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Core CS and final round questions](../companies/navi.md#q7-core-cs-and-final-round-questions) | |
+| 2026-12-01 | [BEL](../companies/bel.md) | IIT Roorkee | [BEL OA and interview format](../companies/bel.md#q1-bel-oa-and-interview-format) | |
+| 2026-12-01 | [Accordion](../companies/accordion.md) | IIIT | [OA format: aptitude and data interpretation](../companies/accordion.md#q1-oa-format-aptitude-and-data-interpretation) | |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
 | 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics interview topics](../companies/tiger-analytics.md#q1-tiger-analytics-interview-topics) | |
 | 2026-11-30 | [Tiger Analytics](../companies/tiger-analytics.md) | Unknown | [Tiger Analytics OA format](../companies/tiger-analytics.md#q1-tiger-analytics-oa-format) | |
@@ -381,6 +391,7 @@
 | 2026-11-10 | [Unknown](../companies/unknown.md) | NIT Kurukshetra | [ICICI Bank OA topics](../companies/unknown.md#q1-icici-bank-oa-topics) | |
 | 2026-11-10 | [Samsung](../companies/samsung.md) | Unknown | [Samsung Semiconductor OA pattern](../companies/samsung.md#q1-samsung-semiconductor-oa-pattern) | |
 | 2026-11-10 | [Microsoft](../companies/microsoft.md) | IIT Guwahati | [Microsoft OA format](../companies/microsoft.md#q1-microsoft-oa-format) | |
+| 2026-11-09 | [Phnx Securities](../companies/phnx-securities.md) | IIT Roorkee | [Phnx quant dev interview pattern](../companies/phnx-securities.md#q1-phnx-quant-dev-interview-pattern) | |
 | 2026-11-09 | [ICICI](../companies/icici.md) | Unknown | [ICICI Manager I OA pattern](../companies/icici.md#q1-icici-manager-i-oa-pattern) | |
 | 2026-11-09 | [Qualcomm](../companies/qualcomm.md) | IIT Kharagpur/Kanpur | [Qualcomm software OA content](../companies/qualcomm.md#q1-qualcomm-software-oa-content) | |
 | 2026-11-09 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Roorkee | [Eternal Product Analyst OA pattern](../companies/eternal-zomato.md#q2-eternal-product-analyst-oa-pattern) | |
