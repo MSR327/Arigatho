@@ -1,9 +1,12 @@
 # OA Format
 
-1070 questions from 193 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1073 questions from 193 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-08 | [Amazon](../companies/amazon.md) | IIT Roorkee | [Amazon SDE OA structure](../companies/amazon.md#q1-amazon-sde-oa-structure) | |
+| 2026-12-08 | [Dassault Systemes](../companies/dassault-systemes.md) | IIT Hyderabad | [Dassault Systemes interview focus](../companies/dassault-systemes.md#q1-dassault-systemes-interview-focus) | |
+| 2026-12-08 | [Bajaj](../companies/bajaj.md) | IIT Bombay | [Bajaj Finance AI Engineer OA round 1 format](../companies/bajaj.md#q1-bajaj-finance-ai-engineer-oa-round-1-format) | |
 | 2026-12-05 | [Eternal (Zomato)](../companies/eternal-zomato.md) | IIT Roorkee | [Eternal APM OA format](../companies/eternal-zomato.md#q1-eternal-apm-oa-format) | |
 | 2026-12-04 | [Accenture](../companies/accenture.md) | IIT Patna | [Accenture ATE interview format](../companies/accenture.md#q1-accenture-ate-interview-format) | |
 | 2026-12-03 | [Searce](../companies/searce.md) | IIT BHU | [Searce AI interview round format](../companies/searce.md#q1-searce-ai-interview-round-format) | |

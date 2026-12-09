@@ -1,9 +1,10 @@
 # SQL
 
-170 questions from 49 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+171 questions from 50 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-08 | [HCLTech](../companies/hcltech.md) | IIT BHU | [Railway ticket booking database design](../companies/hcltech.md#q1-railway-ticket-booking-database-design) | |
 | 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [SQL theory: joins and WHERE vs HAVING](../companies/deloitte.md#q4-sql-theory-joins-and-where-vs-having) | |
 | 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI interview: SQL and banking terms](../companies/icici.md#q1-icici-interview-sql-and-banking-terms) | [LC 177](https://leetcode.com/problems/nth-highest-salary/) Medium |
 | 2026-12-02 | [IndusInd Bank](../companies/indusind-bank.md) | Unknown | [IndusInd Bank interview: DSA, SQL, projects](../companies/indusind-bank.md#q1-indusind-bank-interview-dsa-sql-projects) | |

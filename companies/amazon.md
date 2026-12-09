@@ -1,13 +1,15 @@
 # Amazon
 
-**35 questions** · 27 drives · latest 6 Dec 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**36 questions** · 28 drives · latest 8 Dec 2026 · [6 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 21 · [Arrays](../topics/arrays.md) 6 · [Greedy](../topics/greedy.md) 3 · [Hashing](../topics/hashing.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [Binary Search](../topics/binary-search.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Strings](../topics/strings.md) 2 · +9 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 22 · [Arrays](../topics/arrays.md) 6 · [Greedy](../topics/greedy.md) 3 · [Hashing](../topics/hashing.md) 2 · [Software Engineering](../topics/software-engineering.md) 2 · [Binary Search](../topics/binary-search.md) 2 · [Stack/Queue](../topics/stack-queue.md) 2 · [Strings](../topics/strings.md) 2 · +9 more  
 **Seen at:** BITS, BITS Pilani, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Kharagpur, IIT Kharagpur/Kanpur +7 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-08 · IIT Roorkee · FTE · SDE](#2026-12-08--iit-roorkee--fte--sde)
+  - [Amazon SDE OA structure](#q1-amazon-sde-oa-structure)
 - [2026-11-29 · IIT Hyderabad · FTE · Interview](#2026-11-29--iit-hyderabad--fte--interview)
   - [Amazon interview: DSA round with some resume](#q1-amazon-interview-dsa-round-with-some-resume)
 - [2026-11-25 · IIT BHU · FTE · SDE](#2026-11-25--iit-bhu--fte--sde)
@@ -74,6 +76,14 @@
 </details>
 
 ---
+
+## 2026-12-08 · IIT Roorkee · FTE · SDE
+
+### Q1. Amazon SDE OA structure
+
+The DSA question is like a standard LeetCode question. There is also a debugging problem where you fix bugs in a code repo in one of three tech stacks (C++, Django, Node.js), with an AI assistant that helps with file navigation and syntax but doesn't give exact code. There are also Behavioral / Work Simulation problems.
+
+<sub>Topics: OA Format · Source: [chat, 8 Dec](../archive/inter-nit/2026-12.jsonl#L179)</sub>
 
 ## 2026-11-29 · IIT Hyderabad · FTE · Interview
 

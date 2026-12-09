@@ -1,13 +1,15 @@
 # Dassault Systemes
 
-**5 questions** · 3 drives · latest 28 Nov 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**6 questions** · 4 drives · latest 8 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 1 · [Arrays](../topics/arrays.md) 1 · [Math](../topics/math.md) 1 · [Strings](../topics/strings.md) 1 · [OOP](../topics/oop.md) 1 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
-**Seen at:** IIT BHU, IIT Indore, NIT Warangal
+**Asks about:** [OA Format](../topics/oa-format.md) 2 · [OOP](../topics/oop.md) 2 · [Arrays](../topics/arrays.md) 1 · [Math](../topics/math.md) 1 · [Strings](../topics/strings.md) 1 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 1 · [HR & Behavioral](../topics/hr-behavioral.md) 1  
+**Seen at:** IIT BHU, IIT Hyderabad, IIT Indore, NIT Warangal
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-08 · IIT Hyderabad · FTE · Interview](#2026-12-08--iit-hyderabad--fte--interview)
+  - [Dassault Systemes interview focus](#q1-dassault-systemes-interview-focus)
 - [2026-11-25 · Unknown · FTE · Software Engineer · Interview](#2026-11-25--unknown--fte--software-engineer--interview)
   - [Dassault Systemes SWE interview rounds and topics](#q1-dassault-systemes-swe-interview-rounds-and-topics)
 - [2026-11-24 · NIT Warangal · FTE · Software Engineer (Domain Engineering & AI Innovation)](#2026-11-24--nit-warangal--fte--software-engineer-domain-engineering--ai-innovation)
@@ -20,6 +22,14 @@
 </details>
 
 ---
+
+## 2026-12-08 · IIT Hyderabad · FTE · Interview
+
+### Q1. Dassault Systemes interview focus
+
+The interview mostly focused on CSE fundamentals and OOPs.
+
+<sub>Topics: OA Format, OOP · Source: [chat, 8 Dec](../archive/campus-iit-kanpur-placements/2026-12.jsonl#L30)</sub>
 
 ## 2026-11-25 · Unknown · FTE · Software Engineer · Interview
 

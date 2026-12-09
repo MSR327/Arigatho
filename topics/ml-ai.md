@@ -1,9 +1,10 @@
 # ML/AI
 
-218 questions from 38 companys, newest first. [← all topics](../README.md#topics)
+219 questions from 39 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-12-08 | [HCLTech](../companies/hcltech.md) | IIT BHU | [RAG pipeline hackathon](../companies/hcltech.md#q2-rag-pipeline-hackathon) |
 | 2026-12-04 | [LTM](../companies/ltm.md) | IIT Roorkee | [LTM interview: agentic AI, LLMs and vibecoding](../companies/ltm.md#q1-ltm-interview-agentic-ai-llms-and-vibecoding) |
 | 2026-12-01 | [Ola](../companies/ola.md) | IIIT | [SQL, data analysis and how ChatGPT works](../companies/ola.md#q6-sql-data-analysis-and-how-chatgpt-works) |
 | 2026-11-30 | [HiLabs](../companies/hilabs.md) | IIT Kharagpur | [ML inference system design](../companies/hilabs.md#q4-ml-inference-system-design) |

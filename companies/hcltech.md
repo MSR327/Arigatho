@@ -1,13 +1,16 @@
 # HCLTech
 
-**6 questions** · 4 drives · latest 3 Dec 2026 · [← all companies](../README.md#companies)
+**8 questions** · 5 drives · latest 8 Dec 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OA Format](../topics/oa-format.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1  
-**Seen at:** NIT Patna, VNIT Nagpur
+**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OA Format](../topics/oa-format.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1 · [SQL](../topics/sql.md) 1 · [Software Engineering](../topics/software-engineering.md) 1 · [ML/AI](../topics/ml-ai.md) 1  
+**Seen at:** IIT BHU, NIT Patna, VNIT Nagpur
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-08 · IIT BHU · FTE · Other round](#2026-12-08--iit-bhu--fte--other-round)
+  - [Railway ticket booking database design](#q1-railway-ticket-booking-database-design)
+  - [RAG pipeline hackathon](#q2-rag-pipeline-hackathon)
 - [2026-12-03 · VNIT Nagpur · FTE · FDE · Other round](#2026-12-03--vnit-nagpur--fte--fde--other-round)
   - [HCLTech FDE recruitment process](#q1-hcltech-fde-recruitment-process)
 - [2026-11-24 · Unknown · FTE · Software Engineer · Interview](#2026-11-24--unknown--fte--software-engineer--interview)
@@ -22,6 +25,20 @@
 </details>
 
 ---
+
+## 2026-12-08 · IIT BHU · FTE · Other round
+
+### Q1. Railway ticket booking database design
+
+Round 1 (HCL Tech Hackathon) problem statement: design databases and write queries for a railway ticket booking system, including concurrency handling.
+
+<sub>Topics: SQL, Software Engineering · Source: [chat, 8 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L38), [chat, 8 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L39)</sub>
+
+### Q2. RAG pipeline hackathon
+
+Round 2 (HCL Tech Hackathon): build a RAG (retrieval-augmented generation) pipeline, then write up and explain the whole thing to the evaluators.
+
+<sub>Topics: ML/AI · Source: [chat, 8 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L38), [chat, 8 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L39)</sub>
 
 ## 2026-12-03 · VNIT Nagpur · FTE · FDE · Other round
 

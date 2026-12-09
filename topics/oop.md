@@ -1,9 +1,10 @@
 # OOP
 
-73 questions from 43 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+74 questions from 43 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-08 | [Dassault Systemes](../companies/dassault-systemes.md) | IIT Hyderabad | [Dassault Systemes interview focus](../companies/dassault-systemes.md#q1-dassault-systemes-interview-focus) | |
 | 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay second round: LLD, projects, OS](../companies/juspay.md#q2-juspay-second-round-lld-projects-os) | |
 | 2026-12-02 | [Cognizant](../companies/cognizant.md) | IIT Dhanbad | [Strengths-based technical questions](../companies/cognizant.md#q1-strengths-based-technical-questions) | |
 | 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi interview: projects, LLD, OS, DBMS](../companies/inmobi.md#q2-inmobi-interview-projects-lld-os-dbms) | |
