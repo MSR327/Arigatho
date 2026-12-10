@@ -1,9 +1,10 @@
 # Binary Search
 
-64 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+65 questions from 37 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Median of two sorted arrays](../companies/unknown.md#q4-median-of-two-sorted-arrays) | [LC 4](https://leetcode.com/problems/median-of-two-sorted-arrays/) Hard |
 | 2026-12-01 | [Teradata](../companies/teradata.md) | Unknown | [Teradata OA pattern: 3 coding questions](../companies/teradata.md#q1-teradata-oa-pattern-3-coding-questions) | |
 | 2026-11-30 | [Alvarez & Marsal](../companies/alvarez-marsal.md) | Unknown | [Longest Increasing Subsequence](../companies/alvarez-marsal.md#q4-longest-increasing-subsequence) | [LC 300](https://leetcode.com/problems/longest-increasing-subsequence/) Medium |
 | 2026-11-25 | [KLA](../companies/kla.md) | Unknown | [DSA topics in KLA technical rounds](../companies/kla.md#q1-dsa-topics-in-kla-technical-rounds) | |

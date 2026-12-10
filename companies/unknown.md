@@ -1,13 +1,21 @@
 # Unknown
 
-**61 questions** · 44 drives · latest 27 Nov 2026 · [16 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**67 questions** · 46 drives · latest 9 Dec 2026 · [19 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 31 · [Arrays](../topics/arrays.md) 7 · [Strings](../topics/strings.md) 5 · [Graphs](../topics/graphs.md) 5 · [Math](../topics/math.md) 4 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 4 · [DP](../topics/dp.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · +17 more  
+**Asks about:** [OA Format](../topics/oa-format.md) 32 · [Arrays](../topics/arrays.md) 9 · [Strings](../topics/strings.md) 7 · [DP](../topics/dp.md) 6 · [Recursion/Backtracking](../topics/recursion-backtracking.md) 5 · [Graphs](../topics/graphs.md) 5 · [Math](../topics/math.md) 4 · [Software Engineering](../topics/software-engineering.md) 4 · +18 more  
 **Seen at:** IIIT, IIT BHU, IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur +10 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-09 · Unknown · FTE](#2026-12-09--unknown--fte)
+  - [Birla Pivot OA format](#q1-birla-pivot-oa-format)
+- [2026-12-09 · Unknown · FTE · Interview](#2026-12-09--unknown--fte--interview)
+  - [Edit distance](#q1-edit-distance)
+  - [String permutation](#q2-string-permutation)
+  - [Kadane max subarray](#q3-kadane-max-subarray)
+  - [Median of two sorted arrays](#q4-median-of-two-sorted-arrays)
+  - [Projects deep dive](#q5-projects-deep-dive)
 - [2026-11-27 · IIT Roorkee · FTE](#2026-11-27--iit-roorkee--fte)
   - [OA pattern: aptitude and Python output questions](#q1-oa-pattern-aptitude-and-python-output-questions)
 - [2026-11-24 · IIT Hyderabad · FTE](#2026-11-24--iit-hyderabad--fte)
@@ -117,6 +125,46 @@
 </details>
 
 ---
+
+## 2026-12-09 · Unknown · FTE
+
+### Q1. Birla Pivot OA format
+
+OA on 22nd Oct had 2 coding questions (one DP) plus OS/DBMS/CN MCQs, per 4 shared experiences.
+
+<sub>Topics: OA Format · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
+
+## 2026-12-09 · Unknown · FTE · Interview
+
+### Q1. Edit distance
+
+Interview coding question: edit distance. Full statement not given.
+
+<sub>Topics: DP, Strings · Similar: [LeetCode 72. Edit Distance](https://leetcode.com/problems/edit-distance/) (Medium) · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
+
+### Q2. String permutation
+
+Interview coding question: string permutation. Full statement not given.
+
+<sub>Topics: Strings, Recursion/Backtracking · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
+
+### Q3. Kadane max subarray
+
+Interview coding question: maximum subarray sum (Kadane).
+
+<sub>Topics: Arrays, DP · Similar: [LeetCode 53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (Medium) · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
+
+### Q4. Median of two sorted arrays
+
+Interview coding question: median of 2 sorted arrays.
+
+<sub>Topics: Binary Search, Arrays · Similar: [LeetCode 4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (Hard) · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
+
+### Q5. Projects deep dive
+
+Projects deep dive in all 5 shared experiences, mostly API design and DB schema.
+
+<sub>Topics: HR & Behavioral, Software Engineering · Source: [chat, 9 Dec](../archive/birla-pivot-oa/2026-12.jsonl#L3)</sub>
 
 ## 2026-11-27 · IIT Roorkee · FTE
 

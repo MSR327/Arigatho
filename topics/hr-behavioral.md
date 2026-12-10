@@ -1,9 +1,10 @@
 # HR & Behavioral
 
-147 questions from 66 companys, newest first. [← all topics](../README.md#topics)
+148 questions from 67 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Projects deep dive](../companies/unknown.md#q5-projects-deep-dive) | |
 | 2026-12-03 | [Juspay](../companies/juspay.md) | IIT BHU | [Juspay interview rounds and topics](../companies/juspay.md#q1-juspay-interview-rounds-and-topics) | |
 | 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Why Deloitte? and generic HR](../companies/deloitte.md#q5-why-deloitte-and-generic-hr) | |
 | 2026-12-03 | [Deloitte](../companies/deloitte.md) | IIT Roorkee | [Resume and internship discussion](../companies/deloitte.md#q1-resume-and-internship-discussion) | |

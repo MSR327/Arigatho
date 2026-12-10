@@ -1,9 +1,10 @@
 # Software Engineering
 
-104 questions from 47 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+105 questions from 47 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Projects deep dive](../companies/unknown.md#q5-projects-deep-dive) | |
 | 2026-12-08 | [HCLTech](../companies/hcltech.md) | IIT BHU | [Railway ticket booking database design](../companies/hcltech.md#q1-railway-ticket-booking-database-design) | |
 | 2026-12-02 | [ICICI](../companies/icici.md) | Unknown | [ICICI SDE interview: DSA, OS and system design](../companies/icici.md#q3-icici-sde-interview-dsa-os-and-system-design) | |
 | 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Low-level design: digital lending application](../companies/navi.md#q6-low-level-design-digital-lending-application) | |

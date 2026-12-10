@@ -1,9 +1,10 @@
 # Recursion/Backtracking
 
-36 questions from 19 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+37 questions from 19 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [String permutation](../companies/unknown.md#q2-string-permutation) | |
 | 2026-11-29 | [TransUnion](../companies/transunion.md) | IIT Hyderabad | [Stack and recursion with a recursive example](../companies/transunion.md#q2-stack-and-recursion-with-a-recursive-example) | |
 | 2026-11-18 | [Cars24](../companies/cars24.md) | Unknown | [Home assignment: Flights-to-trip mapping](../companies/cars24.md#q2-home-assignment-flights-to-trip-mapping) | |
 | 2026-11-11 | [Unknown](../companies/unknown.md) | IIT Bombay | [Sync engine: queries affected by each write](../companies/unknown.md#q1-sync-engine-queries-affected-by-each-write) | |

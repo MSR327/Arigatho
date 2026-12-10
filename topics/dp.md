@@ -1,9 +1,11 @@
 # DP
 
-196 questions from 71 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+198 questions from 71 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Kadane max subarray](../companies/unknown.md#q3-kadane-max-subarray) | [LC 53](https://leetcode.com/problems/maximum-subarray/) Medium |
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Edit distance](../companies/unknown.md#q1-edit-distance) | [LC 72](https://leetcode.com/problems/edit-distance/) Medium |
 | 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay first technical round: DSA](../companies/juspay.md#q1-juspay-first-technical-round-dsa) | |
 | 2026-12-02 | [InMobi](../companies/inmobi.md) | IIIT Hyderabad | [InMobi coding rounds: DP and greedy](../companies/inmobi.md#q1-inmobi-coding-rounds-dp-and-greedy) | ≈ [LC 435](https://leetcode.com/problems/non-overlapping-intervals/) Medium |
 | 2026-12-02 | [Navi](../companies/navi.md) | Unknown | [Rod Cutting](../companies/navi.md#q2-rod-cutting) | [GfG](https://www.geeksforgeeks.org/problems/rod-cutting0840/1) |

@@ -1,9 +1,11 @@
 # Strings
 
-149 questions from 62 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+151 questions from 62 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [String permutation](../companies/unknown.md#q2-string-permutation) | |
+| 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Edit distance](../companies/unknown.md#q1-edit-distance) | [LC 72](https://leetcode.com/problems/edit-distance/) Medium |
 | 2026-12-02 | [LTM](../companies/ltm.md) | Unknown | [First non-repeating character in a string](../companies/ltm.md#q3-first-non-repeating-character-in-a-string) | [LC 387](https://leetcode.com/problems/first-unique-character-in-a-string/) Easy |
 | 2026-11-29 | [Walmart](../companies/walmart.md) | Unknown | [String manipulation coding problem](../companies/walmart.md#q4-string-manipulation-coding-problem) | |
 | 2026-11-27 | [Microsoft](../companies/microsoft.md) | Unknown | [Longest palindromic substring](../companies/microsoft.md#q1-longest-palindromic-substring) | [LC 5](https://leetcode.com/problems/longest-palindromic-substring/) Medium |
