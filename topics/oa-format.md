@@ -1,10 +1,10 @@
 # OA Format
 
-1075 questions from 193 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1075 questions from 194 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
-| 2026-12-09 | [Dassault Systemes](../companies/dassault-systemes.md) | Unknown | [Dassault interview topics](../companies/dassault-systemes.md#q1-dassault-interview-topics) | |
+| 2026-12-10 | [Wipro](../companies/wipro.md) | Unknown | [Wipro interview asks DSA](../companies/wipro.md#q1-wipro-interview-asks-dsa) | |
 | 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Birla Pivot OA format](../companies/unknown.md#q1-birla-pivot-oa-format) | |
 | 2026-12-08 | [Amazon](../companies/amazon.md) | IIT Roorkee | [Amazon SDE OA structure](../companies/amazon.md#q1-amazon-sde-oa-structure) | |
 | 2026-12-08 | [Dassault Systemes](../companies/dassault-systemes.md) | IIT Hyderabad | [Dassault Systemes interview focus](../companies/dassault-systemes.md#q1-dassault-systemes-interview-focus) | |

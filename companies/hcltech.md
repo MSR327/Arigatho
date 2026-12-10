@@ -1,13 +1,15 @@
 # HCLTech
 
-**8 questions** · 5 drives · latest 8 Dec 2026 · [← all companies](../README.md#companies)
+**9 questions** · 6 drives · latest 10 Dec 2026 · [← all companies](../README.md#companies)
 
-**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 3 · [OA Format](../topics/oa-format.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1 · [SQL](../topics/sql.md) 1 · [Software Engineering](../topics/software-engineering.md) 1 · [ML/AI](../topics/ml-ai.md) 1  
-**Seen at:** IIT BHU, NIT Patna, VNIT Nagpur
+**Asks about:** [HR & Behavioral](../topics/hr-behavioral.md) 4 · [OA Format](../topics/oa-format.md) 2 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 2 · [OOP](../topics/oop.md) 1 · [DP](../topics/dp.md) 1 · [SQL](../topics/sql.md) 1 · [Software Engineering](../topics/software-engineering.md) 1 · [ML/AI](../topics/ml-ai.md) 1  
+**Seen at:** IIT BHU, NIT Patna, NIT Surathkal, VNIT Nagpur
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-10 · NIT Surathkal · FTE · FDE · Interview](#2026-12-10--nit-surathkal--fte--fde--interview)
+  - [HCLTech FDE interview: resume and hackathon project](#q1-hcltech-fde-interview-resume-and-hackathon-project)
 - [2026-12-08 · IIT BHU · FTE · Other round](#2026-12-08--iit-bhu--fte--other-round)
   - [Railway ticket booking database design](#q1-railway-ticket-booking-database-design)
   - [RAG pipeline hackathon](#q2-rag-pipeline-hackathon)
@@ -25,6 +27,16 @@
 </details>
 
 ---
+
+## 2026-12-10 · NIT Surathkal · FTE · FDE · Interview
+
+### Q1. HCLTech FDE interview: resume and hackathon project
+
+Interview for the FDE role: just basic questions from the resume, plus the project you built in the hackathon.
+
+The specific questions were not shared.
+
+<sub>Topics: HR & Behavioral · Source: [chat, 10 Dec](../archive/inter-nit/2026-12.jsonl#L203)</sub>
 
 ## 2026-12-08 · IIT BHU · FTE · Other round
 

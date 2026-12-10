@@ -1,6 +1,6 @@
 # Eternal (Zomato)
 
-**231 questions** · 121 drives · latest 5 Dec 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**231 questions** · 121 drives · latest 10 Dec 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 88 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
@@ -385,7 +385,7 @@ Secondhand account from a friend who gave the interview:
 
 Exact wording and further details were not given.
 
-<sub>Topics: Guesstimates & Cases, HR & Behavioral · Source: [chat, 2 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L10)</sub>
+<sub>Topics: Guesstimates & Cases, HR & Behavioral · Source: [chat, 2 Dec](../archive/campus-iit-delhi-placements/2026-12.jsonl#L10) · Also asked at: IIT Delhi ×4 (last 2026-12-10)</sub>
 
 ## 2026-12-02 · IIIT · FTE · APM · Interview
 
