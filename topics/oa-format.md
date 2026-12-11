@@ -1,9 +1,10 @@
 # OA Format
 
-1075 questions from 194 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
+1076 questions from 195 companys, newest first. ≈ marks a practice problem with the same idea rather than the same problem. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
+| 2026-12-11 | [Tavant](../companies/tavant.md) | Unknown | [Tavant rounds summary by role](../companies/tavant.md#q1-tavant-rounds-summary-by-role) | |
 | 2026-12-10 | [Wipro](../companies/wipro.md) | Unknown | [Wipro interview asks DSA](../companies/wipro.md#q1-wipro-interview-asks-dsa) | |
 | 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Birla Pivot OA format](../companies/unknown.md#q1-birla-pivot-oa-format) | |
 | 2026-12-08 | [Amazon](../companies/amazon.md) | IIT Roorkee | [Amazon SDE OA structure](../companies/amazon.md#q1-amazon-sde-oa-structure) | |

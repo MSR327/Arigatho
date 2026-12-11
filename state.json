@@ -2,17 +2,17 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 37886,
+   "newest_id": 37908,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 37881,
+   "newest_id": 37906,
    "backfill_done": true
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 37877,
+   "newest_id": 37896,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -437,7 +437,7 @@
   },
   "campus-vit-vellore-placements": {
    "oldest_id": 2939,
-   "newest_id": 37801,
+   "newest_id": 37895,
    "backfill_done": true
   },
   "campus-vnit-nagpur-placements": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 37891,
+   "newest_id": 37892,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -35837,6 +35837,15 @@
   37855,
   37866,
   37878,
-  37880
+  37880,
+  37892,
+  37894,
+  37895,
+  37896,
+  37900,
+  37902,
+  37905,
+  37906,
+  37908
  ]
 }
