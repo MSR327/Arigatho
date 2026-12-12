@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3251 questions from 208 companies** · shared by students of 55 colleges · updated 11 Dec 2026, 09:14
+**3251 questions from 208 companies** · shared by students of 55 colleges · updated 12 Dec 2026, 11:20
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
@@ -47,7 +47,6 @@
 - **Wed 9 Dec:** [Unknown](companies/unknown.md#2026-12-09--unknown--fte) (6)
 - **Tue 8 Dec:** [HCLTech](companies/hcltech.md#2026-12-08--iit-bhu--fte--other-round) (2) · [Amazon](companies/amazon.md#2026-12-08--iit-roorkee--fte--sde) (1) · [Bajaj](companies/bajaj.md#2026-12-08--iit-bombay--fte--ai-engineer) (1) · [Dassault Systemes](companies/dassault-systemes.md#2026-12-08--iit-hyderabad--fte--interview) (1)
 - **Sat 5 Dec:** [Eternal (Zomato)](companies/eternal-zomato.md#2026-12-05--iit-roorkee--fte--associate-program-manager-apm) (1)
-- **Fri 4 Dec:** [Accenture](companies/accenture.md#2026-12-04--iit-patna--fte--ate--interview) (1) · [LTM](companies/ltm.md#2026-12-04--iit-roorkee--fte--interview) (1)
 
 ## Topics
 
