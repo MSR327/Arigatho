@@ -2,12 +2,12 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 37908,
+   "newest_id": 38022,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 37906,
+   "newest_id": 38010,
    "backfill_done": true
   },
   "accenture-oa": {
@@ -122,7 +122,7 @@
   },
   "campus-bits-pilani-placements": {
    "oldest_id": 2934,
-   "newest_id": 37888,
+   "newest_id": 37978,
    "backfill_done": true
   },
   "campus-bmsce-bangalore-placements": {
@@ -182,22 +182,22 @@
   },
   "campus-iit-bhu-placements": {
    "oldest_id": 2920,
-   "newest_id": 37927,
+   "newest_id": 37993,
    "backfill_done": true
   },
   "campus-iit-bhubaneswar-placements": {
    "oldest_id": 2965,
-   "newest_id": 37830,
+   "newest_id": 37996,
    "backfill_done": true
   },
   "campus-iit-bombay-placements": {
    "oldest_id": 2923,
-   "newest_id": 37837,
+   "newest_id": 38031,
    "backfill_done": true
   },
   "campus-iit-delhi-placements": {
    "oldest_id": 2925,
-   "newest_id": 37951,
+   "newest_id": 38005,
    "backfill_done": true
   },
   "campus-iit-dharwad-placements": {
@@ -207,17 +207,17 @@
   },
   "campus-iit-gandhinagar-placements": {
    "oldest_id": 2949,
-   "newest_id": 37831,
+   "newest_id": 38020,
    "backfill_done": true
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 37952,
+   "newest_id": 38008,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
    "oldest_id": 2931,
-   "newest_id": 37968,
+   "newest_id": 38027,
    "backfill_done": true
   },
   "campus-iit-indore-placements": {
@@ -227,7 +227,7 @@
   },
   "campus-iit-ism-dhanbad-placements": {
    "oldest_id": 2930,
-   "newest_id": 37956,
+   "newest_id": 37995,
    "backfill_done": true
   },
   "campus-iit-jodhpur-placements": {
@@ -237,12 +237,12 @@
   },
   "campus-iit-kanpur-placements": {
    "oldest_id": 2936,
-   "newest_id": 37853,
+   "newest_id": 38006,
    "backfill_done": true
   },
   "campus-iit-kharagpur-placements": {
    "oldest_id": 2928,
-   "newest_id": 37969,
+   "newest_id": 38007,
    "backfill_done": true
   },
   "campus-iit-madras-placements": {
@@ -252,7 +252,7 @@
   },
   "campus-iit-mandi-placements": {
    "oldest_id": 2943,
-   "newest_id": 37914,
+   "newest_id": 38001,
    "backfill_done": true
   },
   "campus-iit-patna-placements": {
@@ -262,7 +262,7 @@
   },
   "campus-iit-roorkee-placements": {
    "oldest_id": 2927,
-   "newest_id": 37833,
+   "newest_id": 38004,
    "backfill_done": true
   },
   "campus-iit-ropar-placements": {
@@ -297,12 +297,12 @@
   },
   "campus-mnit-jaipur-placements": {
    "oldest_id": 2953,
-   "newest_id": 37947,
+   "newest_id": 38023,
    "backfill_done": true
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 37950,
+   "newest_id": 38032,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -347,7 +347,7 @@
   },
   "campus-nit-kurukshetra-placements": {
    "oldest_id": 2942,
-   "newest_id": 37841,
+   "newest_id": 38015,
    "backfill_done": true
   },
   "campus-nit-patna-placements": {
@@ -362,7 +362,7 @@
   },
   "campus-nit-rourkela-placements": {
    "oldest_id": 2926,
-   "newest_id": 37932,
+   "newest_id": 38013,
    "backfill_done": true
   },
   "campus-nit-silchar-placements": {
@@ -377,17 +377,17 @@
   },
   "campus-nit-surathkal-placements": {
    "oldest_id": 2951,
-   "newest_id": 37970,
+   "newest_id": 38026,
    "backfill_done": true
   },
   "campus-nit-trichy-placements": {
    "oldest_id": 2941,
-   "newest_id": 37846,
+   "newest_id": 38021,
    "backfill_done": true
   },
   "campus-nit-warangal-placements": {
    "oldest_id": 2932,
-   "newest_id": 37880,
+   "newest_id": 38014,
    "backfill_done": true
   },
   "campus-nsut-delhi-placements": {
@@ -437,7 +437,7 @@
   },
   "campus-vit-vellore-placements": {
    "oldest_id": 2939,
-   "newest_id": 37895,
+   "newest_id": 37984,
    "backfill_done": true
   },
   "campus-vnit-nagpur-placements": {
@@ -527,7 +527,7 @@
   },
   "google-step-intern": {
    "oldest_id": 496,
-   "newest_id": 29084,
+   "newest_id": 37967,
    "backfill_done": true
   },
   "gullak-money-oa": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 37892,
+   "newest_id": 38028,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -617,7 +617,7 @@
   },
   "juspay-oa": {
    "oldest_id": 1579,
-   "newest_id": 37536,
+   "newest_id": 38016,
    "backfill_done": true
   },
   "kanini-oa": {
@@ -667,7 +667,7 @@
   },
   "microsoft-oa": {
    "oldest_id": 1624,
-   "newest_id": 37557,
+   "newest_id": 38040,
    "backfill_done": true
   },
   "morgan-stanley-oa": {
@@ -922,7 +922,7 @@
   },
   "zomato-sde-1": {
    "oldest_id": 501,
-   "newest_id": 36875,
+   "newest_id": 38025,
    "backfill_done": true
   },
   "zscaler-oa": {
@@ -977,7 +977,7 @@
   },
   "iqvia-oa": {
    "oldest_id": 34270,
-   "newest_id": 36287,
+   "newest_id": 37920,
    "backfill_done": true
   },
   "kotak-mahindra-oa": {
@@ -35874,6 +35874,8 @@
   37968,
   37969,
   37970,
-  38024
+  38024,
+  37923,
+  37967
  ]
 }
