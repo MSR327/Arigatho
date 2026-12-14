@@ -182,7 +182,7 @@
   },
   "campus-iit-bhu-placements": {
    "oldest_id": 2920,
-   "newest_id": 37993,
+   "newest_id": 38052,
    "backfill_done": true
   },
   "campus-iit-bhubaneswar-placements": {
@@ -192,7 +192,7 @@
   },
   "campus-iit-bombay-placements": {
    "oldest_id": 2923,
-   "newest_id": 38031,
+   "newest_id": 38059,
    "backfill_done": true
   },
   "campus-iit-delhi-placements": {
@@ -212,7 +212,7 @@
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 38008,
+   "newest_id": 38065,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38032,
+   "newest_id": 38068,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -317,7 +317,7 @@
   },
   "campus-nit-calicut-placements": {
    "oldest_id": 2956,
-   "newest_id": 37909,
+   "newest_id": 38046,
    "backfill_done": true
   },
   "campus-nit-delhi-placements": {
@@ -347,7 +347,7 @@
   },
   "campus-nit-kurukshetra-placements": {
    "oldest_id": 2942,
-   "newest_id": 38015,
+   "newest_id": 38058,
    "backfill_done": true
   },
   "campus-nit-patna-placements": {
