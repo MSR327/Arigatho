@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38068,
+   "newest_id": 38090,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -35877,6 +35877,7 @@
   38024,
   37923,
   37967,
-  38076
+  38076,
+  38090
  ]
 }
