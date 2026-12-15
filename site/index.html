@@ -101,6 +101,14 @@
   footer { margin-top: 56px; padding-bottom: 36px; }
   @media (max-width: 560px) { .tags { display: none; } h1 { font-size: 26px; } .brand { font-size: 19px; } }
 </style>
+<!-- Google Analytics 4. Page views are sent by track() below, since routes live in the URL hash. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FNXL399FZG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "G-FNXL399FZG", {send_page_view: false});
+</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -144,6 +152,7 @@ Promise.all([
   }
   loadInterviews(iv.experiences);
   render();
+  track();
 }).catch(() => { main.innerHTML = '<p class="meta" style="margin-top:26px">Could not load the questions. Refresh to try again.</p>'; });
 
 function interviewCo(name) {
@@ -324,8 +333,22 @@ function fill(d) {
   body.innerHTML = text + (extra.length ? `<p class="meta">${extra.join(" · ")}</p>` : "");
 }
 
-window.addEventListener("hashchange", () => { q.value = ""; render(); });
-q.addEventListener("input", render);
+// One GA page view per page, not per render: render() also runs on every keystroke in the search box.
+// The route is sent as a path (#/c/amazon-oa -> /Arigatho/c/amazon-oa) so each page is its own row in GA.
+function track() {
+  const base = location.pathname.endsWith("/") ? location.pathname : location.pathname + "/";
+  const route = location.hash.replace(/^#\/?/, "");
+  gtag("event", "page_view", {page_location: location.origin + base + route, page_title: document.title});
+}
+let searchTimer;
+function trackSearch() {  // what people search for, once they stop typing
+  clearTimeout(searchTimer);
+  const term = q.value.trim();
+  if (term.length >= 2) searchTimer = setTimeout(() => gtag("event", "search", {search_term: term}), 1500);
+}
+
+window.addEventListener("hashchange", () => { q.value = ""; render(); track(); });
+q.addEventListener("input", () => { render(); trackSearch(); });
 main.addEventListener("click", e => {  // a result for the page already in the address bar: no hashchange fires
   const a = e.target.closest('a[href^="#/"]');
   if (a && a.getAttribute("href") === location.hash) { q.value = ""; render(); }

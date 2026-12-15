@@ -1,7 +1,7 @@
 import pytest
 
 from oa.common import append_jsonl, read_jsonl
-from oa.sort import (ClaudeError, UsageLimit, apply_duplicates, build_batch_prompt, dedupe, dedupe_pending,
+from oa.sort import (LLMError, UsageLimit, apply_duplicates, build_batch_prompt, dedupe, dedupe_pending,
                      format_message, is_sortable, normalize_rows, sort_pending, to_questions)
 from oa.store import Archive
 
@@ -74,7 +74,7 @@ def test_sort_pending_batches_retries_and_skips(tmp_path):
         if "[1]" in prompt:
             return {"shares": [share(company="Amazon", source_ids=[1])]}
         if len(calls) == 2:
-            raise ClaudeError("flaky")
+            raise LLMError("flaky")
         return {"shares": []}
 
     qpath = tmp_path / "q.jsonl"
@@ -295,64 +295,132 @@ def test_dedupe_pending_ignores_rows_without_flag(tmp_path):
     assert calls == [] and all("deduped" not in r for r in read_jsonl(p))
 
 
-def test_run_claude_reads_usage_and_keeps_a_reserve(monkeypatch):
+def test_run_gemini_sends_schema_and_inline_attachments(tmp_path, monkeypatch):
     import json as _json
-    import subprocess as _sp
     import oa.sort as sort_mod
 
-    def fake_run(cmd, **kw):
-        assert "--model" in cmd and "stream-json" in cmd
-        events = [{"type": "system", "subtype": "init"},
-                  {"type": "rate_limit_event", "rate_limit_info": {"unifiedWindows": {
-                      "five_hour": {"utilization": 0.93}}}},
-                  {"type": "result", "subtype": "success", "is_error": False, "structured_output": {"x": 1}}]
-        return _sp.CompletedProcess(cmd, 0, "\n".join(_json.dumps(e) for e in events), "")
+    img = tmp_path / "shot.png"
+    img.write_bytes(b"\x89PNG\r\n\x1a\nfake")
+    seen = {}
 
-    monkeypatch.setattr(sort_mod.subprocess, "run", fake_run)
-    monkeypatch.setitem(sort_mod.USAGE, "five_hour", None)
-    assert sort_mod.run_claude("p", {}, model="haiku") == {"x": 1}  # usage unknown: runs
-    assert sort_mod.USAGE["five_hour"] == 0.93
-    with pytest.raises(UsageLimit, match="10% of the 5-hour limit free"):
-        sort_mod.run_claude("p", {}, model="haiku")  # 93% used: no new call
+    class FakeResp:
+        def __init__(self, payload):
+            self.payload = payload
+
+        def read(self):
+            return _json.dumps(self.payload).encode()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def fake_urlopen(req, timeout=0):
+        seen["url"] = req.full_url
+        seen["headers"] = dict(req.header_items())
+        seen["body"] = _json.loads(req.data.decode())
+        return FakeResp({"candidates": [{"content": {"parts": [{"text": '{"shares": []}'}]}}]})
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test-secret-key")
+    monkeypatch.setattr(sort_mod, "_LAST_CALL", [0.0])
+    out = sort_mod.run_gemini(
+        "hello", {"type": "object"}, model="gemini-3.5-flash-lite",
+        files=[("for [1]", img, "image/png")], urlopen=fake_urlopen, sleep=lambda s: None,
+    )
+    assert out == {"shares": []}
+    assert seen["url"].endswith("/models/gemini-3.5-flash-lite:generateContent")
+    assert seen["headers"]["X-goog-api-key"] == "test-secret-key"
+    parts = seen["body"]["contents"][0]["parts"]
+    assert parts[0] == {"text": "hello"}
+    assert parts[1] == {"text": "Attachment for [1]:"}
+    assert parts[2]["inlineData"]["mimeType"] == "image/png"
+    assert seen["body"]["generationConfig"]["responseJsonSchema"] == {"type": "object"}
 
 
-def test_run_claude_stops_before_a_call_would_cross_the_reserve(monkeypatch):
+def test_run_gemini_retries_transient_429_then_raises_on_daily_quota(monkeypatch):
+    import io
     import json as _json
-    import subprocess as _sp
+    import urllib.error as _ue
     import oa.sort as sort_mod
 
-    reported = iter([0.80, 0.84, 0.87])
+    slept = []
+    responses = iter([
+        _ue.HTTPError("https://x", 429, "Too Many Requests", {}, io.BytesIO(_json.dumps({
+            "error": {"message": "Rate limit", "details": [{"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "10s"}]}
+        }).encode())),
+        None,
+    ])
 
-    def fake_run(cmd, **kw):
-        events = [{"type": "rate_limit_event", "rate_limit_info": {"unifiedWindows": {
-                      "five_hour": {"utilization": next(reported)}}}},
-                  {"type": "result", "subtype": "success", "is_error": False, "structured_output": {}}]
-        return _sp.CompletedProcess(cmd, 0, "\n".join(_json.dumps(e) for e in events), "")
+    class FakeResp:
+        def read(self):
+            return b'{"candidates": [{"content": {"parts": [{"text": "{\\"ok\\": 1}"}]}}]}'
 
-    monkeypatch.setattr(sort_mod.subprocess, "run", fake_run)
-    monkeypatch.setitem(sort_mod.USAGE, "five_hour", None)
-    monkeypatch.setitem(sort_mod.USAGE, "step", 0.0)
-    sort_mod.run_claude("p", {})  # -> 80%
-    sort_mod.run_claude("p", {})  # -> 84%: calls cost about 4%
-    sort_mod.run_claude("p", {})  # 84 + 4 < 90: runs, -> 87%
-    with pytest.raises(UsageLimit):
-        sort_mod.run_claude("p", {})  # 87 + 4 would pass 90: stop at 87, not 91
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def fake_urlopen(req, timeout=0):
+        nxt = next(responses)
+        if isinstance(nxt, Exception):
+            raise nxt
+        return FakeResp()
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test-secret-key")
+    monkeypatch.setattr(sort_mod, "_LAST_CALL", [0.0])
+    assert sort_mod.run_gemini("p", {}, urlopen=fake_urlopen, sleep=slept.append) == {"ok": 1}
+    assert slept == [12.0]
+
+    def daily_limit(req, timeout=0):
+        raise _ue.HTTPError("https://x", 429, "Too Many Requests", {}, io.BytesIO(_json.dumps({
+            "error": {"message": "Quota exceeded for quota metric 'RequestsPerDay'", "details": []}
+        }).encode()))
+
+    monkeypatch.setitem(sort_mod.RATE_LIMIT, "resets_at", None)
+    with pytest.raises(UsageLimit, match="RequestsPerDay"):
+        sort_mod.run_gemini("p", {}, urlopen=daily_limit, sleep=lambda s: None)
+    assert sort_mod.RATE_LIMIT["resets_at"] is not None
 
 
-def test_run_claude_records_resets_at(monkeypatch):
-    import json as _json
-    import subprocess as _sp
+def test_run_gemini_raises_llm_error_on_bad_http_or_missing_key(monkeypatch):
+    import io
+    import urllib.error as _ue
     import oa.sort as sort_mod
 
-    events = [{"type": "rate_limit_event", "rate_limit_info": {"unifiedWindows": {
-                  "five_hour": {"utilization": 0.71, "resetsAt": 1793234400}}}},
-              {"type": "result", "subtype": "success", "is_error": False, "structured_output": {}}]
-    monkeypatch.setattr(sort_mod.subprocess, "run", lambda cmd, **kw: _sp.CompletedProcess(
-        cmd, 0, "\n".join(_json.dumps(e) for e in events), ""))
-    monkeypatch.setitem(sort_mod.USAGE, "five_hour", None)
-    monkeypatch.setitem(sort_mod.USAGE, "resets_at", None)
-    sort_mod.run_claude("p", {})
-    assert sort_mod.USAGE["resets_at"] == 1793234400
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr(sort_mod, "load_gemini_key", lambda: None)
+    with pytest.raises(LLMError, match="GEMINI_API_KEY"):
+        sort_mod.run_gemini("p", {}, urlopen=lambda *a, **kw: None)
+
+    monkeypatch.setattr(sort_mod, "load_gemini_key", lambda: "k")
+    monkeypatch.setattr(sort_mod, "_LAST_CALL", [0.0])
+
+    def bad_req(req, timeout=0):
+        raise _ue.HTTPError("https://x", 400, "Bad Request", {}, io.BytesIO(b"bad schema"))
+
+    with pytest.raises(LLMError, match="Gemini HTTP 400"):
+        sort_mod.run_gemini("p", {}, urlopen=bad_req, sleep=lambda s: None)
+
+
+def test_sort_pending_passes_attachments_to_gemini_runner(tmp_path, monkeypatch):
+    import oa.sort as sort_mod
+    att_file = tmp_path / "archive" / "files" / "1-shot.png"
+    att_file.parent.mkdir(parents=True)
+    att_file.write_bytes(b"png")
+    monkeypatch.setattr(sort_mod, "ROOT", tmp_path)
+    a = Archive(tmp_path / "archive")
+    a.add([rec(1, "Amazon OA", att={"name": "shot.png", "mime": "image/png", "size": 3, "is_image": True})])
+    seen = []
+
+    def runner(prompt, schema, files=()):
+        seen.append(files)
+        return {"shares": []}
+
+    sort_pending(a, {"groups": {}, "sorted_ids": []}, runner=runner, questions_path=tmp_path / "q.jsonl")
+    assert len(seen) == 1 and len(seen[0]) == 1
+    assert seen[0][0][1] == att_file and seen[0][0][2] == "image/png"
 
 
 def test_main_writes_and_clears_resume_at(monkeypatch):
@@ -368,7 +436,7 @@ def test_main_writes_and_clears_resume_at(monkeypatch):
     monkeypatch.setattr(sort_mod, "dedupe_pending", lambda: None)
     monkeypatch.setattr(sort_mod, "read_jsonl", lambda p: [])
     monkeypatch.setattr(sort_mod, "notify", lambda m: None)
-    monkeypatch.setitem(sort_mod.USAGE, "resets_at", 1793234400)
+    monkeypatch.setitem(sort_mod.RATE_LIMIT, "resets_at", 1793234400)
     marker = sort_mod.LOGS / "resume_at"
 
     monkeypatch.setattr(sort_mod, "sort_pending", limited)

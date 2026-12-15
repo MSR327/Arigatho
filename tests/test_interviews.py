@@ -193,7 +193,7 @@ def test_update_stops_at_the_usage_limit_and_keeps_earlier_results(tmp_path):
 
 
 def test_update_asks_the_resume_job_to_continue_after_the_limit_resets(tmp_path, monkeypatch):
-    monkeypatch.setitem(sort.USAGE, "resets_at", 1000)
+    monkeypatch.setitem(sort.RATE_LIMIT, "resets_at", 1000)
     xml = feed(("Placement at Acme", SWG))
 
     def runner(p, s, model=None):

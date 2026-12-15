@@ -1,6 +1,6 @@
 # Eternal (Zomato)
 
-**231 questions** · 121 drives · latest 10 Dec 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**231 questions** · 121 drives · latest 13 Dec 2026 · [60 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 88 · [SQL](../topics/sql.md) 30 · [DP](../topics/dp.md) 24 · [Arrays](../topics/arrays.md) 20 · [Guesstimates & Cases](../topics/guesstimates-cases.md) 20 · [Aptitude](../topics/aptitude.md) 19 · [Graphs](../topics/graphs.md) 18 · [Greedy](../topics/greedy.md) 14 · +23 more  
 **Seen at:** Delhi Technological University, IIIT, IIIT Hyderabad, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati +16 more
@@ -753,7 +753,7 @@ Mostly resume-based shortlist, then aptitude or GD based round, then a case-base
 
 Eternal APM OA is MCQ-based: 30 questions in 1 hour. Excel files (e.g. a WestEnd Theatre assignment dataset) are given and some questions are based on them; you can compute answers in Excel. Remaining questions are sales/marketing reasoning, e.g. "sales decreased from 2022 to 2021, what might be the reason?", where you pick the obvious option. Basic marketing knowledge is enough. Exact questions were not shared.
 
-<sub>Topics: OA Format, Guesstimates & Cases · Source: [Dataset - WestEnd Theatre assignment (1).xlsx](../archive/files/26916-Dataset_-_WestEnd_Theatre_assignment_1_.xlsx), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L129), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L130), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L131), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L132), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L133) · Also asked at: IIT Indore ×5 (last 2026-11-13)</sub>
+<sub>Topics: OA Format, Guesstimates & Cases · Source: [Dataset - WestEnd Theatre assignment (1).xlsx](../archive/files/26916-Dataset_-_WestEnd_Theatre_assignment_1_.xlsx), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L129), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L130), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L131), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L132), [chat, 12 Nov](../archive/eternal-oa/2026-11.jsonl#L133) · Also asked at: IIT Indore ×5 (last 2026-11-13), IIT Bombay (2026-12-13)</sub>
 
 ## 2026-11-12 · IIT Indore · FTE · APM
 

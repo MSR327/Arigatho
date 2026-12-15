@@ -4,7 +4,8 @@ online-assessment (OA) questions from companies' hiring tests.
 Below are chat messages. Each starts with `[id] date college-tag` of the poster (e.g. IITD =
 IIT Delhi, NITR = NIT Rourkela, KGP/IITKGP = IIT Kharagpur). A message may be a reply (the
 replied-to text is shown), and may have an attachment path. Attachments are screenshots or
-PDFs of OA questions: open them with the Read tool and transcribe the questions.
+PDFs of OA questions: any attached images or PDFs for messages in this batch are included
+directly with this prompt (labelled by message id) — read them and transcribe the questions.
 
 Messages are listed under the OAHelper group they were posted in: a "── Posted in: ... ──" line starts each group and says what kind of group it is (a company's OA group fixes the company, a campus group the college, unless a message says otherwise).
 

@@ -1,21 +1,31 @@
-"""Stage 2: have Claude Code turn archived messages into structured OA questions."""
+"""Stage 2: have Gemini turn archived messages into structured OA questions."""
 
 import argparse
+import base64
+import http.client
+import inspect
 import json
 import re
-import subprocess
 import sys
+import time
+import urllib.error
+import urllib.request
 from collections import Counter
 from datetime import date, datetime
 
 from oa import leetcode, sites as practice_sites
-from oa.common import (ARCHIVE, BATCH_SIZE, COLLEGE_ALIASES, COMPANY_ALIASES, LOGS, MODELS, PROMPTS,
-                       QUESTIONS, RESERVE_FROM, ROOT, STATE, TOPIC_GROUPS, TOPICS, append_jsonl, canonical,
-                       load_groups, log, notify, read_jsonl, short_error, skip_group)
+from oa.common import (ARCHIVE, BATCH_SIZE, COLLEGE_ALIASES, COMPANY_ALIASES, GEMINI_REQUEST_GAP,
+                       LOGS, MODELS, PROMPTS, QUESTIONS, ROOT, STATE, TOPIC_GROUPS, TOPICS,
+                       append_jsonl, canonical, load_gemini_key, load_groups, log, notify,
+                       read_jsonl, short_error, skip_group)
 from oa.store import Archive, attachment_relpath, load_state, save_state
 
 REV = 2  # rows sorted or enriched with the v2 topic list and LeetCode matching
-ENRICH_BATCH = 30  # questions per claude -p call when re-tagging existing questions
+ENRICH_BATCH = 30  # questions per Gemini call when re-tagging existing questions
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+INLINE_LIMIT = 10_000_000  # switch attachments to Gemini Files API above 10 MB per request
+GEMINI_MEDIA_MIMES = {"image/png", "image/jpeg", "image/webp", "image/gif", "application/pdf"}
+GEMINI_TEXT_MIMES = {"text/plain", "text/csv", "text/markdown"}
 
 LEETCODE_SCHEMA = {"anyOf": [
     {"type": "null"},
@@ -64,11 +74,11 @@ GROUP_COMPANIES = [
 ]
 
 
-class ClaudeError(Exception):
+class LLMError(Exception):
     pass
 
 
-class UsageLimit(ClaudeError):
+class UsageLimit(LLMError):
     pass
 
 
@@ -85,7 +95,7 @@ def format_message(rec):
 
 
 def group_context(slug, groups):
-    """One line telling Claude where these messages were posted."""
+    """One line telling the model where these messages were posted."""
     g = groups.get(slug)
     if not g:
         return "These messages come from an OAHelper placement group chat."
@@ -123,47 +133,140 @@ def build_batch_prompt(batch, companies, groups=None):
     )
 
 
-# latest share (0-1) of the 5-hour window used, as claude reports it, and the biggest rise seen
-# between two calls: a call is only started if one more such rise still stays under the reserve
-USAGE = {"five_hour": None, "resets_at": None, "step": 0.0}
+# Populated on rate-limit stops so schedule_resume knows when resume.sh should retry.
+RATE_LIMIT = {"resets_at": None}
+_LAST_CALL = [0.0]
 
 
-def run_claude(prompt, schema, model=None):
-    used = USAGE["five_hour"]
-    if used is not None and used + USAGE["step"] >= RESERVE_FROM:
-        raise UsageLimit(f"keeping the last {1 - RESERVE_FROM:.0%} of the 5-hour limit free "
-                         f"({used:.0%} used)")
-    # Without the user's own Claude Code setup (connectors, skills, plugins, output style): it is
-    # not needed here and more than doubled every call's fixed cost (27.7k -> 12.4k tokens).
-    cmd = ["claude", "-p", prompt, "--output-format", "stream-json", "--verbose",
-           "--no-session-persistence", *(["--model", model] if model else []),
-           "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project",
-           "--allowedTools", "Read", "--json-schema", json.dumps(schema)]
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=1200)
-    out = None
-    for line in r.stdout.splitlines():
-        try:
-            event = json.loads(line)
-        except ValueError:
+def _upload_gemini_file(path, mime, key, urlopen):
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/upload/v1beta/files",
+        data=path.read_bytes(),
+        headers={
+            "x-goog-api-key": key,
+            "X-Goog-Upload-Protocol": "raw",
+            "X-Goog-Upload-Command": "upload, finalize",
+            "Content-Type": mime,
+            "X-Goog-Upload-Header-Content-Length": str(path.stat().st_size),
+            "X-Goog-Upload-Header-Content-Type": mime,
+        },
+        method="POST",
+    )
+    with urlopen(req, timeout=120) as resp:
+        meta = json.loads(resp.read().decode())
+    return meta["file"]["uri"]
+
+
+def _build_parts(prompt, files, key, urlopen):
+    parts = [{"text": prompt}]
+    inline_bytes = 0
+    for label, path, mime in files or ():
+        if not path.exists():
             continue
-        if event.get("type") == "rate_limit_event":
-            window = (event.get("rate_limit_info") or {}).get("unifiedWindows", {}).get("five_hour", {})
-            if "utilization" in window:
-                if used is not None:
-                    USAGE["step"] = max(USAGE["step"], window["utilization"] - used)
-                USAGE["five_hour"] = window["utilization"]
-            if window.get("resetsAt"):
-                USAGE["resets_at"] = window["resetsAt"]  # epoch seconds
-        elif event.get("type") == "result":
-            out = event
-    if out is None:
-        msg = (r.stdout + r.stderr)[-500:]
-        raise (UsageLimit if re.search(r"limit", msg, re.I) else ClaudeError)(msg)
-    if out.get("is_error") or out.get("structured_output") is None:
-        msg = str(out.get("result") or out.get("subtype"))[:500]
-        raise (UsageLimit if re.search(r"usage limit|session limit|rate limit|limit reached|hit your .*limit", msg, re.I)
-               else ClaudeError)(msg)
-    return out["structured_output"]
+        if mime in GEMINI_TEXT_MIMES or path.suffix.lower() in {".csv", ".txt", ".md"}:
+            text = path.read_text(errors="replace")[:50_000]
+            parts.append({"text": f"Attachment {label}:\n{text}"})
+        elif mime in GEMINI_MEDIA_MIMES:
+            size = path.stat().st_size
+            parts.append({"text": f"Attachment {label}:"})
+            if inline_bytes + size <= INLINE_LIMIT:
+                inline_bytes += size
+                b64 = base64.b64encode(path.read_bytes()).decode("ascii")
+                parts.append({"inlineData": {"mimeType": mime, "data": b64}})
+            else:
+                uri = _upload_gemini_file(path, mime, key, urlopen)
+                parts.append({"fileData": {"mimeType": mime, "fileUri": uri}})
+        else:
+            parts.append({"text": f"Attachment {label} ({mime}): binary file not readable inline."})
+    return parts
+
+
+def _parse_rate_limit(body_text):
+    """Return (message, is_daily, retry_seconds) from a Gemini 429 JSON error body."""
+    msg, is_daily, delay = body_text[:400], False, None
+    try:
+        err = json.loads(body_text).get("error", {})
+        msg = err.get("message") or msg
+        for d in err.get("details") or []:
+            dtype = d.get("@type", "")
+            if "RetryInfo" in dtype and d.get("retryDelay"):
+                m = re.match(r"([\d.]+)s", str(d["retryDelay"]))
+                if m:
+                    delay = float(m.group(1))
+            if "QuotaFailure" in dtype:
+                for v in d.get("violations") or []:
+                    if re.search(r"day|daily", str(v.get("quotaId", "")) + str(v.get("quotaMetric", "")), re.I):
+                        is_daily = True
+    except ValueError:
+        pass
+    if re.search(r"per day|daily", msg, re.I):
+        is_daily = True
+    return msg[:400], is_daily, delay
+
+
+def _extract_json(resp_data):
+    candidates = resp_data.get("candidates") or []
+    if not candidates:
+        block = (resp_data.get("promptFeedback") or {}).get("blockReason")
+        raise LLMError(f"empty Gemini response (blockReason={block})")
+    parts = (candidates[0].get("content") or {}).get("parts") or []
+    raw = "".join(p.get("text", "") for p in parts).strip()
+    if raw.startswith("```"):
+        raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.S).strip()
+    try:
+        return json.loads(raw)
+    except ValueError as e:
+        raise LLMError(f"invalid JSON from Gemini: {e}: {raw[:200]}") from e
+
+
+def run_gemini(prompt, schema, model=None, files=None, urlopen=None, sleep=time.sleep):
+    key = load_gemini_key()
+    if not key:
+        raise LLMError("missing GEMINI_API_KEY (set env var or Keychain 'oa-tracker-gemini')")
+    model = model or MODELS["sort"]
+    urlopen = urlopen or urllib.request.urlopen
+    parts = _build_parts(prompt, files, key, urlopen)
+    url = f"{GEMINI_BASE}/models/{model}:generateContent"
+    payload = json.dumps({
+        "contents": [{"parts": parts}],
+        "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": schema},
+    }).encode("utf-8")
+
+    for attempt in range(1, 4):
+        elapsed = time.monotonic() - _LAST_CALL[0]
+        if _LAST_CALL[0] and elapsed < GEMINI_REQUEST_GAP:
+            sleep(GEMINI_REQUEST_GAP - elapsed)
+        req = urllib.request.Request(
+            url, data=payload,
+            headers={"Content-Type": "application/json", "x-goog-api-key": key},
+            method="POST",
+        )
+        try:
+            _LAST_CALL[0] = time.monotonic()
+            with urlopen(req, timeout=180) as resp:
+                return _extract_json(json.loads(resp.read().decode("utf-8")))
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="replace")
+            if e.code == 429:
+                msg, is_daily, delay = _parse_rate_limit(body)
+                if not is_daily and attempt < 3:
+                    wait = min((delay or 15.0) + 2.0, 65.0)
+                    log(f"Gemini rate limit (attempt {attempt}), retrying in {wait:.0f}s")
+                    sleep(wait)
+                    _LAST_CALL[0] = 0.0
+                    continue
+                RATE_LIMIT["resets_at"] = int(time.time()) + (3600 if is_daily else max(int(delay or 0) + 60, 300))
+                raise UsageLimit(msg) from e
+            if e.code in (500, 502, 503, 504) and attempt < 3:
+                sleep(5 * attempt)
+                continue
+            raise LLMError(f"Gemini HTTP {e.code}: {body[:300]}") from e
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError) as e:
+            if attempt < 3:
+                sleep(5 * attempt)
+                continue
+            raise LLMError(f"Gemini network error: {e}") from e
+    raise LLMError("Gemini call failed after retries")
 
 
 def to_questions(shares, batch_ids, problems=None):
@@ -204,9 +307,16 @@ def known_companies(rows):
     return sorted(seen)
 
 
+def _call_runner(runner, prompt, schema, files=()):
+    if files and "files" in inspect.signature(runner).parameters:
+        return runner(prompt, schema, files=files)
+    return runner(prompt, schema)
+
+
 def sort_pending(archive, state, runner=None, batch_size=BATCH_SIZE, limit=None,
                  save=lambda: None, questions_path=QUESTIONS, problems=None):
-    runner = runner or (lambda prompt, schema: run_claude(prompt, schema, model=MODELS["sort"]))
+    runner = runner or (lambda prompt, schema, files=(): run_gemini(
+        prompt, schema, model=MODELS["sort"], files=files))
     done = set(state["sorted_ids"])
     pending = [r for r in archive.all() if r["id"] not in done]
     if limit is not None:
@@ -225,14 +335,16 @@ def sort_pending(archive, state, runner=None, batch_size=BATCH_SIZE, limit=None,
     for batch in batches:
         ids = {r["id"] for r in batch}
         prompt = build_batch_prompt(batch, known_companies(existing + new_rows), groups)
+        files = [(f"for [{r['id']}] ({rel})", ROOT / rel, r["attachment"]["mime"])
+                 for r in batch if (rel := attachment_relpath(r)) and r.get("attachment")]
         rows = None
         for attempt in (1, 2):
             try:
-                rows = to_questions(runner(prompt, SORT_SCHEMA)["shares"], ids, problems)
+                rows = to_questions(_call_runner(runner, prompt, SORT_SCHEMA, files)["shares"], ids, problems)
                 break
             except UsageLimit:
                 raise
-            except (ClaudeError, ValueError, KeyError, TypeError) as e:
+            except (LLMError, ValueError, KeyError, TypeError) as e:
                 log(f"batch {min(ids)}-{max(ids)} attempt {attempt} failed: {short_error(e)}")
         if rows is None:
             append_jsonl(LOGS / "failed_batches.jsonl", [{"ids": sorted(ids)}])
@@ -241,9 +353,7 @@ def sort_pending(archive, state, runner=None, batch_size=BATCH_SIZE, limit=None,
         state["sorted_ids"] += sorted(ids)
         save()
         new_rows += rows
-        used = USAGE["five_hour"]
-        log(f"batch {min(ids)}-{max(ids)}: {len(rows)} questions"
-            + (f" ({used:.0%} of the 5-hour limit used)" if used is not None else ""))
+        log(f"batch {min(ids)}-{max(ids)}: {len(rows)} questions")
     return new_rows
 
 
@@ -269,7 +379,7 @@ def normalize_rows(rows):
     return rows
 
 
-def dedupe(new_rows, all_rows, runner=run_claude, failed=None):
+def dedupe(new_rows, all_rows, runner=run_gemini, failed=None):
     new_ids = {r["qid"] for r in new_rows}
     order = {r["qid"]: i for i, r in enumerate(all_rows)}  # only point at earlier rows: no cycles
     dupes = {}
@@ -286,7 +396,7 @@ def dedupe(new_rows, all_rows, runner=run_claude, failed=None):
             matches = runner(prompt, DEDUPE_SCHEMA)["matches"]
         except UsageLimit:
             raise
-        except (ClaudeError, KeyError, TypeError) as e:
+        except (LLMError, KeyError, TypeError) as e:
             log(f"dedupe {company} failed: {short_error(e)}")
             if failed is not None:
                 failed.append(company)
@@ -302,7 +412,7 @@ def dedupe(new_rows, all_rows, runner=run_claude, failed=None):
 def dedupe_pending(path=QUESTIONS, runner=None, chunk=60):
     """Check rows not yet checked for reposts (deduped is False), company by company in chunks.
     Saves progress when stopped by the usage limit; rows whose check failed stay unchecked."""
-    runner = runner or (lambda prompt, schema: run_claude(prompt, schema, model=MODELS["dedupe"]))
+    runner = runner or (lambda prompt, schema: run_gemini(prompt, schema, model=MODELS["dedupe"]))
     rows = read_jsonl(path)
     pending = [r for r in rows if r.get("deduped") is False]
     matches, checked = {}, 0
@@ -367,7 +477,7 @@ def build_enrich_prompt(rows):
 def enrich(path=QUESTIONS, runner=None, problems=None, batch_size=ENRICH_BATCH, limit=None):
     """Re-tag existing questions with the current topic list and LeetCode matches. Saves after
     every batch and skips rows already done, so it can stop (usage limit) and resume."""
-    runner = runner or (lambda prompt, schema: run_claude(prompt, schema, model=MODELS["enrich"]))
+    runner = runner or (lambda prompt, schema: run_gemini(prompt, schema, model=MODELS["enrich"]))
     rows = normalize_rows(read_jsonl(path))  # also applies newer name aliases
     todo = [r for r in rows if not r["duplicate_of"] and r.get("rev", 1) < REV]
     if limit is not None:
@@ -381,7 +491,7 @@ def enrich(path=QUESTIONS, runner=None, problems=None, batch_size=ENRICH_BATCH, 
             items = runner(build_enrich_prompt(batch), ENRICH_SCHEMA)["items"]
         except UsageLimit:
             raise
-        except (ClaudeError, KeyError, TypeError) as e:
+        except (LLMError, KeyError, TypeError) as e:
             log(f"enrich batch {i // batch_size + 1} failed: {short_error(e)}")
             continue
         for it in items:
@@ -398,7 +508,7 @@ def enrich(path=QUESTIONS, runner=None, problems=None, batch_size=ENRICH_BATCH, 
     return done
 
 
-NEAREST_BATCH = 25  # questions per claude -p call when finding practice problems
+NEAREST_BATCH = 25  # questions per Gemini call when finding practice problems
 CODING = set(TOPIC_GROUPS["DSA"]) | {"SQL"}  # topics whose questions get a practice problem
 
 NEAREST_SCHEMA = {
@@ -427,7 +537,7 @@ def nearest_pending(path=QUESTIONS, runner=None, sites=None, batch_size=NEAREST_
     """Give each coding question without a LeetCode match the nearest problem on a practice site.
     A row gets "nearest": the problem (checked on the site), or None when there is none, so each
     question is asked about once. Saves after every batch, so a usage-limit stop resumes here."""
-    runner = runner or (lambda prompt, schema: run_claude(prompt, schema, model=MODELS["nearest"]))
+    runner = runner or (lambda prompt, schema: run_gemini(prompt, schema, model=MODELS["nearest"]))
     rows = read_jsonl(path)
     todo = [r for r in rows if "nearest" not in r and not r["duplicate_of"] and r["role"] != "intern"
             and not r.get("leetcode") and set(r["topics"]) & CODING]
@@ -443,7 +553,7 @@ def nearest_pending(path=QUESTIONS, runner=None, sites=None, batch_size=NEAREST_
             items = runner(build_nearest_prompt(batch), NEAREST_SCHEMA)["items"]
         except UsageLimit:
             raise
-        except (ClaudeError, KeyError, TypeError) as e:
+        except (LLMError, KeyError, TypeError) as e:
             log(f"nearest batch {i // batch_size + 1} failed: {short_error(e)}")
             continue
         picks = {it.get("qid"): it.get("problem") for it in items}
@@ -463,12 +573,12 @@ def nearest_pending(path=QUESTIONS, runner=None, sites=None, batch_size=NEAREST_
 
 
 def schedule_resume(stopped):
-    """After a usage-limit stop, ask resume.sh to rerun just after the window resets."""
+    """After a rate-limit stop, ask resume.sh to rerun once the quota window resets."""
     marker = LOGS / "resume_at"
     if not stopped:
         marker.unlink(missing_ok=True)
-    elif USAGE["resets_at"]:
-        at = int(USAGE["resets_at"]) + 300
+    elif RATE_LIMIT["resets_at"]:
+        at = int(RATE_LIMIT["resets_at"]) + 300
         LOGS.mkdir(parents=True, exist_ok=True)
         marker.write_text(str(at))
         log(f"will resume after the limit resets, at {datetime.fromtimestamp(at):%H:%M}")

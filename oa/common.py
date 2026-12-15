@@ -1,6 +1,7 @@
 """Paths, settings and small helpers shared by every stage."""
 
 import json
+import os
 import re
 import subprocess
 from datetime import datetime
@@ -28,17 +29,22 @@ SKIP_ROLES = {"Internship"}
 GROUPS_FILE = DATA / "groups.json"  # name, company/college and kind of each group, saved by fetch
 BACKFILL_FROM = "2026-07-20"
 REQUEST_GAP = 1.0  # seconds between requests to oahelper.in
-BATCH_SIZE = 40  # messages per claude -p call
-# Cheapest model that does each job well, to spare the Claude plan: sorting reads screenshots and
-# whole conversations; matching reposts and re-tagging are simple text comparisons; naming the
-# nearest practice problem needs a wide memory of problem sets.
-MODELS = {"sort": "sonnet", "dedupe": "haiku", "enrich": "haiku", "nearest": "sonnet"}
-# Stop starting claude calls once this share of the plan's 5-hour window is used, so the user
-# keeps the rest for themselves; the run stops cleanly and the next one continues.
-RESERVE_FROM = 0.90
+BATCH_SIZE = 40  # messages per Gemini batch call
+# Fastest/cheapest Gemini model that does each job well: sorting, deduplication, re-tagging, and
+# interview extraction work well on Flash-Lite; naming the nearest practice problem benefits from
+# Flash's broader coding-problem recall.
+MODELS = {
+    "sort": "gemini-3.5-flash-lite",
+    "dedupe": "gemini-3.5-flash-lite",
+    "enrich": "gemini-3.5-flash-lite",
+    "nearest": "gemini-3.5-flash",
+    "interview": "gemini-3.5-flash-lite",
+}
+GEMINI_REQUEST_GAP = 2.0  # seconds between Gemini API calls to avoid bursting free-tier RPM
 KEYCHAIN_SERVICE = "oa-tracker"
+GEMINI_KEYCHAIN_SERVICE = "oa-tracker-gemini"
 
-# Grouped for the README; TOPICS (the flat list Claude chooses from) is built from these.
+# Grouped for the README; TOPICS (the flat list the model chooses from) is built from these.
 TOPIC_GROUPS = {
     "DSA": ["Arrays", "Strings", "Hashing", "Two Pointers", "Sliding Window", "Binary Search",
             "Sorting", "Greedy", "DP", "Graphs", "Trees", "Heaps", "Stack/Queue", "Linked List",
@@ -113,6 +119,15 @@ def load_creds(service=KEYCHAIN_SERVICE):
 def save_creds(user, pwd, service=KEYCHAIN_SERVICE):
     subprocess.run(["security", "add-generic-password", "-U", "-s", service, "-a", user, "-w", pwd],
                    capture_output=True, check=False)
+
+
+def load_gemini_key():
+    """Return GEMINI_API_KEY from the environment or macOS Keychain, or None."""
+    env = os.environ.get("GEMINI_API_KEY", "").strip()
+    if env:
+        return env
+    creds = load_creds(GEMINI_KEYCHAIN_SERVICE)
+    return creds[1].strip() if creds and creds[1].strip() else None
 
 
 def read_jsonl(path):

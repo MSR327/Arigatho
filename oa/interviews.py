@@ -22,7 +22,7 @@ from pathlib import Path
 from oa import leetcode
 from oa.common import (COMPANY_ALIASES, INTERVIEWS, MODELS, PROMPTS, QUESTIONS, TOPICS, append_jsonl, canonical,
                        log, read_jsonl, short_error)
-from oa.sort import ClaudeError, UsageLimit, run_claude, schedule_resume
+from oa.sort import LLMError, UsageLimit, run_gemini, schedule_resume
 
 FEED = "https://medium.com/feed/@swgiitkgp"
 SWG = "SWG Foresight, IIT Kharagpur"
@@ -222,7 +222,7 @@ def build_prompt(article, known):
             .replace("{title}", article["title"]).replace("{text}", article["text"]))
 
 
-def update(path=INTERVIEWS, fetch=fetch_feed, runner=run_claude, problems=None, known=None, now=None):
+def update(path=INTERVIEWS, fetch=fetch_feed, runner=run_gemini, problems=None, known=None, now=None):
     """Add new placement articles from the feed. Returns how many were added."""
     now = now or datetime.now()
     known = known_companies() if known is None else known
@@ -232,12 +232,12 @@ def update(path=INTERVIEWS, fetch=fetch_feed, runner=run_claude, problems=None, 
         if article["url"] in seen:
             continue
         try:
-            out = runner(build_prompt(article, known), EXTRACT_SCHEMA, model=MODELS.get("sort"))
+            out = runner(build_prompt(article, known), EXTRACT_SCHEMA, model=MODELS.get("interview", MODELS["sort"]))
         except UsageLimit as e:
             log(f"interviews: stopped at the usage limit ({e})")
             schedule_resume(True)
             break
-        except ClaudeError as e:
+        except LLMError as e:
             log(f"interviews: could not read {article['url']}: {short_error(e)}")
             continue
         if not out.pop("is_full_time_placement", True):
