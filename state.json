@@ -2,7 +2,7 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38248,
+   "newest_id": 38350,
    "backfill_done": true
   },
   "inter-iit": {
@@ -12,7 +12,7 @@
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 38213,
+   "newest_id": 38275,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -32,12 +32,12 @@
   },
   "amazon-oa": {
    "oldest_id": 1597,
-   "newest_id": 38243,
+   "newest_id": 38372,
    "backfill_done": true
   },
   "american-express-oa": {
    "oldest_id": 14468,
-   "newest_id": 36755,
+   "newest_id": 38303,
    "backfill_done": true
   },
   "apple-oa": {
@@ -182,77 +182,77 @@
   },
   "campus-iit-bhu-placements": {
    "oldest_id": 2920,
-   "newest_id": 38223,
+   "newest_id": 38370,
    "backfill_done": true
   },
   "campus-iit-bhubaneswar-placements": {
    "oldest_id": 2965,
-   "newest_id": 37996,
+   "newest_id": 38366,
    "backfill_done": true
   },
   "campus-iit-bombay-placements": {
    "oldest_id": 2923,
-   "newest_id": 38131,
+   "newest_id": 38353,
    "backfill_done": true
   },
   "campus-iit-delhi-placements": {
    "oldest_id": 2925,
-   "newest_id": 38207,
+   "newest_id": 38351,
    "backfill_done": true
   },
   "campus-iit-dharwad-placements": {
    "oldest_id": 2945,
-   "newest_id": 38086,
+   "newest_id": 38363,
    "backfill_done": true
   },
   "campus-iit-gandhinagar-placements": {
    "oldest_id": 2949,
-   "newest_id": 38020,
+   "newest_id": 38349,
    "backfill_done": true
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 38222,
+   "newest_id": 38359,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
    "oldest_id": 2931,
-   "newest_id": 38027,
+   "newest_id": 38364,
    "backfill_done": true
   },
   "campus-iit-indore-placements": {
    "oldest_id": 2948,
-   "newest_id": 38117,
+   "newest_id": 38362,
    "backfill_done": true
   },
   "campus-iit-ism-dhanbad-placements": {
    "oldest_id": 2930,
-   "newest_id": 38220,
+   "newest_id": 38360,
    "backfill_done": true
   },
   "campus-iit-jodhpur-placements": {
    "oldest_id": 2974,
-   "newest_id": 36329,
+   "newest_id": 38356,
    "backfill_done": true
   },
   "campus-iit-kanpur-placements": {
    "oldest_id": 2936,
-   "newest_id": 38204,
+   "newest_id": 38354,
    "backfill_done": true
   },
   "campus-iit-kharagpur-placements": {
    "oldest_id": 2928,
-   "newest_id": 38224,
+   "newest_id": 38355,
    "backfill_done": true
   },
   "campus-iit-madras-placements": {
    "oldest_id": 2929,
-   "newest_id": 37756,
+   "newest_id": 38352,
    "backfill_done": true
   },
   "campus-iit-mandi-placements": {
    "oldest_id": 2943,
-   "newest_id": 38001,
+   "newest_id": 38365,
    "backfill_done": true
   },
   "campus-iit-patna-placements": {
@@ -262,12 +262,12 @@
   },
   "campus-iit-roorkee-placements": {
    "oldest_id": 2927,
-   "newest_id": 38236,
+   "newest_id": 38348,
    "backfill_done": true
   },
   "campus-iit-ropar-placements": {
    "oldest_id": 2933,
-   "newest_id": 37916,
+   "newest_id": 38367,
    "backfill_done": true
   },
   "campus-jadavpur-university-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38232,
+   "newest_id": 38254,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -337,7 +337,7 @@
   },
   "campus-nit-jalandhar-placements": {
    "oldest_id": 2967,
-   "newest_id": 36462,
+   "newest_id": 38358,
    "backfill_done": true
   },
   "campus-nit-jamshedpur-placements": {
@@ -357,7 +357,7 @@
   },
   "campus-nit-raipur-placements": {
    "oldest_id": 2938,
-   "newest_id": 37686,
+   "newest_id": 38369,
    "backfill_done": true
   },
   "campus-nit-rourkela-placements": {
@@ -392,7 +392,7 @@
   },
   "campus-nsut-delhi-placements": {
    "oldest_id": 2940,
-   "newest_id": 37926,
+   "newest_id": 38357,
    "backfill_done": true
   },
   "campus-pec-chandigarh-placements": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 38231,
+   "newest_id": 38278,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -597,7 +597,7 @@
   },
   "inmobi-oa": {
    "oldest_id": 1570,
-   "newest_id": 37641,
+   "newest_id": 38279,
    "backfill_done": true
   },
   "intern-2027": {
@@ -657,7 +657,7 @@
   },
   "meesho-oa": {
    "oldest_id": 14581,
-   "newest_id": 36625,
+   "newest_id": 38307,
    "backfill_done": true
   },
   "meltwater-oa": {
@@ -667,7 +667,7 @@
   },
   "microsoft-oa": {
    "oldest_id": 1624,
-   "newest_id": 38099,
+   "newest_id": 38371,
    "backfill_done": true
   },
   "morgan-stanley-oa": {
@@ -687,7 +687,7 @@
   },
   "natwest-oa": {
    "oldest_id": 1639,
-   "newest_id": 36607,
+   "newest_id": 38260,
    "backfill_done": true
   },
   "navabrava-oa": {
@@ -737,7 +737,7 @@
   },
   "paytm-oa": {
    "oldest_id": 498,
-   "newest_id": 37889,
+   "newest_id": 38276,
    "backfill_done": true
   },
   "peoplestrong-oa": {
@@ -1033,6 +1033,46 @@
   "zs-associates-oa": {
    "oldest_id": 36980,
    "newest_id": 37118,
+   "backfill_done": true
+  },
+  "1rivet-india-oa": {
+   "oldest_id": 38283,
+   "newest_id": 38310,
+   "backfill_done": true
+  },
+  "bank-of-america-oa": {
+   "oldest_id": 38286,
+   "newest_id": 38304,
+   "backfill_done": true
+  },
+  "bny-mellon-oa": {
+   "oldest_id": 38290,
+   "newest_id": 38308,
+   "backfill_done": true
+  },
+  "jaguar-land-rover-oa": {
+   "oldest_id": 38287,
+   "newest_id": 38306,
+   "backfill_done": true
+  },
+  "jio-oa": {
+   "oldest_id": 38288,
+   "newest_id": 38301,
+   "backfill_done": true
+  },
+  "oracle-oa": {
+   "oldest_id": 38284,
+   "newest_id": 38302,
+   "backfill_done": true
+  },
+  "teksystems-oa": {
+   "oldest_id": 38328,
+   "newest_id": 38347,
+   "backfill_done": true
+  },
+  "tiaa-oa": {
+   "oldest_id": 38282,
+   "newest_id": 38309,
    "backfill_done": true
   }
  },
@@ -36133,6 +36173,105 @@
   38227,
   38228,
   38232,
-  38236
+  38236,
+  38261,
+  38263,
+  38264,
+  38267,
+  38268,
+  38270,
+  38251,
+  38259,
+  38260,
+  38269,
+  38272,
+  38273,
+  38275,
+  38276,
+  38277,
+  38278,
+  38279,
+  38280,
+  38281,
+  38283,
+  38284,
+  38285,
+  38286,
+  38287,
+  38288,
+  38290,
+  38292,
+  38293,
+  38294,
+  38296,
+  38297,
+  38298,
+  38299,
+  38300,
+  38301,
+  38302,
+  38303,
+  38304,
+  38306,
+  38307,
+  38308,
+  38310,
+  38328,
+  38329,
+  38371,
+  38372,
+  38252,
+  38256,
+  38265,
+  38271,
+  38274,
+  38282,
+  38295,
+  38309,
+  38330,
+  38331,
+  38332,
+  38333,
+  38334,
+  38335,
+  38336,
+  38337,
+  38338,
+  38339,
+  38340,
+  38341,
+  38342,
+  38343,
+  38344,
+  38345,
+  38346,
+  38347,
+  38349,
+  38350,
+  38351,
+  38353,
+  38355,
+  38356,
+  38359,
+  38360,
+  38361,
+  38362,
+  38363,
+  38364,
+  38366,
+  38370,
+  38254,
+  38258,
+  38262,
+  38266,
+  38348,
+  38352,
+  38354,
+  38357,
+  38358,
+  38365,
+  38367,
+  38368,
+  38369
  ]
 }

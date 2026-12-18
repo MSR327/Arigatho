@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3251 questions from 208 companies** · shared by students of 55 colleges · updated 18 Dec 2026, 11:59
+**3252 questions from 209 companies** · shared by students of 55 colleges · updated 18 Dec 2026, 14:00
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
@@ -15,7 +15,7 @@
 | A–Z | Company (questions) |
 |---|---|
 | **A** | [Accelequant](companies/accelequant.md) (10) · [Accenture](companies/accenture.md) (373) · [Accordion](companies/accordion.md) (56) · [Adobe](companies/adobe.md) (6) · [AlgoQuant](companies/algoquant.md) (3) · [Alight Solutions](companies/alight-solutions.md) (18) · [Alphonso](companies/alphonso.md) (1) · [Alvarez & Marsal](companies/alvarez-marsal.md) (6) · [Amazon](companies/amazon.md) (36) · [American Express](companies/american-express.md) (82) · [Apple](companies/apple.md) (2) · [Arihant Capital](companies/arihant-capital.md) (3) · [ARM](companies/arm.md) (1) · [Aspect Ratio](companies/aspect-ratio.md) (1) · [Atlassian](companies/atlassian.md) (1) · [Auronova Consulting](companies/auronova-consulting.md) (3) · [Aurora Energy Research](companies/aurora-energy-research.md) (3) · [Auxo AI](companies/auxo-ai.md) (3) · [Avathon](companies/avathon.md) (2) · [Axis Bank](companies/axis-bank.md) (1) · [Axtria](companies/axtria.md) (2) · [Axxela](companies/axxela.md) (13) |
-| **B** | [Bajaj](companies/bajaj.md) (2) · [BEL](companies/bel.md) (2) · [BlackRock](companies/blackrock.md) (82) · [Blinkit](companies/blinkit.md) (4) · [Bloomberg](companies/bloomberg.md) (2) · [Bluestone](companies/bluestone.md) (1) · [Bluevine](companies/bluevine.md) (1) · [BNY](companies/bny.md) (8) |
+| **B** | [Bajaj](companies/bajaj.md) (2) · [BEL](companies/bel.md) (2) · [BlackRock](companies/blackrock.md) (82) · [Blinkit](companies/blinkit.md) (4) · [Bloomberg](companies/bloomberg.md) (2) · [Bluestone](companies/bluestone.md) (1) · [Bluevine](companies/bluevine.md) (1) · [BNY](companies/bny.md) (8) · [BPCL](companies/bpcl.md) (1) |
 | **C** | [Calix](companies/calix.md) (4) · [Capgemini](companies/capgemini.md) (21) · [Capital One](companies/capital-one.md) (48) · [Cars24](companies/cars24.md) (69) · [Cashfree](companies/cashfree.md) (4) · [Chargebee](companies/chargebee.md) (9) · [Cisco](companies/cisco.md) (5) · [Cognizant](companies/cognizant.md) (81) · [Commonwealth Bank of Australia](companies/commonwealth-bank-of-australia.md) (63) · [Commotion](companies/commotion.md) (4) · [Coupa Software](companies/coupa-software.md) (1) |
 | **D** | [Dassault Systemes](companies/dassault-systemes.md) (6) · [DATOMS](companies/datoms.md) (2) · [DE Shaw](companies/de-shaw.md) (8) · [Dell](companies/dell.md) (2) · [Deloitte](companies/deloitte.md) (89) · [Denso](companies/denso.md) (6) · [Deutsche Bank](companies/deutsche-bank.md) (22) |
 | **E** | [Edelweiss](companies/edelweiss.md) (5) · [Epsilon](companies/epsilon.md) (2) · [Eternal (Zomato)](companies/eternal-zomato.md) (231) · [Evernorth](companies/evernorth.md) (2) · [EXL](companies/exl.md) (16) · [EY](companies/ey.md) (1) |
@@ -42,15 +42,16 @@
 
 ## New this week
 
+- **Thu 17 Dec:** [BPCL](companies/bpcl.md#2026-12-17--iit-indore--fte--interview) (1)
 - **Fri 11 Dec:** [Tavant](companies/tavant.md#2026-12-11--unknown--unknown--other-round) (1)
 
 ## Topics
 
 **DSA:** [Arrays](topics/arrays.md) 321 · [Strings](topics/strings.md) 151 · [Hashing](topics/hashing.md) 130 · [Two Pointers](topics/two-pointers.md) 24 · [Sliding Window](topics/sliding-window.md) 47 · [Binary Search](topics/binary-search.md) 65 · [Sorting](topics/sorting.md) 86 · [Greedy](topics/greedy.md) 126 · [DP](topics/dp.md) 198 · [Graphs](topics/graphs.md) 182 · [Trees](topics/trees.md) 88 · [Heaps](topics/heaps.md) 41 · [Stack/Queue](topics/stack-queue.md) 45 · [Linked List](topics/linked-list.md) 29 · [Math](topics/math.md) 242 · [Bit Manipulation](topics/bit-manipulation.md) 50 · [Recursion/Backtracking](topics/recursion-backtracking.md) 37  
 **CS & software:** [SQL](topics/sql.md) 171 · [OS/DBMS/CN MCQ](topics/os-dbms-cn-mcq.md) 192 · [OOP](topics/oop.md) 74 · [Code Output (C/C++/Java/Python)](topics/code-output-c-c-java-python.md) 76 · [Python & Pandas](topics/python-pandas.md) 94 · [ML/AI](topics/ml-ai.md) 219 · [Web Dev](topics/web-dev.md) 59 · [Software Engineering](topics/software-engineering.md) 105  
-**EE & core:** [Circuits](topics/circuits.md) 34 · [Analog Electronics](topics/analog-electronics.md) 20 · [Digital Electronics](topics/digital-electronics.md) 41 · [Signals & Systems](topics/signals-systems.md) 11 · [Control Systems](topics/control-systems.md) 6 · [Communication](topics/communication.md) 2 · [Mechanical](topics/mechanical.md) 64  
+**EE & core:** [Circuits](topics/circuits.md) 35 · [Analog Electronics](topics/analog-electronics.md) 20 · [Digital Electronics](topics/digital-electronics.md) 41 · [Signals & Systems](topics/signals-systems.md) 11 · [Control Systems](topics/control-systems.md) 6 · [Communication](topics/communication.md) 2 · [Mechanical](topics/mechanical.md) 64  
 **Finance & business:** [Finance](topics/finance.md) 24 · [Guesstimates & Cases](topics/guesstimates-cases.md) 102  
-**General:** [Aptitude](topics/aptitude.md) 298 · [Verbal](topics/verbal.md) 58 · [Puzzles](topics/puzzles.md) 44 · [HR & Behavioral](topics/hr-behavioral.md) 149 · [OA Format](topics/oa-format.md) 1076 · [Other](topics/other.md) 89  
+**General:** [Aptitude](topics/aptitude.md) 298 · [Verbal](topics/verbal.md) 58 · [Puzzles](topics/puzzles.md) 44 · [HR & Behavioral](topics/hr-behavioral.md) 150 · [OA Format](topics/oa-format.md) 1076 · [Other](topics/other.md) 89  
 
 ## Colleges
 
@@ -78,7 +79,7 @@
 | IIT Gandhinagar | HP (1), Kuku FM (1), LPL Financial (1) |
 | IIT Guwahati | Eternal (Zomato) (43), American Express (34), Accenture (19), NatWest (16), InfoEdge (14), Cognizant (10), Navi (8), Microsoft (7), Mastercard (7), Commonwealth Bank of Australia (7), Plutus Research (6), Deutsche Bank (6), Unknown (6), InMobi (5), Harness (5), HiLabs (5), NoBroker (5), IDFC First Bank (5), Denso (5), Walt Disney (5), ThoughtSpot (4), Tredence (4), JPMorgan Chase (4), Kanini (4), PhyAgent (4), Cars24 (4), IBM (3), PeopleStrong (3), Arihant Capital (3), Capgemini (3), MyGate (2), ICICI (2), Houlihan Lokey (2), Qualcomm (2), Amazon (2), Shadowfax (2), Wex (2), Axxela (1), Straive (1), Cashfree (1), Reliance (1), Auronova Consulting (1), Bluevine (1), Nvidia (1), Sekant Security (1), Capital One (1), Auxo AI (1), Kuku FM (1), BlackRock (1), Deloitte (1), MathWorks (1), Media.net (1), Accordion (1), Groww (1), LTM (1), HP (1), Futures First (1), Ola (1), Hewlett Packard Enterprise (1), Meesho (1), ICICI Lombard (1) |
 | IIT Hyderabad | Texas Instruments (60), Accenture (34), Tredence (24), Eternal (Zomato) (7), TransUnion (7), Meltwater (5), Edelweiss (5), Navi (5), American Express (4), WhiteOak Capital (4), Commonwealth Bank of Australia (3), Unknown (3), KLA (3), Alight Solutions (2), ICICI (2), MathWorks (2), Accelequant (2), Amazon (2), IDFC First Bank (2), Novartis (2), Juspay (1), IBM (1), Stripe (1), Cognizant (1), EXL (1), InfoEdge (1), Capital One (1), Deloitte (1), Accordion (1), Porter (1), Nvidia (1), Auxo AI (1), Kuku FM (1), Silicon Labs (1), Capgemini (1), LPL Financial (1), Niva Bupa (1), Dassault Systemes (1) |
-| IIT Indore | BlackRock (16), Eternal (Zomato) (12), Accenture (8), Accelequant (7), Paytm (5), Deloitte (3), InMobi (2), SEDEMAC (2), ZS (2), ICICI (2), KLA (1), MathWorks (1), Unknown (1), Capgemini (1) |
+| IIT Indore | BlackRock (16), Eternal (Zomato) (12), Accenture (8), Accelequant (7), Paytm (5), Deloitte (3), InMobi (2), SEDEMAC (2), ZS (2), ICICI (2), KLA (1), MathWorks (1), Unknown (1), Capgemini (1), BPCL (1) |
 | IIT Jodhpur | Eternal (Zomato) (3), NPCI (1) |
 | IIT Kanpur | Deloitte (36), IBM (8), Deutsche Bank (6), Commonwealth Bank of Australia (6), InMobi (5), Squarepoint (5), Spotnana (3), Finmechanics (3), Unknown (2), Stenoa Capital (2), Axtria (1), Flipkart (1), NPCI (1), Bajaj (1), Ola (1), Cars24 (1), Tredence (1) |
 | IIT Kharagpur | Capital One (6), Slice (5), Pace Stock (4), Commonwealth Bank of Australia (4), HiLabs (4), Squarepoint (3), Flipkart (3), Navi (3), Goldman Sachs (3), DE Shaw (3), Deutsche Bank (2), Plutus Research (2), Moneyview (2), BlackRock (2), Takshashila Consulting (2), Harness (1), QiCap (1), IBM (1), Microsoft (1), Urban Company (1), Amazon (1), IDFC First Bank (1), Eternal (Zomato) (1), Avathon (1), Unknown (1), MathWorks (1), NoBroker (1), Purplle (1), Nutanix (1), Tata Motors (1), WhiteOak Capital (1), Risa Labs (1) |
@@ -122,4 +123,4 @@
 
 Online-assessment and interview questions shared in the OAHelper placement groups, for every full-time role, sorted by company, topic and college. Internship drives are left out. A question shared again later is folded into the first time it was seen ("also asked at").
 
-Read daily from 205 OAHelper groups: 132 company OA groups, 70 campus groups, and the placement batch groups. New groups are joined automatically.
+Read daily from 213 OAHelper groups: 140 company OA groups, 70 campus groups, and the placement batch groups. New groups are joined automatically.

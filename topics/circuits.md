@@ -1,9 +1,10 @@
 # Circuits
 
-34 questions from 5 companys, newest first. [← all topics](../README.md#topics)
+35 questions from 6 companys, newest first. [← all topics](../README.md#topics)
 
 | Date | Company | College | Question |
 |---|---|---|---|
+| 2026-12-17 | [BPCL](../companies/bpcl.md) | IIT Indore | [HPCL Interview Experience](../companies/bpcl.md#q1-hpcl-interview-experience) |
 | 2026-11-10 | [Samsung](../companies/samsung.md) | IIT Roorkee | [Samsung OA pattern](../companies/samsung.md#q1-samsung-oa-pattern) |
 | 2026-11-10 | [Samsung](../companies/samsung.md) | Unknown | [Samsung Semiconductor OA pattern](../companies/samsung.md#q1-samsung-semiconductor-oa-pattern) |
 | 2026-11-07 | [SEDEMAC](../companies/sedemac.md) | IIT Indore | [SEDEMAC Round 3 technical interview](../companies/sedemac.md#q2-sedemac-round-3-technical-interview) |

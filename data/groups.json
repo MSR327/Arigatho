@@ -1,4 +1,9 @@
 {
+ "1rivet-india-oa": {
+  "company": "1rivet India",
+  "name": "1rivet India OA",
+  "role": "OA preparation"
+ },
  "accenture-oa": {
   "company": "Accenture",
   "name": "Accenture OA",
@@ -59,6 +64,11 @@
   "name": "Axxela OA",
   "role": "OA preparation"
  },
+ "bank-of-america-oa": {
+  "company": "Bank of America",
+  "name": "Bank of America OA",
+  "role": "OA preparation"
+ },
  "being-infinity-oa": {
   "company": "Being Infinity",
   "name": "Being Infinity OA",
@@ -77,6 +87,11 @@
  "blinkit-oa": {
   "company": "Blinkit",
   "name": "Blinkit OA",
+  "role": "OA preparation"
+ },
+ "bny-mellon-oa": {
+  "company": "BNY Mellon",
+  "name": "BNY Mellon OA",
   "role": "OA preparation"
  },
  "bny-oa": {
@@ -664,6 +679,16 @@
   "name": "Ivy Homes OA",
   "role": "OA preparation"
  },
+ "jaguar-land-rover-oa": {
+  "company": "Jaguar Land Rover",
+  "name": "Jaguar Land Rover OA",
+  "role": "OA preparation"
+ },
+ "jio-oa": {
+  "company": "Jio",
+  "name": "Jio OA",
+  "role": "OA preparation"
+ },
  "juspay-oa": {
   "company": "Juspay",
   "name": "Juspay OA",
@@ -824,6 +849,11 @@
   "name": "Ola OA",
   "role": "OA preparation"
  },
+ "oracle-oa": {
+  "company": "Oracle",
+  "name": "Oracle OA",
+  "role": "OA preparation"
+ },
  "paytm-oa": {
   "company": "Paytm",
   "name": "Paytm OA",
@@ -954,6 +984,11 @@
   "name": "Tech Mahindra OA",
   "role": "OA preparation"
  },
+ "teksystems-oa": {
+  "company": "TEKsystems",
+  "name": "TEKsystems OA",
+  "role": "OA preparation"
+ },
  "teradata-oa": {
   "company": "Teradata",
   "name": "Teradata OA",
@@ -977,6 +1012,11 @@
  "thoughtspot-oa": {
   "company": "ThoughtSpot",
   "name": "ThoughtSpot OA",
+  "role": "OA preparation"
+ },
+ "tiaa-oa": {
+  "company": "TIAA",
+  "name": "TIAA OA",
   "role": "OA preparation"
  },
  "tredence-oa": {
