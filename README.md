@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3251 questions from 208 companies** · shared by students of 55 colleges · updated 17 Dec 2026, 09:25
+**3251 questions from 208 companies** · shared by students of 55 colleges · updated 18 Dec 2026, 09:15
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
@@ -43,7 +43,6 @@
 ## New this week
 
 - **Fri 11 Dec:** [Tavant](companies/tavant.md#2026-12-11--unknown--unknown--other-round) (1)
-- **Thu 10 Dec:** [HCLTech](companies/hcltech.md#2026-12-10--nit-surathkal--fte--fde--interview) (1) · [Wipro](companies/wipro.md#2026-12-10--unknown--fte--interview) (1)
 
 ## Topics
 
