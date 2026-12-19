@@ -2,17 +2,17 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38350,
+   "newest_id": 38378,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 38215,
+   "newest_id": 38377,
    "backfill_done": true
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 38275,
+   "newest_id": 38386,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -32,7 +32,7 @@
   },
   "amazon-oa": {
    "oldest_id": 1597,
-   "newest_id": 38372,
+   "newest_id": 38385,
    "backfill_done": true
   },
   "american-express-oa": {
@@ -357,7 +357,7 @@
   },
   "campus-nit-raipur-placements": {
    "oldest_id": 2938,
-   "newest_id": 38369,
+   "newest_id": 38383,
    "backfill_done": true
   },
   "campus-nit-rourkela-placements": {
@@ -377,7 +377,7 @@
   },
   "campus-nit-surathkal-placements": {
    "oldest_id": 2951,
-   "newest_id": 38026,
+   "newest_id": 38381,
    "backfill_done": true
   },
   "campus-nit-trichy-placements": {
@@ -477,7 +477,7 @@
   },
   "cognizant-oa": {
    "oldest_id": 1552,
-   "newest_id": 38120,
+   "newest_id": 38389,
    "backfill_done": true
   },
   "cohesity-oa": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 38278,
+   "newest_id": 38376,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -36272,6 +36272,21 @@
   38365,
   38367,
   38368,
-  38369
+  38369,
+  38374,
+  38375,
+  38376,
+  38377,
+  38378,
+  38379,
+  38380,
+  38381,
+  38382,
+  38383,
+  38384,
+  38385,
+  38386,
+  38387,
+  38389
  ]
 }

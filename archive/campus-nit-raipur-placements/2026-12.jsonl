@@ -2,3 +2,5 @@
 {"id": 38266, "group": "campus-nit-raipur-placements", "sent_at": "2026-12-17T14:06:12.424447+00:00", "text": "ibm anywhere?", "author_tag": "MNNI", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 38368, "group": "campus-nit-raipur-placements", "sent_at": "2026-12-18T04:09:52.138654+00:00", "text": "what is the stipend ?", "author_tag": "ISM", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 38369, "group": "campus-nit-raipur-placements", "sent_at": "2026-12-18T04:09:52.162553+00:00", "text": "what role ? fte ?", "author_tag": "ISM", "reply_to": null, "attachment": null, "deleted": false}
+{"id": 38382, "group": "campus-nit-raipur-placements", "sent_at": "2026-12-18T14:49:14.033424+00:00", "text": "50k/m", "author_tag": "MNNI", "reply_to": {"id": 38368, "text": "what is the stipend ?", "author_tag": "ISM"}, "attachment": null, "deleted": false}
+{"id": 38383, "group": "campus-nit-raipur-placements", "sent_at": "2026-12-18T14:49:26.042098+00:00", "text": "sde intern+ppo", "author_tag": "MNNI", "reply_to": {"id": 38369, "text": "what role ? fte ?", "author_tag": "ISM"}, "attachment": null, "deleted": false}
