@@ -1,9 +1,9 @@
 # ICICI
 
-**60 questions** · 35 drives · latest 14 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**60 questions** · 35 drives · latest 19 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 27 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 17 · [HR & Behavioral](../topics/hr-behavioral.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 7 · [SQL](../topics/sql.md) 7 · [Aptitude](../topics/aptitude.md) 6 · [OOP](../topics/oop.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · +11 more  
-**Seen at:** IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur, IIT Roorkee +9 more
+**Seen at:** IIIT Allahabad, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur +10 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
@@ -774,4 +774,4 @@ The OA had 50 questions, all MCQs, with simple questions on ML, Python and C++ a
 
 The OA had 50 MCQs only, with no DSA/coding. Questions were a random mix from Java, Python, R, C++ and C#, plus CN, OOPs, OS, DBMS and SQL. Topic weightage varied from paper to paper. The role was said to be Deputy Manager with some sales.
 
-<sub>Topics: OA Format · Source: [chat, 29 Sep](../archive/icici-oa/2026-09.jsonl#L8), [chat, 29 Sep](../archive/icici-oa/2026-09.jsonl#L9), [chat, 2 Oct](../archive/icici-oa/2026-10.jsonl#L58), [chat, 2 Oct](../archive/icici-oa/2026-10.jsonl#L59), [chat, 3 Oct](../archive/icici-oa/2026-10.jsonl#L62) · Also asked at: NIT Surathkal (2026-11-09), NIT Karnataka Surathkal (2026-11-12)</sub>
+<sub>Topics: OA Format · Source: [chat, 29 Sep](../archive/icici-oa/2026-09.jsonl#L8), [chat, 29 Sep](../archive/icici-oa/2026-09.jsonl#L9), [chat, 2 Oct](../archive/icici-oa/2026-10.jsonl#L58), [chat, 2 Oct](../archive/icici-oa/2026-10.jsonl#L59), [chat, 3 Oct](../archive/icici-oa/2026-10.jsonl#L62) · Also asked at: NIT Surathkal (2026-11-09), NIT Karnataka Surathkal (2026-11-12), IIIT Allahabad (2026-12-19)</sub>

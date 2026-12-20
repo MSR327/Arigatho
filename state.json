@@ -2,12 +2,12 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38378,
+   "newest_id": 38418,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 38377,
+   "newest_id": 38416,
    "backfill_done": true
   },
   "accenture-oa": {
@@ -32,7 +32,7 @@
   },
   "amazon-oa": {
    "oldest_id": 1597,
-   "newest_id": 38385,
+   "newest_id": 38395,
    "backfill_done": true
   },
   "american-express-oa": {
@@ -102,12 +102,12 @@
   },
   "campus-bannari-amman-placements": {
    "oldest_id": 2944,
-   "newest_id": 17286,
+   "newest_id": 38408,
    "backfill_done": true
   },
   "campus-bit-mesra-placements": {
    "oldest_id": 2950,
-   "newest_id": 36256,
+   "newest_id": 38415,
    "backfill_done": true
   },
   "campus-bits-goa-placements": {
@@ -152,7 +152,7 @@
   },
   "campus-iiit-allahabad-placements": {
    "oldest_id": 2922,
-   "newest_id": 37779,
+   "newest_id": 38410,
    "backfill_done": true
   },
   "campus-iiit-bangalore-placements": {
@@ -227,7 +227,7 @@
   },
   "campus-iit-ism-dhanbad-placements": {
    "oldest_id": 2930,
-   "newest_id": 38360,
+   "newest_id": 38402,
    "backfill_done": true
   },
   "campus-iit-jodhpur-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38254,
+   "newest_id": 38419,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -347,7 +347,7 @@
   },
   "campus-nit-kurukshetra-placements": {
    "oldest_id": 2942,
-   "newest_id": 38203,
+   "newest_id": 38421,
    "backfill_done": true
   },
   "campus-nit-patna-placements": {
@@ -437,7 +437,7 @@
   },
   "campus-vit-vellore-placements": {
    "oldest_id": 2939,
-   "newest_id": 38135,
+   "newest_id": 38399,
    "backfill_done": true
   },
   "campus-vnit-nagpur-placements": {
@@ -477,7 +477,7 @@
   },
   "cognizant-oa": {
    "oldest_id": 1552,
-   "newest_id": 38389,
+   "newest_id": 38406,
    "backfill_done": true
   },
   "cohesity-oa": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 38376,
+   "newest_id": 38411,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -597,7 +597,7 @@
   },
   "inmobi-oa": {
    "oldest_id": 1570,
-   "newest_id": 38279,
+   "newest_id": 38412,
    "backfill_done": true
   },
   "intern-2027": {
@@ -36287,6 +36287,31 @@
   38385,
   38386,
   38387,
-  38389
+  38389,
+  38392,
+  38393,
+  38394,
+  38395,
+  38399,
+  38400,
+  38401,
+  38402,
+  38404,
+  38405,
+  38406,
+  38407,
+  38408,
+  38409,
+  38410,
+  38411,
+  38412,
+  38413,
+  38414,
+  38415,
+  38416,
+  38417,
+  38418,
+  38419,
+  38421
  ]
 }

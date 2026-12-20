@@ -6,3 +6,4 @@
 {"id": 37639, "group": "inmobi-oa", "sent_at": "2026-12-07T07:52:28.821211+00:00", "text": "Only 4", "author_tag": "IITB", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 37641, "group": "inmobi-oa", "sent_at": "2026-12-07T09:06:36.920709+00:00", "text": "ok", "author_tag": "BHU", "reply_to": {"id": 37639, "text": "Only 4", "author_tag": "IITB"}, "attachment": null, "deleted": false}
 {"id": 38279, "group": "inmobi-oa", "sent_at": "2026-12-17T16:56:17.562777+00:00", "text": "did anyone who got placeed at inmobi oncampus get any mail?", "author_tag": "IITG", "reply_to": null, "attachment": null, "deleted": false}
+{"id": 38412, "group": "inmobi-oa", "sent_at": "2026-12-20T00:58:48.870659+00:00", "text": "How many offers they gave at iitg", "author_tag": "BHU", "reply_to": {"id": 38279, "text": "did anyone who got placeed at inmobi oncampus get any mail?", "author_tag": "IITG"}, "attachment": null, "deleted": false}
