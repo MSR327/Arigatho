@@ -122,7 +122,7 @@
   },
   "campus-bits-pilani-placements": {
    "oldest_id": 2934,
-   "newest_id": 38190,
+   "newest_id": 38452,
    "backfill_done": true
   },
   "campus-bmsce-bangalore-placements": {
@@ -36320,6 +36320,7 @@
   38437,
   38438,
   38439,
-  38440
+  38440,
+  38452
  ]
 }
