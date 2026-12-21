@@ -12,7 +12,7 @@
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 38386,
+   "newest_id": 38435,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -152,7 +152,7 @@
   },
   "campus-iiit-allahabad-placements": {
    "oldest_id": 2922,
-   "newest_id": 38410,
+   "newest_id": 38431,
    "backfill_done": true
   },
   "campus-iiit-bangalore-placements": {
@@ -187,7 +187,7 @@
   },
   "campus-iit-bhubaneswar-placements": {
    "oldest_id": 2965,
-   "newest_id": 38366,
+   "newest_id": 38437,
    "backfill_done": true
   },
   "campus-iit-bombay-placements": {
@@ -202,7 +202,7 @@
   },
   "campus-iit-dharwad-placements": {
    "oldest_id": 2945,
-   "newest_id": 38363,
+   "newest_id": 38440,
    "backfill_done": true
   },
   "campus-iit-gandhinagar-placements": {
@@ -212,7 +212,7 @@
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 38359,
+   "newest_id": 38438,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
@@ -227,12 +227,12 @@
   },
   "campus-iit-ism-dhanbad-placements": {
    "oldest_id": 2930,
-   "newest_id": 38402,
+   "newest_id": 38433,
    "backfill_done": true
   },
   "campus-iit-jodhpur-placements": {
    "oldest_id": 2974,
-   "newest_id": 38356,
+   "newest_id": 38439,
    "backfill_done": true
   },
   "campus-iit-kanpur-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38419,
+   "newest_id": 38429,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -36312,6 +36312,14 @@
   38417,
   38418,
   38419,
-  38421
+  38421,
+  38429,
+  38431,
+  38433,
+  38435,
+  38437,
+  38438,
+  38439,
+  38440
  ]
 }
