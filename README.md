@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3252 questions from 209 companies** · shared by students of 55 colleges · updated 21 Dec 2026, 15:32
+**3253 questions from 209 companies** · shared by students of 56 colleges · updated 22 Dec 2026, 09:06
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
@@ -22,7 +22,7 @@
 | **F** | [Fidelity](companies/fidelity.md) (1) · [Finarb](companies/finarb.md) (1) · [Finmechanics](companies/finmechanics.md) (10) · [Flipkart](companies/flipkart.md) (35) · [Fractal](companies/fractal.md) (3) · [Fujitsu](companies/fujitsu.md) (2) · [Futures First](companies/futures-first.md) (46) |
 | **G** | [Goldman Sachs](companies/goldman-sachs.md) (9) · [Groww](companies/groww.md) (11) |
 | **H** | [Hakimo AI](companies/hakimo-ai.md) (1) · [Harness](companies/harness.md) (37) · [HCLTech](companies/hcltech.md) (9) · [Hewlett Packard Enterprise](companies/hewlett-packard-enterprise.md) (3) · [HiLabs](companies/hilabs.md) (28) · [Honda](companies/honda.md) (8) · [Houlihan Lokey](companies/houlihan-lokey.md) (2) · [HP](companies/hp.md) (3) · [HSBC](companies/hsbc.md) (2) · [Humming Wave](companies/humming-wave.md) (1) · [Hyundai Motor](companies/hyundai-motor.md) (1) |
-| **I** | [IBM](companies/ibm.md) (41) · [ICICI](companies/icici.md) (60) · [ICICI Lombard](companies/icici-lombard.md) (1) · [IDFC First Bank](companies/idfc-first-bank.md) (26) · [IndusInd Bank](companies/indusind-bank.md) (2) · [InfoEdge](companies/infoedge.md) (48) · [InMobi](companies/inmobi.md) (44) · [Insurity](companies/insurity.md) (1) · [Intellimation AI](companies/intellimation-ai.md) (1) · [ION](companies/ion.md) (8) · [IQVIA](companies/iqvia.md) (50) · [Ixana](companies/ixana.md) (1) |
+| **I** | [IBM](companies/ibm.md) (42) · [ICICI](companies/icici.md) (60) · [ICICI Lombard](companies/icici-lombard.md) (1) · [IDFC First Bank](companies/idfc-first-bank.md) (26) · [IndusInd Bank](companies/indusind-bank.md) (2) · [InfoEdge](companies/infoedge.md) (48) · [InMobi](companies/inmobi.md) (44) · [Insurity](companies/insurity.md) (1) · [Intellimation AI](companies/intellimation-ai.md) (1) · [ION](companies/ion.md) (8) · [IQVIA](companies/iqvia.md) (50) · [Ixana](companies/ixana.md) (1) |
 | **J** | [Jefferies](companies/jefferies.md) (1) · [Jio Platforms](companies/jio-platforms.md) (2) · [JPMorgan Chase](companies/jpmorgan-chase.md) (5) · [JSW](companies/jsw.md) (1) · [Juspay](companies/juspay.md) (31) |
 | **K** | [Kanini](companies/kanini.md) (5) · [Kickdrum](companies/kickdrum.md) (8) · [KLA](companies/kla.md) (23) · [Kotak Mahindra Bank](companies/kotak-mahindra-bank.md) (8) · [Kuku FM](companies/kuku-fm.md) (4) |
 | **L** | [L.E.K. Consulting](companies/l-e-k-consulting.md) (2) · [LeadSquared](companies/leadsquared.md) (1) · [LG Ads (Alphonso)](companies/lg-ads-alphonso.md) (8) · [LPL Financial](companies/lpl-financial.md) (3) · [LTM](companies/ltm.md) (7) |
@@ -42,11 +42,12 @@
 
 ## New this week
 
+- **Mon 21 Dec:** [IBM](companies/ibm.md#2026-12-21--national-institute-of-technology-patna--fte--other-round) (1)
 - **Thu 17 Dec:** [BPCL](companies/bpcl.md#2026-12-17--iit-indore--fte--interview) (1)
 
 ## Topics
 
-**DSA:** [Arrays](topics/arrays.md) 321 · [Strings](topics/strings.md) 151 · [Hashing](topics/hashing.md) 130 · [Two Pointers](topics/two-pointers.md) 24 · [Sliding Window](topics/sliding-window.md) 47 · [Binary Search](topics/binary-search.md) 65 · [Sorting](topics/sorting.md) 86 · [Greedy](topics/greedy.md) 126 · [DP](topics/dp.md) 198 · [Graphs](topics/graphs.md) 182 · [Trees](topics/trees.md) 88 · [Heaps](topics/heaps.md) 41 · [Stack/Queue](topics/stack-queue.md) 45 · [Linked List](topics/linked-list.md) 29 · [Math](topics/math.md) 242 · [Bit Manipulation](topics/bit-manipulation.md) 50 · [Recursion/Backtracking](topics/recursion-backtracking.md) 37  
+**DSA:** [Arrays](topics/arrays.md) 321 · [Strings](topics/strings.md) 151 · [Hashing](topics/hashing.md) 130 · [Two Pointers](topics/two-pointers.md) 24 · [Sliding Window](topics/sliding-window.md) 47 · [Binary Search](topics/binary-search.md) 65 · [Sorting](topics/sorting.md) 86 · [Greedy](topics/greedy.md) 126 · [DP](topics/dp.md) 199 · [Graphs](topics/graphs.md) 182 · [Trees](topics/trees.md) 88 · [Heaps](topics/heaps.md) 41 · [Stack/Queue](topics/stack-queue.md) 45 · [Linked List](topics/linked-list.md) 29 · [Math](topics/math.md) 242 · [Bit Manipulation](topics/bit-manipulation.md) 50 · [Recursion/Backtracking](topics/recursion-backtracking.md) 37  
 **CS & software:** [SQL](topics/sql.md) 171 · [OS/DBMS/CN MCQ](topics/os-dbms-cn-mcq.md) 192 · [OOP](topics/oop.md) 74 · [Code Output (C/C++/Java/Python)](topics/code-output-c-c-java-python.md) 76 · [Python & Pandas](topics/python-pandas.md) 94 · [ML/AI](topics/ml-ai.md) 219 · [Web Dev](topics/web-dev.md) 59 · [Software Engineering](topics/software-engineering.md) 105  
 **EE & core:** [Circuits](topics/circuits.md) 35 · [Analog Electronics](topics/analog-electronics.md) 20 · [Digital Electronics](topics/digital-electronics.md) 41 · [Signals & Systems](topics/signals-systems.md) 11 · [Control Systems](topics/control-systems.md) 6 · [Communication](topics/communication.md) 2 · [Mechanical](topics/mechanical.md) 64  
 **Finance & business:** [Finance](topics/finance.md) 24 · [Guesstimates & Cases](topics/guesstimates-cases.md) 102  
@@ -55,7 +56,7 @@
 ## Colleges
 
 <details>
-<summary>Questions by college (56)</summary>
+<summary>Questions by college (57)</summary>
 
 | College | Companies (questions) |
 |---|---|
@@ -106,6 +107,7 @@
 | NIT Surathkal | Accenture (13), Walt Disney (4), Harness (2), Wabtec (2), Meesho (2), Sedemac (1), ICICI (1), Juspay (1), Urban Company (1), Moneyview (1), Revolut (1), Media.net (1), Cognizant (1), Cisco (1), Futures First (1), Paytm (1), HCLTech (1) |
 | NIT Trichy | Capgemini (4), ICICI (2), Unknown (2), Blinkit (1), Thorogood (1), Accenture (1), Moneyview (1), Navi (1) |
 | NIT Warangal | Optum (3), Dassault Systemes (3), Accenture (2) |
+| National Institute of Technology Patna | IBM (1) |
 | Netaji Subhas University of Technology | Media.net (1), Qualcomm (1) |
 | PES University | Eternal (Zomato) (2) |
 | SVNIT Surat | Axxela (6), Zscaler (1), BlackRock (1) |

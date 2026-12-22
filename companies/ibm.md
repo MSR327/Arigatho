@@ -1,13 +1,15 @@
 # IBM
 
-**41 questions** · 25 drives · latest 30 Nov 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**42 questions** · 26 drives · latest 21 Dec 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
-**Asks about:** [OA Format](../topics/oa-format.md) 15 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Digital Electronics](../topics/digital-electronics.md) 8 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +10 more  
-**Seen at:** IIIT, IIIT Kottayam, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +7 more
+**Asks about:** [OA Format](../topics/oa-format.md) 15 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Digital Electronics](../topics/digital-electronics.md) 8 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +11 more  
+**Seen at:** IIIT, IIIT Kottayam, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +8 more
 
 <details>
 <summary><b>Contents</b>: every drive and question, newest first</summary>
 
+- [2026-12-21 · National Institute of Technology Patna · FTE · Other round](#2026-12-21--national-institute-of-technology-patna--fte--other-round)
+  - [Minimum Energy Transfer](#q1-minimum-energy-transfer)
 - [2026-11-30 · Unknown · Unknown](#2026-11-30--unknown--unknown)
   - [IBM OA pattern: coding and behavioral sections](#q1-ibm-oa-pattern-coding-and-behavioral-sections)
 - [2026-11-30 · Unknown · FTE · Hardware · Interview](#2026-11-30--unknown--fte--hardware--interview)
@@ -78,6 +80,16 @@
 </details>
 
 ---
+
+## 2026-12-21 · National Institute of Technology Patna · FTE · Other round
+
+### Q1. Minimum Energy Transfer
+
+You are given N units of energy and K channels. Each channel has a maximum usage count and a transfer cost.
+
+Find the minimum energy required to transfer all N units.
+
+<sub>Topics: DP · Source: [chat, 21 Dec](../archive/ibm-oa/2026-12.jsonl#L10)</sub>
 
 ## 2026-11-30 · Unknown · Unknown
 
