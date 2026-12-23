@@ -1,6 +1,6 @@
 # IBM
 
-**42 questions** · 26 drives · latest 21 Dec 2026 · [7 practice problems](../practice.md) · [← all companies](../README.md#companies)
+**42 questions** · 26 drives · latest 21 Dec 2026 · [8 practice problems](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 15 · [HR & Behavioral](../topics/hr-behavioral.md) 9 · [Digital Electronics](../topics/digital-electronics.md) 8 · [Web Dev](../topics/web-dev.md) 5 · [Arrays](../topics/arrays.md) 5 · [Software Engineering](../topics/software-engineering.md) 3 · [Heaps](../topics/heaps.md) 2 · [Greedy](../topics/greedy.md) 2 · +11 more  
 **Seen at:** IIIT, IIIT Kottayam, IIT BHU, IIT Bombay, IIT Delhi, IIT Dhanbad, IIT Guwahati, IIT Hyderabad +8 more
@@ -89,7 +89,7 @@ You are given N units of energy and K channels. Each channel has a maximum usage
 
 Find the minimum energy required to transfer all N units.
 
-<sub>Topics: DP · Source: [chat, 21 Dec](../archive/ibm-oa/2026-12.jsonl#L10)</sub>
+<sub>Topics: DP · Same idea: [GeeksforGeeks: Fractional Knapsack](https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1), greedy selection based on cost and capacity limits · Source: [chat, 21 Dec](../archive/ibm-oa/2026-12.jsonl#L10)</sub>
 
 ## 2026-11-30 · Unknown · Unknown
 

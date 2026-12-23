@@ -4,7 +4,7 @@
 
 | Date | Company | College | Question | Practise |
 |---|---|---|---|---|
-| 2026-12-21 | [IBM](../companies/ibm.md) | National Institute of Technology Patna | [Minimum Energy Transfer](../companies/ibm.md#q1-minimum-energy-transfer) | |
+| 2026-12-21 | [IBM](../companies/ibm.md) | National Institute of Technology Patna | [Minimum Energy Transfer](../companies/ibm.md#q1-minimum-energy-transfer) | ≈ [GfG](https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1) |
 | 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Kadane max subarray](../companies/unknown.md#q3-kadane-max-subarray) | [LC 53](https://leetcode.com/problems/maximum-subarray/) Medium |
 | 2026-12-09 | [Unknown](../companies/unknown.md) | Unknown | [Edit distance](../companies/unknown.md#q1-edit-distance) | [LC 72](https://leetcode.com/problems/edit-distance/) Medium |
 | 2026-12-03 | [Juspay](../companies/juspay.md) | Unknown | [Juspay first technical round: DSA](../companies/juspay.md#q1-juspay-first-technical-round-dsa) | |
