@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3253 questions from 209 companies** · shared by students of 56 colleges · updated 24 Dec 2026, 09:10
+**3253 questions from 209 companies** · shared by students of 56 colleges · updated 25 Dec 2026, 09:38
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
@@ -43,7 +43,6 @@
 ## New this week
 
 - **Mon 21 Dec:** [IBM](companies/ibm.md#2026-12-21--national-institute-of-technology-patna--fte--other-round) (1)
-- **Thu 17 Dec:** [BPCL](companies/bpcl.md#2026-12-17--iit-indore--fte--interview) (1)
 
 ## Topics
 

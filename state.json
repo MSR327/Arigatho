@@ -2,12 +2,12 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38516,
+   "newest_id": 38558,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 38524,
+   "newest_id": 38553,
    "backfill_done": true
   },
   "accenture-oa": {
@@ -212,7 +212,7 @@
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 38438,
+   "newest_id": 38549,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38528,
+   "newest_id": 38551,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -347,7 +347,7 @@
   },
   "campus-nit-kurukshetra-placements": {
    "oldest_id": 2942,
-   "newest_id": 38508,
+   "newest_id": 38543,
    "backfill_done": true
   },
   "campus-nit-patna-placements": {
@@ -362,7 +362,7 @@
   },
   "campus-nit-rourkela-placements": {
    "oldest_id": 2926,
-   "newest_id": 38518,
+   "newest_id": 38560,
    "backfill_done": true
   },
   "campus-nit-silchar-placements": {
@@ -742,7 +742,7 @@
   },
   "peoplestrong-oa": {
    "oldest_id": 34023,
-   "newest_id": 36890,
+   "newest_id": 38539,
    "backfill_done": true
   },
   "plutus-research-oa": {
@@ -36397,6 +36397,22 @@
   38526,
   38528,
   38529,
-  38533
+  38533,
+  38556,
+  38539,
+  38541,
+  38542,
+  38543,
+  38544,
+  38545,
+  38548,
+  38549,
+  38550,
+  38551,
+  38552,
+  38553,
+  38557,
+  38558,
+  38560
  ]
 }
