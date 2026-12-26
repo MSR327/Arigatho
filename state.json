@@ -2,7 +2,7 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38558,
+   "newest_id": 38574,
    "backfill_done": true
   },
   "inter-iit": {
@@ -152,7 +152,7 @@
   },
   "campus-iiit-allahabad-placements": {
    "oldest_id": 2922,
-   "newest_id": 38514,
+   "newest_id": 38565,
    "backfill_done": true
   },
   "campus-iiit-bangalore-placements": {
@@ -232,7 +232,7 @@
   },
   "campus-iit-jodhpur-placements": {
    "oldest_id": 2974,
-   "newest_id": 38439,
+   "newest_id": 38569,
    "backfill_done": true
   },
   "campus-iit-kanpur-placements": {
@@ -442,7 +442,7 @@
   },
   "campus-vnit-nagpur-placements": {
    "oldest_id": 2978,
-   "newest_id": 37442,
+   "newest_id": 38579,
    "backfill_done": true
   },
   "capgemini-oa": {
@@ -522,7 +522,7 @@
   },
   "futures-first-oa": {
    "oldest_id": 1594,
-   "newest_id": 37713,
+   "newest_id": 38563,
    "backfill_done": true
   },
   "google-step-intern": {
@@ -1062,7 +1062,7 @@
   },
   "oracle-oa": {
    "oldest_id": 38284,
-   "newest_id": 38533,
+   "newest_id": 38564,
    "backfill_done": true
   },
   "teksystems-oa": {
@@ -36413,6 +36413,20 @@
   38553,
   38557,
   38558,
-  38560
+  38560,
+  38567,
+  38570,
+  38571,
+  38562,
+  38563,
+  38564,
+  38565,
+  38566,
+  38568,
+  38569,
+  38572,
+  38573,
+  38574,
+  38579
  ]
 }
