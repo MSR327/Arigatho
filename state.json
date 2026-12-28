@@ -12,7 +12,7 @@
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 38510,
+   "newest_id": 38606,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -142,7 +142,7 @@
   },
   "campus-dtu-placements": {
    "oldest_id": 2937,
-   "newest_id": 35873,
+   "newest_id": 38599,
    "backfill_done": true
   },
   "campus-igdtuw-placements": {
@@ -182,7 +182,7 @@
   },
   "campus-iit-bhu-placements": {
    "oldest_id": 2920,
-   "newest_id": 38370,
+   "newest_id": 38582,
    "backfill_done": true
   },
   "campus-iit-bhubaneswar-placements": {
@@ -212,7 +212,7 @@
   },
   "campus-iit-guwahati-placements": {
    "oldest_id": 2924,
-   "newest_id": 38549,
+   "newest_id": 38608,
    "backfill_done": true
   },
   "campus-iit-hyderabad-placements": {
@@ -307,7 +307,7 @@
   },
   "campus-nit-agartala-placements": {
    "oldest_id": 2991,
-   "newest_id": 18010,
+   "newest_id": 38612,
    "backfill_done": true
   },
   "campus-nit-andhra-pradesh-placements": {
@@ -327,7 +327,7 @@
   },
   "campus-nit-durgapur-placements": {
    "oldest_id": 2954,
-   "newest_id": 37847,
+   "newest_id": 38594,
    "backfill_done": true
   },
   "campus-nit-hamirpur-placements": {
@@ -347,7 +347,7 @@
   },
   "campus-nit-kurukshetra-placements": {
    "oldest_id": 2942,
-   "newest_id": 38543,
+   "newest_id": 38595,
    "backfill_done": true
   },
   "campus-nit-patna-placements": {
@@ -36427,6 +36427,7 @@
   38572,
   38573,
   38574,
-  38579
+  38579,
+  38578
  ]
 }

@@ -82,7 +82,6 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Innovaccer](innovaccer.md) | 1 | 6 Sep 2025 |
 | [Intel](intel.md) | 1 | 12 Nov 2025 |
 | [Intellimation.ai](intellimation-ai.md) | 1 | 2025-26 season |
-| [Intuitive.Cloud](intuitive-cloud.md) | 1 | 27 Dec 2025 |
 | [Josh Technology Group (JTG)](josh-technology-group-jtg.md) | 1 | 29 Oct 2026 |
 | [JPMorgan Chase](jpmorgan-chase.md) | 1 | 2025-26 season |
 | [Junomoneta Finsol](junomoneta-finsol.md) | 2 | 19 Nov 2025 |
