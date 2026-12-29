@@ -61,7 +61,6 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | [Goldman Sachs](goldman-sachs.md) | 2 | 2025-26 season |
 | [Google](google.md) | 2 | 2025-26 season |
 | [Graviton](graviton.md) | 2 | 2025-26 season |
-| [GrowExx](growexx.md) | 1 | 28 Dec 2025 |
 | [Harness](harness.md) | 1 | 2025-26 season |
 | [Hero MotoCorp](hero-motocorp.md) | 2 | 2025-26 season |
 | [HiLabs](hilabs.md) | 2 | 2025-26 season |
