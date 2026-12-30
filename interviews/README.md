@@ -5,7 +5,7 @@ What companies ask after the online test, from written first-hand accounts. Ever
 | Company | Written experiences | Latest |
 |---|---|---|
 | [64squares](64squares.md) | 1 | 2025-26 season |
-| [Accenture](accenture.md) | 8 | 29 Sep 2026 |
+| [Accenture](accenture.md) | 7 | 29 Sep 2026 |
 | [Accordion](accordion.md) | 1 | 11 Nov 2025 |
 | [Addverb Technologies](addverb-technologies.md) | 1 | 19 Nov 2025 |
 | [Alvarez & Marsal](alvarez-marsal.md) | 3 | 2025-26 season |

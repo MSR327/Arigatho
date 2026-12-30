@@ -1,10 +1,10 @@
 # OA Questions Tracker
 
-**3253 questions from 209 companies** · shared by students of 56 colleges · updated 29 Dec 2026, 22:25
+**3253 questions from 209 companies** · shared by students of 56 colleges · updated 30 Dec 2026, 09:17
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
-**Interviews: [250 written experiences from 150 companies](interviews/README.md)**, on what companies ask after the online test.
+**Interviews: [249 written experiences from 150 companies](interviews/README.md)**, on what companies ask after the online test.
 
 **Find a company** in the list below, or press Ctrl+F (⌘F on a Mac) and type its name. Its page has every question asked there, newest first.
 

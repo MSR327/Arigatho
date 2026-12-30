@@ -1,6 +1,6 @@
 # Accenture: interviews
 
-**8 written experiences**, newest first · [OA questions](../companies/accenture.md) · [← all companies](README.md)
+**7 written experiences**, newest first · [OA questions](../companies/accenture.md) · [← all companies](README.md)
 
 ## 29 Sep 2026 · Associate Software Engineer · on-campus
 
@@ -203,56 +203,6 @@ LeetCode profile discussion, final-year capstone backend work, Android (Kotlin) 
 **Tips:** Build original projects; interviewers probe stack and design. · Pick an early interview slot. · Practice DSA consistently.
 
 Source: [GeeksforGeeks](https://www.geeksforgeeks.org/interview-experiences/accenture-interview-experience-aeh-advanced-application-engineering-analyst)
-
-## 29 Dec 2025 · Associate Application Software Engineer · on-campus
-
-Online assessment (behavioral, technical MCQ, coding), communication assessment, then a final online interview.
-
-### Behavioral and cognitive
-
-50 situational questions plus game-based tasks (maze, patterns)
-
-No specific questions reported.
-
-### Technical MCQs
-
-Moderate
-
-**Technical MCQ areas**
-
-Computer Networks, Cloud Computing, Pseudocode, Software Development concepts. Exact questions not given.
-
-<sub>Topics: OS/DBMS/CN MCQ</sub>
-
-### Coding
-
-Three tasks
-
-**Frontend, SQL, DSA**
-
-A frontend task in HTML, CSS and JavaScript; a join-based SQL query on a given schema; one backend problem on dynamic sliding window.
-
-<sub>Topics: Web Dev, SQL, Sliding Window</sub>
-
-### Communication assessment
-
-Taken from home
-
-No specific questions reported.
-
-### Final interview
-
-Online
-
-**Project and HR**
-
-Why this project and tech stack; how query performance was improved; architecture decisions; why Accenture; family background.
-
-<sub>Topics: HR & Behavioral</sub>
-
-**Tips:** Keep PAN details current before registering. · Test internet and interview link beforehand. · Know your project design choices.
-
-Source: [GeeksforGeeks](https://www.geeksforgeeks.org/interview-experiences/accenture-interview-experience-for-aase-advanced-associate-software-engineer-2026-batch-on-campus)
 
 ## 16 Sep 2025 · Industry & Functions AI Decision Science Analyst · IIT Kharagpur · on-campus
 
