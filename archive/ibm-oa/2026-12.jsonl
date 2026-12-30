@@ -13,3 +13,4 @@
 {"id": 38520, "group": "ibm-oa", "sent_at": "2026-12-23T11:47:35.145526+00:00", "text": "yes", "author_tag": "MNIT", "reply_to": {"id": 38513, "text": "grid dynamics anywhere?", "author_tag": "MNNI"}, "attachment": null, "deleted": false}
 {"id": 38522, "group": "ibm-oa", "sent_at": "2026-12-23T12:01:01.844094+00:00", "text": "ibm(confluent) anywhere interview completed?", "author_tag": "MNIT", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 38526, "group": "ibm-oa", "sent_at": "2026-12-23T14:01:32.183133+00:00", "text": "yes", "author_tag": "NITP", "reply_to": {"id": 38522, "text": "ibm(confluent) anywhere interview completed?", "author_tag": "MNIT"}, "attachment": null, "deleted": false}
+{"id": 38636, "group": "ibm-oa", "sent_at": "2026-12-28T17:57:26.587017+00:00", "text": "globeia anywhere?", "author_tag": "MNNI", "reply_to": null, "attachment": null, "deleted": false}
