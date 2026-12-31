@@ -2,17 +2,17 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38678,
+   "newest_id": 38701,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 38654,
+   "newest_id": 38696,
    "backfill_done": true
   },
   "accenture-oa": {
    "oldest_id": 490,
-   "newest_id": 38634,
+   "newest_id": 38697,
    "backfill_done": true
   },
   "adobe-oa": {
@@ -262,7 +262,7 @@
   },
   "campus-iit-roorkee-placements": {
    "oldest_id": 2927,
-   "newest_id": 38348,
+   "newest_id": 38699,
    "backfill_done": true
   },
   "campus-iit-ropar-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38662,
+   "newest_id": 38695,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -352,12 +352,12 @@
   },
   "campus-nit-patna-placements": {
    "oldest_id": 2947,
-   "newest_id": 35703,
+   "newest_id": 38692,
    "backfill_done": true
   },
   "campus-nit-raipur-placements": {
    "oldest_id": 2938,
-   "newest_id": 38667,
+   "newest_id": 38681,
    "backfill_done": true
   },
   "campus-nit-rourkela-placements": {
@@ -432,7 +432,7 @@
   },
   "campus-vit-chennai-placements": {
    "oldest_id": 2966,
-   "newest_id": 21568,
+   "newest_id": 38690,
    "backfill_done": true
   },
   "campus-vit-vellore-placements": {
@@ -592,7 +592,7 @@
   },
   "infosys-oa": {
    "oldest_id": 1558,
-   "newest_id": 38450,
+   "newest_id": 38689,
    "backfill_done": true
   },
   "inmobi-oa": {
@@ -977,7 +977,7 @@
   },
   "iqvia-oa": {
    "oldest_id": 34270,
-   "newest_id": 37920,
+   "newest_id": 38687,
    "backfill_done": true
   },
   "kotak-mahindra-oa": {
@@ -1062,7 +1062,7 @@
   },
   "oracle-oa": {
    "oldest_id": 38284,
-   "newest_id": 38611,
+   "newest_id": 38691,
    "backfill_done": true
   },
   "teksystems-oa": {
@@ -36511,6 +36511,25 @@
   38667,
   38675,
   38677,
-  38678
+  38678,
+  38684,
+  38701,
+  38680,
+  38681,
+  38682,
+  38683,
+  38685,
+  38686,
+  38687,
+  38688,
+  38689,
+  38690,
+  38691,
+  38692,
+  38693,
+  38695,
+  38696,
+  38697,
+  38699
  ]
 }
