@@ -2,12 +2,12 @@
  "groups": {
   "inter-nit": {
    "oldest_id": 541,
-   "newest_id": 38701,
+   "newest_id": 38742,
    "backfill_done": true
   },
   "inter-iit": {
    "oldest_id": 543,
-   "newest_id": 38696,
+   "newest_id": 38729,
    "backfill_done": true
   },
   "accenture-oa": {
@@ -32,7 +32,7 @@
   },
   "amazon-oa": {
    "oldest_id": 1597,
-   "newest_id": 38679,
+   "newest_id": 38713,
    "backfill_done": true
   },
   "american-express-oa": {
@@ -182,7 +182,7 @@
   },
   "campus-iit-bhu-placements": {
    "oldest_id": 2920,
-   "newest_id": 38648,
+   "newest_id": 38706,
    "backfill_done": true
   },
   "campus-iit-bhubaneswar-placements": {
@@ -302,7 +302,7 @@
   },
   "campus-mnnit-allahabad-placements": {
    "oldest_id": 2921,
-   "newest_id": 38695,
+   "newest_id": 38704,
    "backfill_done": true
   },
   "campus-nit-agartala-placements": {
@@ -357,7 +357,7 @@
   },
   "campus-nit-raipur-placements": {
    "oldest_id": 2938,
-   "newest_id": 38681,
+   "newest_id": 38744,
    "backfill_done": true
   },
   "campus-nit-rourkela-placements": {
@@ -382,7 +382,7 @@
   },
   "campus-nit-trichy-placements": {
    "oldest_id": 2941,
-   "newest_id": 38505,
+   "newest_id": 38722,
    "backfill_done": true
   },
   "campus-nit-warangal-placements": {
@@ -572,7 +572,7 @@
   },
   "icici-oa": {
    "oldest_id": 1618,
-   "newest_id": 38411,
+   "newest_id": 38741,
    "backfill_done": true
   },
   "idfc-first-bank-oa": {
@@ -592,7 +592,7 @@
   },
   "infosys-oa": {
    "oldest_id": 1558,
-   "newest_id": 38689,
+   "newest_id": 38708,
    "backfill_done": true
   },
   "inmobi-oa": {
@@ -727,7 +727,7 @@
   },
   "nvidia-oa": {
    "oldest_id": 1615,
-   "newest_id": 37358,
+   "newest_id": 38725,
    "backfill_done": true
   },
   "nxtwave-oa": {
@@ -36530,6 +36530,44 @@
   38695,
   38696,
   38697,
-  38699
+  38699,
+  38707,
+  38712,
+  38730,
+  38735,
+  38738,
+  38704,
+  38705,
+  38706,
+  38708,
+  38709,
+  38710,
+  38711,
+  38713,
+  38715,
+  38716,
+  38717,
+  38718,
+  38720,
+  38721,
+  38722,
+  38724,
+  38725,
+  38726,
+  38727,
+  38728,
+  38729,
+  38731,
+  38732,
+  38733,
+  38734,
+  38736,
+  38737,
+  38739,
+  38740,
+  38741,
+  38742,
+  38743,
+  38744
  ]
 }

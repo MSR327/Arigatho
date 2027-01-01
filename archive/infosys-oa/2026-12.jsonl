@@ -11,3 +11,4 @@
 {"id": 38450, "group": "infosys-oa", "sent_at": "2026-12-21T05:42:51.577705+00:00", "text": "", "author_tag": "NITP", "reply_to": null, "attachment": null, "deleted": true}
 {"id": 38688, "group": "infosys-oa", "sent_at": "2026-12-30T15:17:26.639882+00:00", "text": "Has infosys visited any campus recently for OA?", "author_tag": "NITR", "reply_to": null, "attachment": null, "deleted": false}
 {"id": 38689, "group": "infosys-oa", "sent_at": "2026-12-30T15:17:44.582438+00:00", "text": "Any NIT?", "author_tag": "NITR", "reply_to": null, "attachment": null, "deleted": false}
+{"id": 38708, "group": "infosys-oa", "sent_at": "2026-12-31T06:55:17.267909+00:00", "text": "No not in nitp", "author_tag": "NITP", "reply_to": {"id": 38688, "text": "Has infosys visited any campus recently for OA?", "author_tag": "NITR"}, "attachment": null, "deleted": false}

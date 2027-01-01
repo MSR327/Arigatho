@@ -1,6 +1,6 @@
 # ICICI
 
-**60 questions** · 35 drives · latest 19 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
+**60 questions** · 35 drives · latest 31 Dec 2026 · [1 practice problem](../practice.md) · [← all companies](../README.md#companies)
 
 **Asks about:** [OA Format](../topics/oa-format.md) 27 · [OS/DBMS/CN MCQ](../topics/os-dbms-cn-mcq.md) 17 · [HR & Behavioral](../topics/hr-behavioral.md) 7 · [Code Output (C/C++/Java/Python)](../topics/code-output-c-c-java-python.md) 7 · [SQL](../topics/sql.md) 7 · [Aptitude](../topics/aptitude.md) 6 · [OOP](../topics/oop.md) 4 · [Software Engineering](../topics/software-engineering.md) 3 · +11 more  
 **Seen at:** IIIT Allahabad, IIT BHU, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Kanpur, IIT Kharagpur/Kanpur +10 more
@@ -309,7 +309,7 @@ John wants to delete a stored procedure in BigQuery. Which DDL statement should 
 
 Manager I OA (Nov 9th): aptitude, logical reasoning, verbal + some data/banking technical MCQs, nothing too hard. Individual questions were not shared.
 
-<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown ×2 (last 2026-11-26), IIT BHU (2026-11-26), NIT Trichy (2026-11-29)</sub>
+<sub>Topics: OA Format, Aptitude, Verbal · Source: [chat, 25 Nov](../archive/inter-nit/2026-11.jsonl#L2575) · Also asked at: Unknown ×2 (last 2026-11-26), IIT BHU (2026-11-26), NIT Trichy (2026-11-29), IIT Roorkee (2026-12-31)</sub>
 
 ## 2026-11-08 · IIT Roorkee · FTE · Manager
 
