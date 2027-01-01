@@ -1,6 +1,6 @@
 # OA Questions Tracker
 
-**3253 questions from 209 companies** · shared by students of 56 colleges · updated 31 Dec 2026, 10:31
+**3253 questions from 209 companies** · shared by students of 56 colleges · updated 1 Jan 2027, 09:54
 
 **Website: [msr327.github.io/Arigatho](https://msr327.github.io/Arigatho/)**, to search every company and question at once.
 
