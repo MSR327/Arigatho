@@ -487,7 +487,7 @@
   },
   "deloitte-oa": {
    "oldest_id": 1600,
-   "newest_id": 38211,
+   "newest_id": 38714,
    "backfill_done": true
   },
   "deutsche-bank-oa": {
@@ -36568,6 +36568,7 @@
   38741,
   38742,
   38743,
-  38744
+  38744,
+  38714
  ]
 }
